@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:01:27.006659",
+  "group_count": 4,
+  "total_articles": 18,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "美元",
+        "公司",
+        "成交",
+        "盤中",
+        "1"
+      ],
+      "article_count": 14,
+      "articles": [
+        {
+          "title": "Siri AI找來新聞大咖！蘋果攜手美聯社等媒體 回答將附來源連結",
+          "link": "https://news.cnyes.com/news/id/6676228",
+          "source": "cnyes",
+          "pubdate": "2026-12-01T00:04:19+08:00",
+          "summary": "鉅亨網編譯段智恆 綜合外電2026-12-01 00:04\n蘋果(AAPL-US)周一(11月30日)宣布與多家新聞出版業者合作，為Siri AI助理提供更即時、準確的回答。相關回覆將附上所引用來源的連結，讓使用者直接點進出版業者的平台，閱讀相關內容。\nSiri AI找來新聞大咖！蘋果攜手美聯社等媒…",
+          "additional_sources": [
+            {
+              "source": "yahoo",
+              "link": "https://tw.stock.yahoo.com/news/siri-ai%E6%89%BE%E4%BE%86%E6%96%B0%E8%81%9E%E5%A4%A7%E5%92%96-%E8%98%8B%E6%9E%9C%E6%94%9C%E6%89%8B%E7%BE%8E%E8%81%AF%E7%A4%BE%E7%AD%89%E5%AA%92%E9%AB%94-%E5%9B%9E%E7%AD%94%E5%B0%87%E9%99%84%E4%BE%86%E6%BA%90%E9%80%A3%E7%B5%90-160419184.html",
+              "title": "Siri AI找來新聞大咖！蘋果攜手美聯社等媒體 回答將附來源連結"
+            }
+          ]
+        },
+        {
+          "title": "富邦悍將卡滿週年寵粉　萬豪旅享家貴賓室禮遇",
+          "link": "https://tw.news.yahoo.com/%E5%AF%8C%E9%82%A6%E6%82%8D%E5%B0%87%E5%8D%A1%E6%BB%BF%E9%80%B1%E5%B9%B4%E5%AF%B5%E7%B2%89-%E8%90%AC%E8%B1%AA%E6%97%85%E4%BA%AB%E5%AE%B6%E8%B2%B4%E8%B3%93%E5%AE%A4%E7%A6%AE%E9%81%87-190851834.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:08:51+08:00",
+          "summary": "富邦悍將聯名卡上市滿週年，李雅英與檸檬現身卡友感謝祭(圖/台北富邦 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "全家結盟OK累積Fa點　小七OP點可換虛擬幣",
+          "link": "https://tw.news.yahoo.com/%E5%85%A8%E5%AE%B6%E7%B5%90%E7%9B%9Fok%E7%B4%AF%E7%A9%8Dfa%E9%BB%9E-%E5%B0%8F%E4%B8%83op%E9%BB%9E%E5%8F%AF%E6%8F%9B%E8%99%9B%E6%93%AC%E5%B9%A3-190842009.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:08:42+08:00",
+          "summary": "在OK使用全盈+PAY就能累積Fa點，滿額回饋高達10%(圖/全家便利商店 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "銀行帳戶遭駭補破網　研議生物辨識取代OTP",
+          "link": "https://tw.news.yahoo.com/%E9%8A%80%E8%A1%8C%E5%B8%B3%E6%88%B6%E9%81%AD%E9%A7%AD%E8%A3%9C%E7%A0%B4%E7%B6%B2-%E7%A0%94%E8%AD%B0%E7%94%9F%E7%89%A9%E8%BE%A8%E8%AD%98%E5%8F%96%E4%BB%A3otp-190828386.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:08:28+08:00",
+          "summary": "OTP驗證碼防護性破功，金管會擬以臉部、指紋等生物辨識取代OTP(圖/pexels)",
+          "additional_sources": []
+        },
+        {
+          "title": "中信金控獲利再創高　前3季度賺破632億元",
+          "link": "https://tw.news.yahoo.com/%E4%B8%AD%E4%BF%A1%E9%87%91%E6%8E%A7%E7%8D%B2%E5%88%A9%E5%86%8D%E5%89%B5%E9%AB%98-%E5%89%8D3%E5%AD%A3%E5%BA%A6%E8%B3%BA%E7%A0%B4632%E5%84%84%E5%85%83-190816109.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:08:16+08:00",
+          "summary": "中信金控今年前3季稅後盈餘達632.37億元，再創歷史新高紀錄(圖/卡優新聞網)",
+          "additional_sources": []
+        },
+        {
+          "title": "男孩們的展覽上陣囉！假面騎士寶可夢亂鬥",
+          "link": "https://tw.news.yahoo.com/%E7%94%B7%E5%AD%A9%E5%80%91%E7%9A%84%E5%B1%95%E8%A6%BD%E4%B8%8A%E9%99%A3%E5%9B%89-%E5%81%87%E9%9D%A2%E9%A8%8E%E5%A3%AB%E5%AF%B6%E5%8F%AF%E5%A4%A2%E4%BA%82%E9%AC%A5-190802233.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:08:02+08:00",
+          "summary": "平成假面騎士經典作品《假面騎士空我》特展精彩，值得一看(圖/野獸國 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "中華電信遭駭客攻擊　4.6萬筆個資疑外洩",
+          "link": "https://tw.news.yahoo.com/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1%E9%81%AD%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-4-6%E8%90%AC%E7%AD%86%E5%80%8B%E8%B3%87%E7%96%91%E5%A4%96%E6%B4%A9-190746127.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:07:46+08:00",
+          "summary": "不只銀行被駭，中華電信也遭駭客竊取4.6萬筆抽獎活動資料(圖/卡優新聞網)",
+          "additional_sources": []
+        },
+        {
+          "title": "英迪格跨年千禧復古趴　晶華攜LV點亮聖誕燈",
+          "link": "https://tw.news.yahoo.com/%E8%8B%B1%E8%BF%AA%E6%A0%BC%E8%B7%A8%E5%B9%B4%E5%8D%83%E7%A6%A7%E5%BE%A9%E5%8F%A4%E8%B6%B4-%E6%99%B6%E8%8F%AF%E6%94%9Clv%E9%BB%9E%E4%BA%AE%E8%81%96%E8%AA%95%E7%87%88-190727789.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:07:27+08:00",
+          "summary": "101煙火住房專案開賣，並舉辦復古的文藝復興跨年派對(圖/英迪格酒店 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "高階旗艦機助攻手機險　前9月保費破41億元",
+          "link": "https://tw.news.yahoo.com/%E9%AB%98%E9%9A%8E%E6%97%97%E8%89%A6%E6%A9%9F%E5%8A%A9%E6%94%BB%E6%89%8B%E6%A9%9F%E9%9A%AA-%E5%89%8D9%E6%9C%88%E4%BF%9D%E8%B2%BB%E7%A0%B441%E5%84%84%E5%85%83-190710689.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:07:10+08:00",
+          "summary": "高階機款帶動手機險保費衝高，前9月達41億元，全年將破55億(圖/卡優新聞網)",
+          "additional_sources": []
+        },
+        {
+          "title": "台中購物節飛比利時　野餐日親子走進草地",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E9%A3%9B%E6%AF%94%E5%88%A9%E6%99%82-%E9%87%8E%E9%A4%90%E6%97%A5%E8%A6%AA%E5%AD%90%E8%B5%B0%E9%80%B2%E8%8D%89%E5%9C%B0-190653413.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T03:06:53+08:00",
+          "summary": "國際交流抽獎祭出比利時來回機票，有機會造訪布魯塞爾(圖/台中市政府 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "《跌勢美股特報》BBWI,DKS,RH,XRAY等10檔",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bbwi-dks-rh-xray%E7%AD%8910%E6%AA%94-181400493.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T02:14:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-01 02:14:42 數位內容中心 發佈Bath & Body Works（BBWI.US）：成交價18.82美元，下跌8.09%，開盤20.05美元，盤中高點2",
+          "additional_sources": []
+        },
+        {
+          "title": "《強勢美股特報》IESC,VIAV,SITM,FN等10檔",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-iesc-viav-sitm-fn%E7%AD%8910%E6%AA%94-181300149.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T02:13:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-01 02:13:40 數位內容中心 發佈IES Holdings（IESC.US）：成交價193.87美元，上漲8.53%，開盤186.56美元，盤中高點195.",
+          "additional_sources": []
+        },
+        {
+          "title": "《跌勢美股特報》LVS,KDP,GIS,CASY等10檔",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%8C%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-lvs-kdp-gis-casy%E7%AD%8910%E6%AA%94-171300965.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T01:13:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-01 01:13:29 數位內容中心 發佈Las Vegas Sands（LVS.US）：成交價38.9美元，下跌5.47%，開盤39.92美元，盤中高點39.92",
+          "additional_sources": []
+        },
+        {
+          "title": "亞馬遜與微軟雲端遭盯上！歐盟傳將認定「守門人」身分",
+          "link": "https://news.cnyes.com/news/id/6676284",
+          "source": "cnyes",
+          "pubdate": "2026-12-01T02:00:02+08:00",
+          "summary": "鉅亨網編譯段智恆2026-12-01 02:00\n據《路透》引述兩名直接知情人士報導，歐盟監管機關準備將亞馬遜(AMZN-US)旗下AWS及微軟(MSFT-US)旗下Azure雲端運算服務，列為《數位市場法》(DMA)的「守門人」。一旦認定，兩項服務除了須遵守既有規範，也將面臨額外的新義務。\n亞馬遜…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "ai",
+        "台股",
+        "點",
+        "美國",
+        "30"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "Anthropic主動踩煞車！新模型延至明年推出 盼防止AI失控",
+          "link": "https://tw.stock.yahoo.com/news/anthropic%E4%B8%BB%E5%8B%95%E8%B8%A9%E7%85%9E%E8%BB%8A-%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B4%E6%8E%A8%E5%87%BA-%E7%9B%BC%E9%98%B2%E6%AD%A2ai%E5%A4%B1%E6%8E%A7-164642577.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T00:46:42+08:00",
+          "summary": "Anthropic 主動延後下一代 AI 模型預訓練至少六周，新模型將延至明年推出，並調派數十名技術人員強化安全防護。 執行長 Amodei 強調，延後並非因為安全或資安事故，而是主動提高安全標準。",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6676217",
+              "title": "Anthropic主動踩煞車！新模型延至明年推出 盼防止AI失控"
+            }
+          ]
+        },
+        {
+          "title": "翻轉供給面經濟學 學者倡導以創造就業取代資本累積",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BF%BB%E8%BD%89%E4%BE%9B%E7%B5%A6%E9%9D%A2%E7%B6%93%E6%BF%9F%E5%AD%B8-%E5%AD%B8%E8%80%85%E5%80%A1%E5%B0%8E%E4%BB%A5%E5%89%B5%E9%80%A0%E5%B0%B1%E6%A5%AD%E5%8F%96%E4%BB%A3%E8%B3%87%E6%9C%AC%E7%B4%AF%E7%A9%8D-161554217.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-01T00:15:54+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導自 1971 年美國脫離金本位制並走向法定貨幣體系以來，供給面經濟學長期主導全球政策思維。這類政策主張透過減稅與放寬市場管制來激勵生產與投資，認為只要改善供給端的環境，就能帶動",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US INTC 英特爾",
+      "keywords": [
+        "仁勳",
+        "黃仁",
+        "法遵",
+        "輝達",
+        "公司"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "法遵長管得動黃仁勳？輝達改報告架構 學者憂監督「形式大於實質」",
+          "link": "https://news.cnyes.com/news/id/6676313",
+          "source": "cnyes",
+          "pubdate": "2026-12-01T02:50:02+08:00",
+          "summary": "鉅亨網編譯段智恆2026-12-01 02:50\n輝達(NVDA-US)周一(11月30日)表示，新設法遵長將同時向執行長黃仁勳與董事會報告，調整先前由董事會委員會承接報告的規畫。這項變動適逢黃仁勳赴國會接受詢問前夕，也讓新職位能否有效監督執行長，成為公司治理焦點。\n法遵長管得動黃仁勳？輝達改報告架…",
+          "additional_sources": [
+            {
+              "source": "yahoo",
+              "link": "https://tw.stock.yahoo.com/news/%E6%B3%95%E9%81%B5%E9%95%B7%E7%AE%A1%E5%BE%97%E5%8B%95%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%BC%9D%E9%81%94%E6%94%B9%E5%A0%B1%E5%91%8A%E6%9E%B6%E6%A7%8B-%E5%AD%B8%E8%80%85%E6%86%82%E7%9B%A3%E7%9D%A3-%E5%BD%A2%E5%BC%8F%E5%A4%A7%E6%96%BC%E5%AF%A6%E8%B3%AA-185002441.html",
+              "title": "法遵長管得動黃仁勳？輝達改報告架構 學者憂監督「形式大於實質」"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "US TSLA 特斯拉",
+      "keywords": [
+        "合併",
+        "斯拉",
+        "特斯",
+        "交易",
+        "公司"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "SpaceX併特斯拉傳更進一步！分析師估每股500美元才能促成交易",
+          "link": "https://news.cnyes.com/news/id/6676276",
+          "source": "cnyes",
+          "pubdate": "2026-12-01T01:21:38+08:00",
+          "summary": "鉅亨網編譯王貞懿2026-12-01 01:21\n《華爾街日報》周一 (30 日) 報導，特斯拉 (TSLA-US) 與 SpaceX (SPCX-US) 的合併案傳出新進展，受此消息激勵，特斯拉周一盤中一度上漲 4.3%，截至美東時間上午 11 時 35 分，漲幅收斂至 1.8%，SpaceX 股…",
+          "additional_sources": [
+            {
+              "source": "yahoo",
+              "link": "https://tw.stock.yahoo.com/news/spacex%E4%BD%B5%E7%89%B9%E6%96%AF%E6%8B%89%E5%82%B3%E6%9B%B4%E9%80%B2-%E6%AD%A5-%E5%88%86%E6%9E%90%E5%B8%AB%E4%BC%B0%E6%AF%8F%E8%82%A1500%E7%BE%8E%E5%85%83%E6%89%8D%E8%83%BD%E4%BF%83%E6%88%90%E4%BA%A4%E6%98%93-172138669.html",
+              "title": "SpaceX併特斯拉傳更進一步！分析師估每股500美元才能促成交易"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "market": "US"
+}
