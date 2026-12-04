@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T23:44:30.757654",
+  "group_count": 5,
+  "total_articles": 36,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "點",
+        "報導",
+        "ai",
+        "輝達",
+        "美國"
+      ],
+      "article_count": 19,
+      "articles": [
+        {
+          "title": "黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%",
+          "link": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A2%A8%E6%B3%A2%E6%8C%81%E7%BA%8C%E5%BB%B6%E7%87%92-%E8%BC%9D%E9%81%94%E5%82%B3%E5%BB%B6%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E8%82%A1%E5%83%B9%E9%87%8D%E6%8C%AB%E9%80%BE7-143859753.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:38:59+08:00",
+          "summary": "路透報導，輝達傳將延後向SEC提交10-Q，盤前一度跌逾6%，開盤挫7.19%至139.71美元。 輝達第三季財報已於11月17日公布，SEC規定本季10-Q申報期限為12月4日。 輝達因晶片疑被轉運",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6680872",
+              "title": "黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%"
+            }
+          ]
+        },
+        {
+          "title": "「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事",
+          "link": "https://tw.stock.yahoo.com/news/%E8%AE%93%E4%BB%96%E5%9B%9E%E5%8E%BB%E5%B7%A5%E4%BD%9C-%E5%B7%9D%E6%99%AE%E7%9B%BC%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E8%90%BD%E5%B9%95-%E7%A8%B1%E6%9C%AA%E8%A6%8B%E7%8A%AF%E7%BD%AA%E6%83%85%E4%BA%8B-142114945.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:21:14+08:00",
+          "summary": "川普稱看過黃仁勳參院聽證，未見任何犯罪情事，盼國會結束聽證讓他回去工作。 黃仁勳3日赴參院銀行委員會受質詢，焦點是與疑似中國間諜女子婚外情及輝達晶片疑遭轉運至中國。 川普重申黃仁勳「當然」該續任執行長",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6680830",
+              "title": "「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事"
+            }
+          ]
+        },
+        {
+          "title": "輝達傳延交季報！美股費半重挫逾6％",
+          "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%82%B3%E5%BB%B6%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB%E9%80%BE6-151431625.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T23:14:31+08:00",
+          "summary": "[NOWNEWS今日新聞]美股週五（4日）開盤後主要指數漲跌不一，輝達執行長黃仁勳深陷國會聽證會風暴，連帶使得整體AI產業都面臨可能進一步監管收緊的壓力，加上OpenAI營收不如預期的消息，更加重AI",
+          "additional_sources": []
+        },
+        {
+          "title": "川普力挺黃仁勳！稱聽證會沒看到犯罪行為",
+          "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%8A%9B%E6%8C%BA%E9%BB%83%E4%BB%81%E5%8B%B3-%E7%A8%B1%E8%81%BD%E8%AD%89%E6%9C%83%E6%B2%92%E7%9C%8B%E5%88%B0%E7%8A%AF%E7%BD%AA%E8%A1%8C%E7%82%BA-145225314.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:52:25+08:00",
+          "summary": "[NOWNEWS今日新聞]美國總統川普（DonaldTrump）週五公開為深陷國會調查風暴的輝達（Nvidia）執行長黃仁勳緩頰，直言黃仁勳前一日在參議院聽證會的問答中，「並未顯示任何犯罪行為」，並呼",
+          "additional_sources": []
+        },
+        {
+          "title": "串流轉虧為盈助攻 迪士尼股價表現傳自2018年首度超越三大美股指數",
+          "link": "https://tw.stock.yahoo.com/news/%E4%B8%B2%E6%B5%81%E8%BD%89%E8%99%A7%E7%82%BA%E7%9B%88%E5%8A%A9%E6%94%BB-%E8%BF%AA%E5%A3%AB%E5%B0%BC%E8%82%A1%E5%83%B9%E8%A1%A8%E7%8F%BE%E5%82%B3%E8%87%AA2018%E5%B9%B4%E9%A6%96%E5%BA%A6%E8%B6%85%E8%B6%8A%E4%B8%89%E5%A4%A7%E7%BE%8E%E8%82%A1%E6%8C%87%E6%95%B8-144603792.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:46:03+08:00",
+          "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導娛樂巨頭華特迪士尼公司在串流業務轉虧為盈與現金流增長的帶動下，股價迎來強勁反彈。外媒《The Motley Fool》報導，截至2026年11月30日收盤，迪士尼",
+          "additional_sources": []
+        },
+        {
+          "title": "資產管理機構發布展望 籲投資人防範AI過度集中風險",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B3%87%E7%94%A2%E7%AE%A1%E7%90%86%E6%A9%9F%E6%A7%8B%E7%99%BC%E5%B8%83%E5%B1%95%E6%9C%9B-%E7%B1%B2%E6%8A%95%E8%B3%87%E4%BA%BA%E9%98%B2%E7%AF%84ai%E9%81%8E%E5%BA%A6%E9%9B%86%E4%B8%AD%E9%A2%A8%E9%9A%AA-144249484.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:42:49+08:00",
+          "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導資產管理業者 Invesco 於週四發布最新投資展望報告，指出面對未來的經濟波動與利率環境，投資人在資產配置上應突破過往高度集中的策略，特別應防範人工智慧（AI）",
+          "additional_sources": []
+        },
+        {
+          "title": "AI 聊天機器人直連鐵路票券系統 跨國多運具訂票迎來新變革",
+          "link": "https://tw.stock.yahoo.com/news/ai-%E8%81%8A%E5%A4%A9%E6%A9%9F%E5%99%A8%E4%BA%BA%E7%9B%B4%E9%80%A3%E9%90%B5%E8%B7%AF%E7%A5%A8%E5%88%B8%E7%B3%BB%E7%B5%B1-%E8%B7%A8%E5%9C%8B%E5%A4%9A%E9%81%8B%E5%85%B7%E8%A8%82%E7%A5%A8%E8%BF%8E%E4%BE%86%E6%96%B0%E8%AE%8A%E9%9D%A9-141654763.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:16:54+08:00",
+          "summary": "圖／本報資料庫商傳媒｜葉安庭／綜合外電報導規劃跨國長途旅行時，要在不同國家的火車、巴士與航班之間比價切換，往往是旅客最頭痛的環節。隨著生成式人工智慧導入旅遊科技，跨國多運具交通的購票流程正迎來實質改變",
+          "additional_sources": []
+        },
+        {
+          "title": "美商藝電攜手 Coda EA App 亞洲與中東導入 25 種在地支付管道",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%95%86%E8%97%9D%E9%9B%BB%E6%94%9C%E6%89%8B-coda-ea-app-%E4%BA%9E%E6%B4%B2%E8%88%87%E4%B8%AD%E6%9D%B1%E5%B0%8E%E5%85%A5-141552286.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:15:52+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導遊戲大廠美商藝電（EA）宣布擴大與數位內容發行商 Coda Payments Pte. Ltd.（Coda）的合作，在其官方電腦端啟動器 EA App 中一口",
+          "additional_sources": []
+        },
+        {
+          "title": "美國11月非農就業人數意外減少6千人　失業率降至4%",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B11%E6%9C%88%E9%9D%9E%E8%BE%B2%E5%B0%B1%E6%A5%AD%E4%BA%BA%E6%95%B8%E6%84%8F%E5%A4%96%E6%B8%9B%E5%B0%916%E5%8D%83%E4%BA%BA-%E5%A4%B1%E6%A5%AD%E7%8E%87%E9%99%8D%E8%87%B34-140729000.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:07:29+08:00",
+          "summary": "（中央社華盛頓2026年12月4日綜合外電報導）美國政府今天公布的數據顯示，美國11月非農就業人數減少6000人，不如分析師預期，失業率則小幅下降至4%。綜合法新社及美國財經媒體CNBC報導，美國勞工",
+          "additional_sources": []
+        },
+        {
+          "title": "無印良品海外大擴張 結盟地產巨頭加速插旗全美商場",
+          "link": "https://tw.stock.yahoo.com/news/%E7%84%A1%E5%8D%B0%E8%89%AF%E5%93%81%E6%B5%B7%E5%A4%96%E5%A4%A7%E6%93%B4%E5%BC%B5-%E7%B5%90%E7%9B%9F%E5%9C%B0%E7%94%A2%E5%B7%A8%E9%A0%AD%E5%8A%A0%E9%80%9F%E6%8F%92%E6%97%97%E5%85%A8%E7%BE%8E%E5%95%86%E5%A0%B4-135146665.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:51:46+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導日本生活雜貨品牌無印良品（Muji）母公司株式會社良品計畫正加速佈局全球市場，目標在2029年讓海外營收佔比過半。為了達成這項中期願景，該集團計畫在未來三年內",
+          "additional_sources": []
+        },
+        {
+          "title": "泰國商場隨機槍擊1死1傷！男大生犯案動機曝",
+          "link": "https://tw.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E5%95%86%E5%A0%B4%E9%9A%A8%E6%A9%9F%E6%A7%8D%E6%93%8A1%E6%AD%BB1%E5%82%B7-%E7%94%B7%E5%A4%A7%E7%94%9F%E7%8A%AF%E6%A1%88%E5%8B%95%E6%A9%9F%E6%9B%9D-135134405.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:51:34+08:00",
+          "summary": "[NOWNEWS今日新聞]泰國素攀武里府（SuphanBuri）一間購物中心昨（3）日下午驚傳駭人槍擊案，一名20歲男大學生持槍在商場內開火，導致一名26歲孕婦不幸身亡、一名10歲男童臉部中彈受傷。嫌",
+          "additional_sources": []
+        },
+        {
+          "title": "深耕台灣拓展國際 賴清德：讓世界看見台灣更多品牌",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B7%B1%E8%80%95%E5%8F%B0%E7%81%A3%E6%8B%93%E5%B1%95%E5%9C%8B%E9%9A%9B-%E8%B3%B4%E6%B8%85%E5%BE%B7-%E8%AE%93%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A6%8B%E5%8F%B0%E7%81%A3%E6%9B%B4%E5%A4%9A%E5%93%81%E7%89%8C-135010463.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:50:10+08:00",
+          "summary": "總統賴清德今（4）日晚間出席「台灣連鎖加盟促進協會第13屆第1次會員大會」時表示，面對新時代的挑戰，政府會做大家的堅實後盾，透過推動「AI新十大建設」、「支持及壯大中小微企業方案」及深化國際經貿合作，",
+          "additional_sources": []
+        },
+        {
+          "title": "泰國祭7項旅遊安全措施　盼重振中國觀光客信心",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B3%B0%E5%9C%8B%E7%A5%AD7%E9%A0%85%E6%97%85%E9%81%8A%E5%AE%89%E5%85%A8%E6%8E%AA%E6%96%BD-%E7%9B%BC%E9%87%8D%E6%8C%AF%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%85%89%E5%AE%A2%E4%BF%A1%E5%BF%83-134806421.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:48:06+08:00",
+          "summary": "（中央社記者李宗憲曼谷2026年12月4日專電）中國遊客在泰國失蹤及遭誘騙引發關注，中國使館發布安全提醒後，中國赴泰旅客人數持續下滑，泰國今天宣布將推7項措施加強遊客安全保障，並與中國合作交換出入境資",
+          "additional_sources": []
+        },
+        {
+          "title": "防中風藥普栓達藥價砍近7成恐缺　健保署：可申請調高",
+          "link": "https://tw.stock.yahoo.com/news/%E9%98%B2%E4%B8%AD%E9%A2%A8%E8%97%A5%E6%99%AE%E6%A0%93%E9%81%94%E8%97%A5%E5%83%B9%E7%A0%8D%E8%BF%917%E6%88%90%E6%81%90%E7%BC%BA-%E5%81%A5%E4%BF%9D%E7%BD%B2-%E5%8F%AF%E7%94%B3%E8%AB%8B%E8%AA%BF%E9%AB%98-134603946.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:46:03+08:00",
+          "summary": "（中央社記者沈佩瑤台北2026年12月4日電）預防中風用藥「普栓達」健保藥價砍近7成，增藥局備藥壓力，明年初恐全台缺藥。健保署今天說，藥價調整依法行政，已主動聯繫廠商，如有不敷成本情形，可依規定申請調",
+          "additional_sources": []
+        },
+        {
+          "title": "還不到「閉著眼睛買」的時候 美銀：股市低估硬著陸風險",
+          "link": "https://tw.stock.yahoo.com/news/%E9%82%84%E4%B8%8D%E5%88%B0-%E9%96%89%E8%91%97%E7%9C%BC%E7%9D%9B%E8%B2%B7-%E7%9A%84%E6%99%82%E5%80%99-%E7%BE%8E%E9%8A%80-%E8%82%A1%E5%B8%82%E4%BD%8E%E4%BC%B0%E7%A1%AC%E8%91%97%E9%99%B8%E9%A2%A8%E9%9A%AA-134144070.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:41:44+08:00",
+          "summary": "美銀哈奈特警告，市場仍低估經濟硬著陸風險，他將維持防禦立場，直到投資人部位更偏空。 貨幣市場基金一周吸金 963 億美元，但全球股票基金仍淨流入 220 億美元，未見過往市場觸底時股債同步大舉撤資的情",
+          "additional_sources": []
+        },
+        {
+          "title": "Rocket Lab獲機構首評跑贏大盤 看好美軍航太技術代際轉型",
+          "link": "https://tw.stock.yahoo.com/news/rocket-lab%E7%8D%B2%E6%A9%9F%E6%A7%8B%E9%A6%96%E8%A9%95%E8%B7%91%E8%B4%8F%E5%A4%A7%E7%9B%A4-%E7%9C%8B%E5%A5%BD%E7%BE%8E%E8%BB%8D%E8%88%AA%E5%A4%AA%E6%8A%80%E8%A1%93%E4%BB%A3%E9%9A%9B%E8%BD%89%E5%9E%8B-133932773.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:39:32+08:00",
+          "summary": "圖／示意圖商傳媒｜吳承岳／台北報導美國航太發射服務商 Rocket Lab 迎來市場高度肯定。投資研究機構 Yorkville Ives 週四首度將 Rocket Lab 納入研究追蹤範圍，給予「優於",
+          "additional_sources": []
+        },
+        {
+          "title": "美國非農爆冷！11月就業意外減少6千人 Fed升息路徑添變數",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%9D%9E%E8%BE%B2%E7%88%86%E5%86%B7-11%E6%9C%88%E5%B0%B1%E6%A5%AD%E6%84%8F%E5%A4%96%E6%B8%9B%E5%B0%916%E5%8D%83%E4%BA%BA-fed%E5%8D%87%E6%81%AF%E8%B7%AF%E5%BE%91%E6%B7%BB%E8%AE%8A%E6%95%B8-133621282.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:36:21+08:00",
+          "summary": "美國11月非農就業減少6,000人，遠遜預期新增9萬人，9、10月合計下修7.8萬人 失業率降至4%，但勞動參與率降至61.8%，平均時薪年增3.0%、月增0.2% 數據公布後美債殖利率與美元下跌，市",
+          "additional_sources": []
+        },
+        {
+          "title": "Google攜手美四大商學院 成立教育中心重塑AI學習模式",
+          "link": "https://tw.stock.yahoo.com/news/google%E6%94%9C%E6%89%8B%E7%BE%8E%E5%9B%9B%E5%A4%A7%E5%95%86%E5%AD%B8%E9%99%A2-%E6%88%90%E7%AB%8B%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83%E9%87%8D%E5%A1%91ai%E5%AD%B8%E7%BF%92%E6%A8%A1%E5%BC%8F-132422865.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:24:22+08:00",
+          "summary": "商傳媒｜葉安庭／綜合外電報導科技巨頭 Google 週四宣布攜手美國四所頂尖商學院，共同成立「AI in Education Observatory」，正式將人工智慧全面導入高等教育的核心課程。這項合",
+          "additional_sources": []
+        },
+        {
+          "title": "黃仁勳認晶片走私！「不敗教主」提醒：6大台廠輝達營收占比最高恐受打擊",
+          "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%AA%8D%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E4%B8%8D%E6%95%97%E6%95%99%E4%B8%BB-%E6%8F%90%E9%86%92-6%E5%A4%A7%E5%8F%B0%E5%BB%A0%E8%BC%9D%E9%81%94%E7%87%9F%E6%94%B6%E5%8D%A0%E6%AF%94%E6%9C%80%E9%AB%98%E6%81%90%E5%8F%97%E6%89%93%E6%93%8A-131615725.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:16:15+08:00",
+          "summary": "輝達執行長黃仁勳3日出席美國參議院聽證會，坦言搭載輝達晶片的電腦確實遭到走私。陳重銘指出，供應鏈上下游受影響程度並不一致，高單一客戶依賴度廠商風險較大。",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "輝達",
+        "仁勳",
+        "美國",
+        "黃仁",
+        "ai"
+      ],
+      "article_count": 12,
+      "articles": [
+        {
+          "title": "輝達晶片案燒向盧特尼克！《Axios》引共和黨幕僚：黨內拉他下台聲浪升溫",
+          "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E6%A1%88%E7%87%92%E5%90%91%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B-axios-%E5%BC%95%E5%85%B1%E5%92%8C%E9%BB%A8%E5%B9%95%E5%83%9A-%E9%BB%A8%E5%85%A7%E6%8B%89%E4%BB%96%E4%B8%8B%E5%8F%B0%E8%81%B2%E6%B5%AA%E5%8D%87%E6%BA%AB-142828165.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:28:28+08:00",
+          "summary": "輝達晶片疑違規流入中國案延燒，國會下一步鎖定商務部長盧特尼克應詢。 商務部被指阻撓FBI調查，未配合訪談次長凱斯勒；部方駁斥指控，稱一向與司法部合作。 民主黨擬明年1月介入調查，共和黨內對是否拉盧特尼",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6680824",
+              "title": "輝達晶片案燒向盧特尼克！《Axios》引共和黨幕僚：黨內拉他下台聲浪升溫"
+            }
+          ]
+        },
+        {
+          "title": "AI大幅降低駭客門檻 專家促企業將資安列商業風險",
+          "link": "https://tw.stock.yahoo.com/news/ai%E5%A4%A7%E5%B9%85%E9%99%8D%E4%BD%8E%E9%A7%AD%E5%AE%A2%E9%96%80%E6%AA%BB-%E5%B0%88%E5%AE%B6%E4%BF%83%E4%BC%81%E6%A5%AD%E5%B0%87%E8%B3%87%E5%AE%89%E5%88%97%E5%95%86%E6%A5%AD%E9%A2%A8%E9%9A%AA-153104054.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T23:31:04+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導人工智慧技術快速演進，不僅改變企業運作模式，也成為網路犯罪集團手中的利器。外媒報導指出，駭客正利用 AI 加速攻擊的速度、規模與複雜度，同時顯著壓低了發動攻擊的",
+          "additional_sources": []
+        },
+        {
+          "title": "出售北京工廠後  資生堂再宣布12月底上海工廠停產",
+          "link": "https://tw.stock.yahoo.com/news/%E5%87%BA%E5%94%AE%E5%8C%97%E4%BA%AC%E5%B7%A5%E5%BB%A0%E5%BE%8C-%E8%B3%87%E7%94%9F%E5%A0%82%E5%86%8D%E5%AE%A3%E5%B8%8312%E6%9C%88%E5%BA%95%E4%B8%8A%E6%B5%B7%E5%B7%A5%E5%BB%A0%E5%81%9C%E7%94%A2-144240172.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:42:40+08:00",
+          "summary": "（中央社台北2026年12月4日電）日本化妝品公司資生堂今天宣布，將於本月底停止中國上海子公司工廠的生產，此舉是為優化生產和物流體制，提高全球工廠的整體產能利用率，並改善成本效益。資生堂於11月還出售",
+          "additional_sources": []
+        },
+        {
+          "title": "歐洲光子晶片商用卡關 前艾司摩爾執行長提 20 億歐元建廠計畫",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%85%89%E5%AD%90%E6%99%B6%E7%89%87%E5%95%86%E7%94%A8%E5%8D%A1%E9%97%9C-%E5%89%8D%E8%89%BE%E5%8F%B8%E6%91%A9%E7%88%BE%E5%9F%B7%E8%A1%8C%E9%95%B7%E6%8F%90-20-%E5%84%84%E6%AD%90%E5%85%83%E5%BB%BA%E5%BB%A0%E8%A8%88%E7%95%AB-142653028.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:26:53+08:00",
+          "summary": "圖／本報資料庫商傳媒｜葉安庭／綜合外電報導聚集超過 900 名業界人士的歐洲積體光子峰會（PIC Summit Europe）近日落幕，歐洲光子學（以光子取代電子傳輸訊號的技術）產業面臨的規模化瓶頸成",
+          "additional_sources": []
+        },
+        {
+          "title": "3D列印切入航太與消費電子量產 技術應用超越傳統設備商市場",
+          "link": "https://tw.stock.yahoo.com/news/3d%E5%88%97%E5%8D%B0%E5%88%87%E5%85%A5%E8%88%AA%E5%A4%AA%E8%88%87%E6%B6%88%E8%B2%BB%E9%9B%BB%E5%AD%90%E9%87%8F%E7%94%A2-%E6%8A%80%E8%A1%93%E6%87%89%E7%94%A8%E8%B6%85%E8%B6%8A%E5%82%B3%E7%B5%B1%E8%A8%AD%E5%82%99%E5%95%86%E5%B8%82%E5%A0%B4-140814142.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:08:14+08:00",
+          "summary": "商傳媒｜林昭衡／綜合外電報導3D列印技術的應用版圖正在快速擴散，其普及速度甚至超越了專門提供3D列印設備與材料的傳統產業規模。 根據外媒《3DPrint.com》分析，過去評估3D列印市場成功與否的標",
+          "additional_sources": []
+        },
+        {
+          "title": "歐盟對中國輪胎及感熱紙課反補貼稅　稅率最高70.5%",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E7%9B%9F%E5%B0%8D%E4%B8%AD%E5%9C%8B%E8%BC%AA%E8%83%8E%E5%8F%8A%E6%84%9F%E7%86%B1%E7%B4%99%E8%AA%B2%E5%8F%8D%E8%A3%9C%E8%B2%BC%E7%A8%85-%E7%A8%85%E7%8E%87%E6%9C%80%E9%AB%9870-5-140731902.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:07:31+08:00",
+          "summary": "（中央社布魯塞爾2026年12月4日綜合外電報導）歐洲聯盟執行委員會（European Commission）今天表示，歐盟對部分從中國進口的輪胎與輕量感熱紙產品課徵反補貼稅，以保護歐洲生產商免受其所",
+          "additional_sources": []
+        },
+        {
+          "title": "比爾蓋茲致函美國議員　籲將AI列為下屆國會優先要務",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AF%94%E7%88%BE%E8%93%8B%E8%8C%B2%E8%87%B4%E5%87%BD%E7%BE%8E%E5%9C%8B%E8%AD%B0%E5%93%A1-%E7%B1%B2%E5%B0%87ai%E5%88%97%E7%82%BA%E4%B8%8B%E5%B1%86%E5%9C%8B%E6%9C%83%E5%84%AA%E5%85%88%E8%A6%81%E5%8B%99-134910355.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:49:10+08:00",
+          "summary": "（中央社華盛頓2026年12月4日綜合外電報導）科技界重量級人物比爾蓋茲（Bill Gates）敦促美國國會針對人工智慧（AI）採取行動，並告訴現任及即將上任的國會議員，AI應成為他們的「最優先要務」",
+          "additional_sources": []
+        },
+        {
+          "title": "路透：陳吉寧落馬後  2間國資支持AI公司叫停香港上市計畫",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%AF%E9%80%8F-%E9%99%B3%E5%90%89%E5%AF%A7%E8%90%BD%E9%A6%AC%E5%BE%8C-2%E9%96%93%E5%9C%8B%E8%B3%87%E6%94%AF%E6%8C%81ai%E5%85%AC%E5%8F%B8%E5%8F%AB%E5%81%9C%E9%A6%99%E6%B8%AF%E4%B8%8A%E5%B8%82%E8%A8%88%E7%95%AB-134808038.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:48:08+08:00",
+          "summary": "（中央社台北2026年12月4日電）路透社引述消息人士報導，上海市委書記陳吉寧落馬後不久，2間曾獲上海官方資金支持的人工智慧（AI）初創公司叫停香港上市計畫，中國當局加強審查曾經獲陳吉寧支持的科技投資",
+          "additional_sources": []
+        },
+        {
+          "title": "校園AI偵測工具準確率僅六成 非母語學生遭誤判率破六成",
+          "link": "https://tw.stock.yahoo.com/news/%E6%A0%A1%E5%9C%92ai%E5%81%B5%E6%B8%AC%E5%B7%A5%E5%85%B7%E6%BA%96%E7%A2%BA%E7%8E%87%E5%83%85%E5%85%AD%E6%88%90-%E9%9D%9E%E6%AF%8D%E8%AA%9E%E5%AD%B8%E7%94%9F%E9%81%AD%E8%AA%A4%E5%88%A4%E7%8E%87%E7%A0%B4%E5%85%AD%E6%88%90-133446039.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:34:46+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導隨著生成式人工智慧普及，許多學校引進軟體抓學生作弊，但最新研究顯示，這些工具的判讀能力相當有限。刊登於《International Journal for Educa",
+          "additional_sources": []
+        },
+        {
+          "title": "共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」",
+          "link": "https://news.cnyes.com/news/id/6680837",
+          "source": "cnyes",
+          "pubdate": "2026-12-04T22:54:42+08:00",
+          "summary": "鉅亨網編譯王貞懿2026-12-04 22:54\n據《CNBC》報導，美國共和黨參議員克拉默 (Kevin Cramer) 周五 (4 日) 批評，輝達 (NVDA-US) 執行長黃仁勳與中國走得太近，沒有充分正視與中國做生意的國安風險。他也認同晶片廠難以追查產品最終由誰使用，認為美國政府可能得承擔…",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 黃仁勳國會聽證後風暴未歇！CNBC：輝達股",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1796391957.A.3DB.html",
+          "source": "ptt",
+          "pubdate": "2026-12-04T21:45:54+08:00",
+          "summary": "原文標題：\n請勿刪減或自創標題，違者4-1處分，此行請刪除\n黃仁勳國會聽證後風暴未歇！CNBC：輝達股價恐陷停滯，未來還有更多調查等著他\n原文連結：\n網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分\n。\nhttps://www.storm.mg/article/11187976\n發布時…",
+          "additional_sources": []
+        },
+        {
+          "title": "Re: [情報] 輝達延後提交10-Q表格，原因尚不清楚",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1796398554.A.393.html",
+          "source": "ptt",
+          "pubdate": "2026-12-04T23:35:52+08:00",
+          "summary": "我問Gemini對於這件事真假\n\n美東時間 12 月 4 日的交易日與 SEC 系統收件時間尚未完全結束，且輝達官方尚未正式發布聲明或提交逾期申報通知（Form 12b-25），因此是否正式錯過法定期限，仍需以美東時間今日收盤後 SEC 系統的最終收件紀錄為準。\n過往申報慣例\n（美股收盤後 1 至…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US MSFT 微軟",
+      "keywords": [
+        "ai",
+        "點",
+        "輝達",
+        "美國",
+        "4"
+      ],
+      "article_count": 3,
+      "articles": [
+        {
+          "title": "AI與科技股占比低　倫敦FTSE 100首破1萬1千點",
+          "link": "https://tw.stock.yahoo.com/news/ai%E8%88%87%E7%A7%91%E6%8A%80%E8%82%A1%E5%8D%A0%E6%AF%94%E4%BD%8E-%E5%80%AB%E6%95%A6ftse-100%E9%A6%96%E7%A0%B41%E8%90%AC1%E5%8D%83%E9%BB%9E-150343565.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T23:03:43+08:00",
+          "summary": "（中央社記者陳韻聿倫敦2026年12月4日專電）倫敦股市FTSE 100指數今天盤中首度站上1萬1000點，創1984年推出以來新高。市場分析，FTSE 100對人工智慧（AI）與高科技股的曝險程度較",
+          "additional_sources": []
+        },
+        {
+          "title": "消費者改用AI找店家 數位行銷推入選計畫搶攻推薦榜",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B6%88%E8%B2%BB%E8%80%85%E6%94%B9%E7%94%A8ai%E6%89%BE%E5%BA%97%E5%AE%B6-%E6%95%B8%E4%BD%8D%E8%A1%8C%E9%8A%B7%E6%8E%A8%E5%85%A5%E9%81%B8%E8%A8%88%E7%95%AB%E6%90%B6%E6%94%BB%E6%8E%A8%E8%96%A6%E6%A6%9C-150111110.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T23:01:11+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導消費者尋找在地商家的習慣正迎來劇烈轉變。過去一年中，使用人工智慧工具尋找在地商家的美國消費者比例已從 6% 暴增至 45%，顯示傳統搜尋引擎逐步將舞台讓給對話式助理。",
+          "additional_sources": []
+        },
+        {
+          "title": "微軟公開內部AI工作流實務 新人到職背景調查由19小時縮至2小時",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BE%AE%E8%BB%9F%E5%85%AC%E9%96%8B%E5%85%A7%E9%83%A8ai%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%AF%A6%E5%8B%99-%E6%96%B0%E4%BA%BA%E5%88%B0%E8%81%B7%E8%83%8C%E6%99%AF%E8%AA%BF%E6%9F%A5%E7%94%B119%E5%B0%8F%E6%99%82%E7%B8%AE%E8%87%B32%E5%B0%8F%E6%99%82-133540217.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T21:35:40+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導企業導入人工智慧不再只是單純呼叫聊天機器人，而是朝向自動執行多步驟任務的 AI Agent（人工智慧代理，即具備自主規劃與執行任務能力的軟體系統）深度發展。微軟（",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US AVGO 博通",
+      "keywords": [
+        "輝達",
+        "4",
+        "點",
+        "美國",
+        "仁勳"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "黃仁勳風暴再發酵！美股開盤輝達重挫7.86%　費半崩逾6%",
+          "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%A2%A8%E6%9A%B4%E5%86%8D%E7%99%BC%E9%85%B5-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A4%E8%BC%9D%E9%81%94%E9%87%8D%E6%8C%AB7-86-%E8%B2%BB%E5%8D%8A%E5%B4%A9%E9%80%BE6-145938350.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:59:38+08:00",
+          "summary": "美股4日開盤走勢慘烈，輝達執行長黃仁勳於12月3日赴美國參議院接受長達3小時公開聽證會，引發全世界矚目，輝達（NVIDIA）股價遭重挫7.86%，費城半導體指數大跌6.05%，台積電ADR也下跌3.8",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US TSM 台積電 ADR",
+      "keywords": [
+        "下跌",
+        "指數",
+        "4",
+        "美元",
+        "美國"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4-%E9%9D%9E%E8%BE%B2%E7%88%86%E5%86%B7%E4%B9%9F%E9%9B%A3%E6%AD%A2%E8%B7%8C-%E8%BC%9D%E9%81%94%E5%82%B3%E5%BB%B6%E4%BA%A4%E5%AD%A3%E5%A0%B1-ai%E8%82%A1%E8%B3%A3%E5%A3%93%E5%BB%B6%E7%87%92-145007384.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-04T22:50:07+08:00",
+          "summary": "美股開盤承壓，OpenAI營收不如預期與輝達可能延後申報財報，拖累AI、科技股走弱，費半跌逾5% 美國11月非農就業減少6,000人，市場削弱Fed下周升息2碼押注，美債殖利率降至5.03% 輝達跌逾",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6680678",
+              "title": "〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "market": "US"
+}
