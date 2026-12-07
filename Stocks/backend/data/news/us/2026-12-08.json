@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:36:06.296319",
+  "group_count": 5,
+  "total_articles": 38,
+  "groups": [
+    {
+      "group": "US MSFT 微軟",
+      "keywords": [
+        "ai",
+        "輝達",
+        "台股",
+        "美國",
+        "報導"
+      ],
+      "article_count": 20,
+      "articles": [
+        {
+          "title": "換AI Agent免從頭來過？輝達、微軟、OpenAI組聯盟推資料互通",
+          "link": "https://tw.stock.yahoo.com/news/%E6%8F%9Bai-agnet%E5%85%8D%E5%BE%9E%E9%A0%AD%E4%BE%86%E9%81%8E-%E8%BC%9D%E9%81%94-%E5%BE%AE%E8%BB%9F-openai%E7%B5%84%E8%81%AF%E7%9B%9F%E6%8E%A8%E8%B3%87%E6%96%99%E4%BA%92%E9%80%9A-174117052.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:41:17+08:00",
+          "summary": "輝達、微軟、OpenAI 與 Notion 組聯盟，推動不同 AI 代理共享資料與工作脈絡。 四家公司承諾擴大支援新舊互通標準，並邀其他業者加入。 Notion 稱上月 AI 代理產生的資料量已超過人",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683698",
+              "title": "換AI Agent免從頭來過？輝達、微軟、OpenAI組聯盟推資料互通"
+            }
+          ]
+        },
+        {
+          "title": "馬斯克也有過不了的關！《巴隆周刊》解讀特斯拉、SpaceX合併破局",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B%E4%B9%9F%E6%9C%89%E9%81%8E%E4%B8%8D%E4%BA%86%E7%9A%84%E9%97%9C-%E5%B7%B4%E9%9A%86%E5%91%A8%E5%88%8A-%E8%A7%A3%E8%AE%80%E7%89%B9%E6%96%AF%E6%8B%89-spacex%E5%90%88%E4%BD%B5%E7%A0%B4%E5%B1%80-170138913.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:01:38+08:00",
+          "summary": "特斯拉與 SpaceX 因估值等條件談不攏，合併案告吹。 特斯拉股東原可取得合併後約半數股權，但特斯拉只貢獻約一成預估獲利。 《巴隆周刊》指出，SpaceX 股價一旦走低，特斯拉股東的換股溢價也可能縮",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683695",
+              "title": "馬斯克也有過不了的關！《巴隆周刊》解讀特斯拉、SpaceX合併破局"
+            }
+          ]
+        },
+        {
+          "title": "Vertage資料顯示，超半數企業領導者擔憂十年內出現AI引發的人才短缺",
+          "link": "https://tw.stock.yahoo.com/news/vertage%E8%B3%87%E6%96%99%E9%A1%AF%E7%A4%BA-%E8%B6%85%E5%8D%8A%E6%95%B8%E4%BC%81%E6%A5%AD%E9%A0%98%E5%B0%8E%E8%80%85%E6%93%94%E6%86%82%E5%8D%81%E5%B9%B4%E5%85%A7%E5%87%BA%E7%8F%BEai%E5%BC%95%E7%99%BC%E7%9A%84%E4%BA%BA%E6%89%8D%E7%9F%AD%E7%BC%BA-193300906.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T03:33:00+08:00",
+          "summary": "倫敦, December 07, 2026--(美國商業資訊)--Vertage發表的最新全球研究顯示，超過半數(51%)的企業決策者擔心，未來五到十年內其所在企業將面臨由AI引發的人才短缺。研究還發",
+          "additional_sources": []
+        },
+        {
+          "title": "Rimini Street宣布資本報酬活動",
+          "link": "https://tw.stock.yahoo.com/news/rimini-street%E5%AE%A3%E5%B8%83%E8%B3%87%E6%9C%AC%E5%A0%B1%E9%85%AC%E6%B4%BB%E5%8B%95-191400174.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T03:14:00+08:00",
+          "summary": "拉斯維加斯, December 07, 2026--(美國商業資訊)--端對端企業軟體支援、代管服務與代理式AI企業資源規劃(ERP)創新解決方案的全球供應商以及Oracle、SAP和VMware軟體",
+          "additional_sources": []
+        },
+        {
+          "title": "巴菲特十年前豪賭應驗 近九成主動型基金長期績效難敵標普500",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8D%81%E5%B9%B4%E5%89%8D%E8%B1%AA%E8%B3%AD%E6%87%89%E9%A9%97-%E8%BF%91%E4%B9%9D%E6%88%90%E4%B8%BB%E5%8B%95%E5%9E%8B%E5%9F%BA%E9%87%91%E9%95%B7%E6%9C%9F%E7%B8%BE%E6%95%88%E9%9B%A3%E6%95%B5%E6%A8%99%E6%99%AE500-184854239.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:48:54+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導傳奇投資家巴菲特於 2026 年 12 月以 96 歲高齡逝世，他生前倡導的被動指數投資理念與經典賭局，再次成為華爾街與散戶熱議的焦點。 回顧 2007 年，",
+          "additional_sources": []
+        },
+        {
+          "title": "Options為全美股票市場提供23×5的市場數據覆蓋",
+          "link": "https://tw.stock.yahoo.com/news/options%E7%82%BA%E5%85%A8%E7%BE%8E%E8%82%A1%E7%A5%A8%E5%B8%82%E5%A0%B4%E6%8F%90%E4%BE%9B23-5%E7%9A%84%E5%B8%82%E5%A0%B4%E6%95%B8%E6%93%9A%E8%A6%86%E8%93%8B-183100488.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:31:00+08:00",
+          "summary": "紐約，多倫多，倫敦，香港, December 07, 2026--(美國商業資訊)--為資本市場機構提供市場數據、交易基礎設施、人工智慧及安全解決方案的領先供應商Options Technology",
+          "additional_sources": []
+        },
+        {
+          "title": "電競筆電不插電效能腰斬？電力限制與電池壽命成關鍵",
+          "link": "https://tw.stock.yahoo.com/news/%E9%9B%BB%E7%AB%B6%E7%AD%86%E9%9B%BB%E4%B8%8D%E6%8F%92%E9%9B%BB%E6%95%88%E8%83%BD%E8%85%B0%E6%96%AC-%E9%9B%BB%E5%8A%9B%E9%99%90%E5%88%B6%E8%88%87%E9%9B%BB%E6%B1%A0%E5%A3%BD%E5%91%BD%E6%88%90%E9%97%9C%E9%8D%B5-182821351.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:28:21+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導許多電競筆電玩家在拔掉電源供應器後，會立刻察覺到遊戲畫面變得卡頓。外媒《Engadget》指出，這是因為筆電製造商的電源管理設計與鋰電池本身的物理供電限制所",
+          "additional_sources": []
+        },
+        {
+          "title": "問世近27年 《薩爾達傳說 時之笛》奪回史上最高評分寶座",
+          "link": "https://tw.stock.yahoo.com/news/%E5%95%8F%E4%B8%96%E8%BF%9127%E5%B9%B4-%E8%96%A9%E7%88%BE%E9%81%94%E5%82%B3%E8%AA%AA-%E6%99%82%E4%B9%8B%E7%AC%9B-%E5%A5%AA%E5%9B%9E%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98%E8%A9%95%E5%88%86%E5%AF%B6%E5%BA%A7-180432012.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:04:32+08:00",
+          "summary": "商傳媒｜何映辰／台北報導即便距離 1998 年 11 月首度發行已過去近 27 年，經典冒險遊戲《薩爾達傳說 時之笛》至今仍穩坐電玩界的巔峰地位。這款以海拉魯王國冒險為核心的知名《薩爾達傳說》系列作品",
+          "additional_sources": []
+        },
+        {
+          "title": "巴菲特96歲辭世 馬克斯讚其留下最偉大教訓「等待的紀律」",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%B4%E8%8F%B2%E7%89%B996%E6%AD%B2%E8%BE%AD%E4%B8%96-%E9%A6%AC%E5%85%8B%E6%96%AF%E8%AE%9A%E5%85%B6%E7%95%99%E4%B8%8B%E6%9C%80%E5%81%89%E5%A4%A7%E6%95%99%E8%A8%93-%E7%AD%89%E5%BE%85%E7%9A%84%E7%B4%80%E5%BE%8B-180030709.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:00:30+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導傳奇投資家、波克夏前董事長巴菲特於12月1日逝世，享耆壽96歲。橡樹資本管理共同創辦人霍華德·馬克斯（Howard Marks）隨後在《金融時報》撰文悼念，直言巴菲特留給市",
+          "additional_sources": []
+        },
+        {
+          "title": "AI常誤讀正確資料 WebMCP標準揭露工具回應語意設計盲點",
+          "link": "https://tw.stock.yahoo.com/news/ai%E5%B8%B8%E8%AA%A4%E8%AE%80%E6%AD%A3%E7%A2%BA%E8%B3%87%E6%96%99-webmcp%E6%A8%99%E6%BA%96%E6%8F%AD%E9%9C%B2%E5%B7%A5%E5%85%B7%E5%9B%9E%E6%87%89%E8%AA%9E%E6%84%8F%E8%A8%AD%E8%A8%88%E7%9B%B2%E9%BB%9E-174220734.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:42:20+08:00",
+          "summary": "圖／示意圖商傳媒｜葉安庭／綜合外電報導即便底層結構化資料完全無誤，AI 助理仍可能因為工具回應缺乏足夠的領域語意結構，進而推導出誤導性的結論。開源旅遊預訂展示專案 Trip Workbench 維護者",
+          "additional_sources": []
+        },
+        {
+          "title": "AI催生新興職缺 前進部署工程師職缺暴增十倍",
+          "link": "https://tw.stock.yahoo.com/news/ai%E5%82%AC%E7%94%9F%E6%96%B0%E8%88%88%E8%81%B7%E7%BC%BA-%E5%89%8D%E9%80%B2%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B%E5%B8%AB%E8%81%B7%E7%BC%BA%E6%9A%B4%E5%A2%9E%E5%8D%81%E5%80%8D-173956439.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:39:56+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導企業導入人工智慧（AI）的浪潮正在重塑科技業的就業市場。根據勞動力數據分析機構 Lightcast 的統計，2026 年 1 月至 8 月期間，「前進部署工程師",
+          "additional_sources": []
+        },
+        {
+          "title": "歐洲太空總署推月球通訊星系 部署衛星搶攻地外導航商機",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%A4%AA%E7%A9%BA%E7%B8%BD%E7%BD%B2%E6%8E%A8%E6%9C%88%E7%90%83%E9%80%9A%E8%A8%8A%E6%98%9F%E7%B3%BB-%E9%83%A8%E7%BD%B2%E8%A1%9B%E6%98%9F%E6%90%B6%E6%94%BB%E5%9C%B0%E5%A4%96%E5%B0%8E%E8%88%AA%E5%95%86%E6%A9%9F-173618345.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:36:18+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導歐洲太空總署（ESA）正推動一項名為 the Moonlight initiative 的大型計畫，預計在月球軌道部署衛星通訊與導航系統，為人類建立常態且永續的月",
+          "additional_sources": []
+        },
+        {
+          "title": "巴菲特生前示警美元貶值風險 直指政府不斷印鈔將侵蝕購買力",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%B4%E8%8F%B2%E7%89%B9%E7%94%9F%E5%89%8D%E7%A4%BA%E8%AD%A6%E7%BE%8E%E5%85%83%E8%B2%B6%E5%80%BC%E9%A2%A8%E9%9A%AA-%E7%9B%B4%E6%8C%87%E6%94%BF%E5%BA%9C%E4%B8%8D%E6%96%B7%E5%8D%B0%E9%88%94%E5%B0%87%E4%BE%B5%E8%9D%95%E8%B3%BC%E8%B2%B7%E5%8A%9B-173556382.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:35:56+08:00",
+          "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導傳奇投資家、波克夏前董事長兼執行長巴菲特（Warren Buffett）於 12 月 1 日以 96 歲高齡辭世。外媒回顧他生前最後一次以執行長身分主持股東會的發",
+          "additional_sources": []
+        },
+        {
+          "title": "量子威脅逼近全球掀加密升級潮 美示警加速後量子演算法轉換",
+          "link": "https://tw.stock.yahoo.com/news/%E9%87%8F%E5%AD%90%E5%A8%81%E8%84%85%E9%80%BC%E8%BF%91%E5%85%A8%E7%90%83%E6%8E%80%E5%8A%A0%E5%AF%86%E5%8D%87%E7%B4%9A%E6%BD%AE-%E7%BE%8E%E7%A4%BA%E8%AD%A6%E5%8A%A0%E9%80%9F%E5%BE%8C%E9%87%8F%E5%AD%90%E6%BC%94%E7%AE%97%E6%B3%95%E8%BD%89%E6%8F%9B-173327580.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:33:27+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導面對量子運算技術快速發展對現行網路安全的潛在威脅，全球資安防禦正掀起新一波「換鎖」競賽。美國國家安全局（NSA）與多家科技巨頭近日接連發出警示，呼籲各界立即加快轉移至「後",
+          "additional_sources": []
+        },
+        {
+          "title": "開源平台 Left to Solve 靠分散式 AI 解出逾 2.5 萬道數學題",
+          "link": "https://tw.stock.yahoo.com/news/%E9%96%8B%E6%BA%90%E5%B9%B3%E5%8F%B0-left-solve-%E9%9D%A0%E5%88%86%E6%95%A3%E5%BC%8F-ai-171936198.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:19:36+08:00",
+          "summary": "圖／本報資料庫商傳媒｜林昭衡／綜合外電報導開源數學驗證平台 Left to Solve 自 11 月底上線以來，吸引全球開發者利用各自的 AI Agent 投入解題。截至今日，該平台收錄的 6 萬 2",
+          "additional_sources": []
+        },
+        {
+          "title": "量子運算威脅逼近 美科技巨頭聯手推動後量子密碼升級",
+          "link": "https://tw.stock.yahoo.com/news/%E9%87%8F%E5%AD%90%E9%81%8B%E7%AE%97%E5%A8%81%E8%84%85%E9%80%BC%E8%BF%91-%E7%BE%8E%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E8%81%AF%E6%89%8B%E6%8E%A8%E5%8B%95%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%E5%8D%87%E7%B4%9A-165133179.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:51:33+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導隨著前沿人工智慧技術加速數學分析與密碼破解能力，現行網路加密體系面臨前所未有的瓦解風險。美國國家安全局（NSA）近期緊急呼籲產業加速轉向後量子密碼學，這項行",
+          "additional_sources": []
+        },
+        {
+          "title": "標普500權重過度集中科技股 專家警示轉向現金與高股息防禦",
+          "link": "https://tw.stock.yahoo.com/news/%E6%A8%99%E6%99%AE500%E6%AC%8A%E9%87%8D%E9%81%8E%E5%BA%A6%E9%9B%86%E4%B8%AD%E7%A7%91%E6%8A%80%E8%82%A1-%E5%B0%88%E5%AE%B6%E8%AD%A6%E7%A4%BA%E8%BD%89%E5%90%91%E7%8F%BE%E9%87%91%E8%88%87%E9%AB%98%E8%82%A1%E6%81%AF%E9%98%B2%E7%A6%A6-164959656.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:49:59+08:00",
+          "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導美股主要指數雖然呈現反彈，但市場潛藏的集中度風險正引發關注。Quill Intelligence, LLC 執行長兼首席策略師 Danielle DiMartin",
+          "additional_sources": []
+        },
+        {
+          "title": "獨立遊戲掀反AI浪潮 澳洲團隊用不到0.1%程式碼惹議",
+          "link": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E7%AB%8B%E9%81%8A%E6%88%B2%E6%8E%80%E5%8F%8Dai%E6%B5%AA%E6%BD%AE-%E6%BE%B3%E6%B4%B2%E5%9C%98%E9%9A%8A%E7%94%A8%E4%B8%8D%E5%88%B00-1-%E7%A8%8B%E5%BC%8F%E7%A2%BC%E6%83%B9%E8%AD%B0-163017017.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:30:17+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導以《Untitled Goose Game》聞名的澳洲四人獨立遊戲開發團隊 House House，近期因坦承在新作《Big Walk》開發過程中使用生成式",
+          "additional_sources": []
+        },
+        {
+          "title": "自製復古電腦效能飆 16 倍 結合現代晶片重現經典運算",
+          "link": "https://tw.stock.yahoo.com/news/%E8%87%AA%E8%A3%BD%E5%BE%A9%E5%8F%A4%E9%9B%BB%E8%85%A6%E6%95%88%E8%83%BD%E9%A3%86-16-%E5%80%8D-%E7%B5%90%E5%90%88%E7%8F%BE%E4%BB%A3%E6%99%B6%E7%89%87%E9%87%8D%E7%8F%BE%E7%B6%93%E5%85%B8%E9%81%8B%E7%AE%97-161046028.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:10:46+08:00",
+          "summary": "商傳媒｜何映辰／台北報導復古運算硬體迎來全新玩法。一名電子愛好者打造出一台名為 Ember65 的客製化電腦，成功將經典 8 位元架構與現代硬體整合，不僅搭載自行設計的處理器、顯示硬體與作業系統，基準",
+          "additional_sources": []
+        },
+        {
+          "title": "歐洲新創募資大增六成 早期投資卻罕見萎縮三成",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E6%96%B0%E5%89%B5%E5%8B%9F%E8%B3%87%E5%A4%A7%E5%A2%9E%E5%85%AD%E6%88%90-%E6%97%A9%E6%9C%9F%E6%8A%95%E8%B3%87%E5%8D%BB%E7%BD%95%E8%A6%8B%E8%90%8E%E7%B8%AE%E4%B8%89%E6%88%90-160603283.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:06:03+08:00",
+          "summary": "圖／示意圖商傳媒｜葉安庭／綜合外電報導歐洲創投機構 Atomico 發布最新《State of European Tech 2026》報告指出，2026 年歐洲新創企業投資總額預計將達 810 億美元",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "美元",
+        "12",
+        "3",
+        "1",
+        "月"
+      ],
+      "article_count": 15,
+      "articles": [
+        {
+          "title": "標普市值縮水12%近三分之二來自輝達、美光、博通！匯豐：年底有望漂亮反彈",
+          "link": "https://tw.stock.yahoo.com/news/%E6%A8%99%E6%99%AE%E5%B8%82%E5%80%BC%E7%B8%AE%E6%B0%B412-%E8%BF%91%E4%B8%89%E5%88%86%E4%B9%8B%E4%BA%8C%E4%BE%86%E8%87%AA%E8%BC%9D%E9%81%94-%E7%BE%8E%E5%85%89-%E5%8D%9A%E9%80%9A-%E5%8C%AF%E8%B1%90-194612254.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T03:46:12+08:00",
+          "summary": "標普500自10月6日至11月20日市值縮水12%，近三分之二來自輝達、美光、博通。 凱特納稱賣壓集中少數個股，等權重指數11月跌不到0.4%，整體市場仍穩健。 聯準會周三預料升息1碼，凱特納認為會後",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683629",
+              "title": "標普市值縮水12%近三分之二來自輝達、美光、博通！匯豐：年底有望漂亮反彈"
+            }
+          ]
+        },
+        {
+          "title": "市場已先踩煞車Fed還要升息？債券投資人憂經濟被推向衰退",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B8%82%E5%A0%B4%E5%B7%B2%E5%85%88%E8%B8%A9%E7%85%9E%E8%BB%8Afed%E9%82%84%E8%A6%81%E5%8D%87%E6%81%AF-%E5%82%B5%E5%88%B8%E6%8A%95%E8%B3%87%E4%BA%BA%E6%86%82%E7%B6%93%E6%BF%9F%E8%A2%AB%E6%8E%A8%E5%90%91%E8%A1%B0%E9%80%80-183003797.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:30:03+08:00",
+          "summary": "Fed本周預料再升息1碼，市場憂金融情勢已先收緊80個基點，恐令放緩中的美國經濟承壓。 高盛估今年緊縮多來自美元走強、10年期美債殖利率攀升與股價下跌，11月第二周AI疑慮更使股市重挫。 債券投資人趨",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683713",
+              "title": "市場已先踩煞車Fed還要升息？債券投資人憂經濟被推向衰退"
+            }
+          ]
+        },
+        {
+          "title": "法遵長管得動黃仁勳？輝達委託獵才公司尋人 實權成焦點",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B3%95%E9%81%B5%E9%95%B7%E7%AE%A1%E5%BE%97%E5%8B%95%E9%BB%83%E4%BB%81%E5%8B%B3-%E8%BC%9D%E9%81%94%E5%A7%94%E8%A8%97%E7%8D%B5%E6%89%8D%E5%85%AC%E5%8F%B8%E5%B0%8B%E4%BA%BA-%E5%AF%A6%E6%AC%8A%E6%88%90%E7%84%A6%E9%BB%9E-173710779.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:37:10+08:00",
+          "summary": "輝達委託Russell Reynolds尋找首任法遵長，將向黃仁勳與董事會雙重報告 獵才業者憂候選人質疑新職位是否有實權；輝達稱正評估外部人選 此職位在黃仁勳爭議、晶片出口管制壓力與10-Q延後申報下",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683714",
+              "title": "法遵長管得動黃仁勳？輝達委託獵才公司尋人 實權成焦點"
+            }
+          ]
+        },
+        {
+          "title": "紐約Fed調查：一年通膨預期降至3.5% 美國民眾卻更怕自己丟工作",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B4%90%E7%B4%84fed%E8%AA%BF%E6%9F%A5-%E5%B9%B4%E9%80%9A%E8%86%A8%E9%A0%90%E6%9C%9F%E9%99%8D%E8%87%B33-5-%E7%BE%8E%E5%9C%8B%E6%B0%91%E7%9C%BE%E5%8D%BB%E6%9B%B4%E6%80%95%E8%87%AA%E5%B7%B1%E4%B8%9F%E5%B7%A5%E4%BD%9C-170008899.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:00:08+08:00",
+          "summary": "紐約聯準銀行11月調查：一年通膨預期3.9%降至3.5%，三年降至3.2%，五年維持3% 受訪者認為未來一年整體失業率上升機率下降，但自身非自願失業機率升至2025年3月來高點 家庭對財務與借貸信心轉",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6683680",
+              "title": "紐約Fed調查：一年通膨預期降至3.5% 美國民眾卻更怕自己丟工作"
+            }
+          ]
+        },
+        {
+          "title": "全支付乘車碼開通桃捷　LINE Pay串起3大電信",
+          "link": "https://tw.news.yahoo.com/%E5%85%A8%E6%94%AF%E4%BB%98%E4%B9%98%E8%BB%8A%E7%A2%BC%E9%96%8B%E9%80%9A%E6%A1%83%E6%8D%B7-line-pay%E4%B8%B2%E8%B5%B73%E5%A4%A7%E9%9B%BB%E4%BF%A1-185144633.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:51:44+08:00",
+          "summary": "搭乘桃園捷運可使用電子支付乘車碼過閘，限時回饋10%點數(圖/全支付 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "開立數位帳戶攢一桶金　入手行李箱賺優存利率",
+          "link": "https://tw.news.yahoo.com/%E9%96%8B%E7%AB%8B%E6%95%B8%E4%BD%8D%E5%B8%B3%E6%88%B6%E6%94%A2-%E6%A1%B6%E9%87%91-%E5%85%A5%E6%89%8B%E8%A1%8C%E6%9D%8E%E7%AE%B1%E8%B3%BA%E5%84%AA%E5%AD%98%E5%88%A9%E7%8E%87-185129082.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:51:29+08:00",
+          "summary": "開立數位帳戶成功就能拿好禮，樂天銀行大方送SNOOPY行李箱(圖/卡優新聞網)",
+          "additional_sources": []
+        },
+        {
+          "title": "小七Teddy LuLu賣萌　全家咀嚼系飲品嚐鮮",
+          "link": "https://tw.news.yahoo.com/%E5%B0%8F%E4%B8%83teddy-lulu%E8%B3%A3%E8%90%8C-%E5%85%A8%E5%AE%B6%E5%92%80%E5%9A%BC%E7%B3%BB%E9%A3%B2%E5%93%81%E5%9A%90%E9%AE%AE-185110351.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:51:10+08:00",
+          "summary": "喝咖啡還能加購可愛杯塞，「Teddy LuLu」新聯名將登場(圖/7-ELEVEN 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "萬家福泡麵熱銷榜出爐　大全聯火鍋牛肉片開吃",
+          "link": "https://tw.news.yahoo.com/%E8%90%AC%E5%AE%B6%E7%A6%8F%E6%B3%A1%E9%BA%B5%E7%86%B1%E9%8A%B7%E6%A6%9C%E5%87%BA%E7%88%90-%E5%A4%A7%E5%85%A8%E8%81%AF%E7%81%AB%E9%8D%8B%E7%89%9B%E8%82%89%E7%89%87%E9%96%8B%E5%90%83-185037828.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:50:37+08:00",
+          "summary": "冬天吃火鍋不能少肉片，來自4個國家的牛肉即日同步登場(圖/全聯集團 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "健保住院自付額調漲　元旦起單次最高6.3萬",
+          "link": "https://tw.news.yahoo.com/%E5%81%A5%E4%BF%9D%E4%BD%8F%E9%99%A2%E8%87%AA%E4%BB%98%E9%A1%8D%E8%AA%BF%E6%BC%B2-%E5%85%83%E6%97%A6%E8%B5%B7%E5%96%AE%E6%AC%A1%E6%9C%80%E9%AB%986-3%E8%90%AC-185020062.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:50:20+08:00",
+          "summary": "明年起住院醫療自付額單日、全年上限各調漲至6.3萬元、10.5萬元(圖/xframe)",
+          "additional_sources": []
+        },
+        {
+          "title": "晶華軒星級年菜賀新歲　凱華樓海陸珍饈慶團圓",
+          "link": "https://tw.news.yahoo.com/%E6%99%B6%E8%8F%AF%E8%BB%92%E6%98%9F%E7%B4%9A%E5%B9%B4%E8%8F%9C%E8%B3%80%E6%96%B0%E6%AD%B2-%E5%87%B1%E8%8F%AF%E6%A8%93%E6%B5%B7%E9%99%B8%E7%8F%8D%E9%A5%88%E6%85%B6%E5%9C%98%E5%9C%93-185006052.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:50:06+08:00",
+          "summary": "即將迎來2027農曆春節，各大飯店推出豐盛的外帶年菜(圖/台北晶華酒店 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "資安危機燒到保險業　台壽54萬筆資料被盜",
+          "link": "https://tw.news.yahoo.com/%E8%B3%87%E5%AE%89%E5%8D%B1%E6%A9%9F%E7%87%92%E5%88%B0%E4%BF%9D%E9%9A%AA%E6%A5%AD-%E5%8F%B0%E5%A3%BD54%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E8%A2%AB%E7%9B%9C-184952051.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:49:52+08:00",
+          "summary": "台灣人壽驚爆大規模個資外洩，1週內已有2家大型壽險傳出資安事件(圖/pexels)",
+          "additional_sources": []
+        },
+        {
+          "title": "夢時代星空音樂飆唱　誠品新店玩交換禮物",
+          "link": "https://tw.news.yahoo.com/%E5%A4%A2%E6%99%82%E4%BB%A3%E6%98%9F%E7%A9%BA%E9%9F%B3%E6%A8%82%E9%A3%86%E5%94%B1-%E8%AA%A0%E5%93%81%E6%96%B0%E5%BA%97%E7%8E%A9%E4%BA%A4%E6%8F%9B%E7%A6%AE%E7%89%A9-184747794.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:47:47+08:00",
+          "summary": "禮物節與日本人氣《麵包小偷》合作推出5款限定手機桌布(圖/誠品生活 提供)",
+          "additional_sources": []
+        },
+        {
+          "title": "《強勢美股特報》BAH,GME,TRU,MMS等5檔",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-bah-gme-tru-mms%E7%AD%895%E6%AA%94-180700845.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:07:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-08 02:07:07 數位內容中心 發佈Booz Allen（BAH.US）：成交價106.4美元，上漲3.82%，開盤104.83美元，盤中高點106.65美元",
+          "additional_sources": []
+        },
+        {
+          "title": "《強勢美股特報》META,ZTS,BR,EXPE等4檔",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-meta-zts-br-expe%E7%AD%894%E6%AA%94-170500125.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T01:05:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-08 01:05:46 數位內容中心 發佈Meta（META.US）：成交價654.38美元，上漲4.58%，開盤639.49美元，盤中高點659.08美元，盤中低",
+          "additional_sources": []
+        },
+        {
+          "title": "與SpaceX合併談崩！特斯拉盤中重挫近12% 拚獲利回升看這3件事",
+          "link": "https://tw.stock.yahoo.com/news/%E8%88%87spacex%E5%90%88%E4%BD%B5%E8%AB%87%E5%B4%A9-%E7%89%B9%E6%96%AF%E6%8B%89%E7%9B%A4%E4%B8%AD%E9%87%8D%E6%8C%AB%E8%BF%9112-%E6%8B%9A%E7%8D%B2%E5%88%A9%E5%9B%9E%E5%8D%87%E7%9C%8B%E9%80%993%E4%BB%B6%E4%BA%8B-162504377.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:25:04+08:00",
+          "summary": "特斯拉與 SpaceX 合併談判因估值等條件談不攏破局，盤中股價重挫近12%至363美元。 貝爾德將特斯拉目標價砍至375美元；OxCap亦下調至285美元。 市場焦點回到獲利與現金流，目前特斯拉20",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "零股",
+        "5",
+        "交易",
+        "0050",
+        "開盤"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "台股重挫2077點第4慘　零股新制首日交投熱絡",
+          "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB2077%E9%BB%9E%E7%AC%AC4%E6%85%98-%E9%9B%B6%E8%82%A1%E6%96%B0%E5%88%B6%E9%A6%96%E6%97%A5%E4%BA%A4%E6%98%93%E7%86%B1%E7%B5%A1-185056811.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T02:50:56+08:00",
+          "summary": "台股失守4萬點及3萬9千點關卡，寫下史上第4大單日收盤跌點(圖/卡優新聞網)",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US AMZN 亞馬遜",
+      "keywords": [
+        "美元",
+        "公司",
+        "成交",
+        "盤中",
+        "ai"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "《強勢美股特報》MORN,CELH,XRAY,BAH等10檔",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BC%B7%E5%8B%A2%E7%BE%8E%E8%82%A1%E7%89%B9%E5%A0%B1-morn-celh-xray-bah%E7%AD%8910%E6%AA%94-161600839.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-08T00:16:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-08 00:16:26 數位內容中心 發佈Morningstar（MORN.US）：成交價245.39美元，上漲3.93%，開盤246.95美元，盤中高點248.5",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US META Meta",
+      "keywords": [
+        "muse",
+        "meta",
+        "用戶",
+        "nowak",
+        "使用"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "Muse爆紅行情幾乎吐光、用戶卻越來越多！大摩：市場低估Meta了",
+          "link": "https://news.cnyes.com/news/id/6683567",
+          "source": "cnyes",
+          "pubdate": "2026-12-08T04:11:49+08:00",
+          "summary": "鉅亨網編譯王貞懿2026-12-08 04:11\n據《巴隆周刊》報導，Meta (META-US) 9 月推出消費者 AI 代理 Muse 後，股價一度大漲 27%，如今漲幅已幾乎全數回吐。摩根士丹利分析師 Brian Nowak 認為，市場低估了 Muse 的成長潛力。大摩估計，Muse 近 30…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "US"
+}
