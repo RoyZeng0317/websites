@@ -13,5 +13,6 @@ pandas>=2.0.0
 onnxruntime>=1.17.0
 lightgbm>=4.0.0
 mplfinance>=0.12.10b0
+six==1.17.0  # mplfinance imports six.moves at startup
 matplotlib>=3.8.0
 Pillow>=10.0.0
