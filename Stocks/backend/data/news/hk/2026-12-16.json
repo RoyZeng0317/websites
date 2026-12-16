@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:51:29.124526",
+  "group_count": 1,
+  "total_articles": 1,
+  "groups": [
+    {
+      "group": "HK 9988 阿里巴巴港股",
+      "keywords": [
+        "the",
+        "nvidia",
+        "輝達",
+        "to",
+        "ai"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "[新聞] Nvidia halts some China AI shipments",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1797385286.A.E06.html",
+          "source": "ptt",
+          "pubdate": "2026-12-16T09:41:24+08:00",
+          "summary": "原文標題：\n請勿刪減或自創標題，違者4-1處分，此行請刪除\nNvidia halts some China AI shipments\n原文連結：\n網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分\n。\nhttps://www.taipeitimes.com/News/biz/archiv…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "HK"
+}
