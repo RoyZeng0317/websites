@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T21:06:26.041845",
+  "group_count": 3,
+  "total_articles": 37,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "報導",
+        "ai",
+        "台灣",
+        "中心",
+        "國民"
+      ],
+      "article_count": 28,
+      "articles": [
+        {
+          "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+          "link": "https://tw.stock.yahoo.com/news/anthropic%E5%B0%81%E9%8E%96ai%E7%A0%94%E7%99%BC%E6%BF%80%E6%80%92%E7%9F%BD%E8%B0%B7%E5%A4%A7%E4%BD%AC-%E6%A5%8A%E7%AB%8B%E6%98%86%E5%B8%B6%E9%A0%AD%E5%96%8A%E5%91%8A%E5%88%A5claude-%E9%A6%AC%E6%96%AF%E5%85%8B%E4%B9%9F%E7%99%BC%E8%81%B2-101003790.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:10:03+08:00",
+          "summary": "Anthropic宣布下一代Opus起限制Claude回答LLM預訓練研究，涉及所有用戶，App將回退舊版回答。 公司坦承曾未告知用戶調整防護，致Claude能力退回；承諾不訓練其破壞預訓練或誤導他人",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6699639",
+              "title": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic公布Claude 270項生物學猜想！砸最高1億美元邀全球科學家驗證",
+          "link": "https://tw.stock.yahoo.com/news/anthropic%E5%85%AC%E5%B8%83claude-270%E9%A0%85%E7%94%9F%E7%89%A9%E5%AD%B8%E7%8C%9C%E6%83%B3-%E7%A0%B8%E6%9C%80%E9%AB%981%E5%84%84%E7%BE%8E%E5%85%83%E9%82%80%E5%85%A8%E7%90%83%E7%A7%91%E5%AD%B8%E5%AE%B6%E9%A9%97%E8%AD%89-092002634.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:20:02+08:00",
+          "summary": "Anthropic公布Claude提出270項生物學猜想，涵蓋病毒到人類，並將提供最高1億美元資助科學家實驗驗證。 部分猜想挑戰現有認知，包括遺傳密碼可能非3字母一組，及人類大腦非編碼RNA或可產生古",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6699648",
+              "title": "Anthropic公布Claude 270項生物學猜想！砸最高1億美元邀全球科學家驗證"
+            }
+          ]
+        },
+        {
+          "title": "烏克蘭前線城市遭圍困 市長籲「趁聖誕停火帶孩子撤離」",
+          "link": "https://tw.news.yahoo.com/%E7%83%8F%E5%85%8B%E8%98%AD%E5%89%8D%E7%B7%9A%E5%9F%8E%E5%B8%82%E9%81%AD%E5%9C%8D%E5%9B%B0-%E5%B8%82%E9%95%B7%E7%B1%B2-%E8%B6%81%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%B8%B6%E5%AD%A9%E5%AD%90%E6%92%A4%E9%9B%A2-122947038.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T20:29:47+08:00",
+          "summary": "烏克蘭斯拉夫揚斯克（Sloviansk）市長今天（20日）懇求眾多有孩子的家庭，趁著與俄羅斯達成協定的聖誕停火期間撤離。斯拉夫揚斯克是遭圍困的前線城市。 頓內茨克州（Donetsk）的兩大防線據點—斯",
+          "additional_sources": []
+        },
+        {
+          "title": "緯創營收成長99.6％  林憲銘再捐200萬小時算力  誓擺脫AI「打工命」",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B7%AF%E5%89%B5%E7%87%9F%E6%94%B6%E6%88%90%E9%95%B799-6-%E6%9E%97%E6%86%B2%E9%8A%98%E5%86%8D%E6%8D%90200%E8%90%AC%E5%B0%8F%E6%99%82%E7%AE%97%E5%8A%9B-%E8%AA%93%E6%93%BA%E8%84%ABai-%E6%89%93%E5%B7%A5%E5%91%BD-122706613.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T20:27:06+08:00",
+          "summary": "緯創董事長林憲銘獲頒2026年潘文淵獎，他在致詞與座談中表示，截至11月緯創營收成長達99.6％，2兆元目標有望達標。繼2026年捐出240萬小時AI算力後，他宣布2027年再捐2百萬小時，並由緯創支",
+          "additional_sources": []
+        },
+        {
+          "title": "臻鼎28座廠營收衝1800億  沈慶芳農家出身曝「沒被倒過帳」心法",
+          "link": "https://tw.stock.yahoo.com/news/%E8%87%BB%E9%BC%8E28%E5%BA%A7%E5%BB%A0%E7%87%9F%E6%94%B6%E8%A1%9D1800%E5%84%84-%E6%B2%88%E6%85%B6%E8%8A%B3%E8%BE%B2%E5%AE%B6%E5%87%BA%E8%BA%AB%E6%9B%9D-%E6%B2%92%E8%A2%AB%E5%80%92%E9%81%8E%E5%B8%B3-%E5%BF%83%E6%B3%95-122551907.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T20:25:51+08:00",
+          "summary": "臻鼎董事長沈慶芳獲頒2026年潘文淵獎，在致詞與座談中回顧20年將公司從營收30多億元推上1800億元的歷程，截至2025年底已興建28座廠房，目前更有20多座新廠動工，面積約230多萬平方公尺。面對",
+          "additional_sources": []
+        },
+        {
+          "title": "華碩AI伺服器轉攻歐美  明年維持3位數成長  施崇棠替黃仁勳抱屈",
+          "link": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BD%89%E6%94%BB%E6%AD%90%E7%BE%8E-%E6%98%8E%E5%B9%B4%E7%B6%AD%E6%8C%813%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-122355469.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T20:23:55+08:00",
+          "summary": "華碩20日晚間在台北南港展覽館舉辦2026年尾牙，席開800多桌，董事長施崇棠會前受訪時強調，明年AI伺服器3位數成長目標不變，東南亞雖暫停出貨，但供貨將優先轉往歐美；他也首度替近期陷入風波的輝達執行",
+          "additional_sources": []
+        },
+        {
+          "title": "涉2億美元輝達晶片走私！　台企長頴遭列美國黑名單",
+          "link": "https://tw.news.yahoo.com/%E6%B6%892%E5%84%84%E7%BE%8E%E5%85%83%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E5%8F%B0%E4%BC%81%E9%95%B7%E9%A0%B4%E9%81%AD%E5%88%97%E7%BE%8E%E5%9C%8B%E9%BB%91%E5%90%8D%E5%96%AE-121447235.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T20:14:47+08:00",
+          "summary": "美國商務部工業暨安全局（BIS）18日將47個實體列入貿易黑名單，包含長頴國際貿易等10家台灣企業及負責人王凱平。美媒19日披露，該公司涉2億美元輝達晶片走私案。",
+          "additional_sources": []
+        },
+        {
+          "title": "約旦處決9名恐攻犯 歐盟譴責重申反對死刑",
+          "link": "https://tw.news.yahoo.com/%E7%B4%84%E6%97%A6%E8%99%95%E6%B1%BA9%E5%90%8D%E6%81%90%E6%94%BB%E7%8A%AF-%E6%AD%90%E7%9B%9F%E8%AD%B4%E8%B2%AC%E9%87%8D%E7%94%B3%E5%8F%8D%E5%B0%8D%E6%AD%BB%E5%88%91-114431055.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T19:44:31+08:00",
+          "summary": "約旦今天（20日）處決9名被控犯下「恐怖主義罪行」的男子，歐盟對此予以譴責，並呼籲約旦停止使用死刑。 這9名死囚20日上午在監獄遭絞刑處決。其中3人被認定10月時對希臘正教會教堂發動攻擊，並造成10人",
+          "additional_sources": []
+        },
+        {
+          "title": "今年景氣已是定局 台經院12月景氣持穩為要",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BB%8A%E5%B9%B4%E6%99%AF%E6%B0%A3%E5%B7%B2%E6%98%AF%E5%AE%9A%E5%B1%80-%E5%8F%B0%E7%B6%93%E9%99%A212%E6%9C%88%E6%99%AF%E6%B0%A3%E6%8C%81%E7%A9%A9%E7%82%BA%E8%A6%81-113044549.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T19:30:44+08:00",
+          "summary": "接近年底時分，國際機構進入聖誕休假模式，資本市場交易量減，重挫3成後的股市低檔盤旋；12月超級央行周的貨幣政策調整結果，均符合市場預期。台灣工商社會還橫跨至元旦、農曆春節都是民生消費旺季，製造業除了訂",
+          "additional_sources": []
+        },
+        {
+          "title": "東京迎來首場降雪！比往年平均時間提早14天",
+          "link": "https://tw.news.yahoo.com/%E6%9D%B1%E4%BA%AC%E8%BF%8E%E4%BE%86%E9%A6%96%E5%A0%B4%E9%99%8D%E9%9B%AA-%E6%AF%94%E5%BE%80%E5%B9%B4%E5%B9%B3%E5%9D%87%E6%99%82%E9%96%93%E6%8F%90%E6%97%A914%E5%A4%A9-103044575.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:30:44+08:00",
+          "summary": "[NOWNEWS今日新聞]日本東京地區今（20）日降下今年入冬初雪，比往年早了14天，關東地區山區及內陸地帶更可能出現警報級大雪，可能對交通造成嚴重影響。根據NHK報導，受低氣壓沿本州南部移動的影響，",
+          "additional_sources": []
+        },
+        {
+          "title": "華碩看好實體AI、人形機器人，多項產品研發中",
+          "link": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9%E7%9C%8B%E5%A5%BD%E5%AF%A6%E9%AB%94ai-%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA-%E5%A4%9A%E9%A0%85%E7%94%A2%E5%93%81%E7%A0%94%E7%99%BC%E4%B8%AD-100900733.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:09:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-20 18:09:45 張以忠 發佈隨著AI產業發展由生成式AI、Agentic AI進一步延伸至實體AI(Physical AI)，華碩(2357)董事長施崇棠(",
+          "additional_sources": []
+        },
+        {
+          "title": "移工.雇主北車交鋒! 看護工提調薪 雇主:拒當提款機",
+          "link": "https://tw.stock.yahoo.com/news/%E7%A7%BB%E5%B7%A5-%E9%9B%87%E4%B8%BB%E5%8C%97%E8%BB%8A%E4%BA%A4%E9%8B%92-%E7%9C%8B%E8%AD%B7%E5%B7%A5%E6%8F%90%E8%AA%BF%E8%96%AA-%E9%9B%87%E4%B8%BB-%E6%8B%92%E7%95%B6%E6%8F%90%E6%AC%BE%E6%A9%9F-095228980.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:52:28+08:00",
+          "summary": "財經中心／陳佳誼、施岑諺、唐詩晴、張智凱 台北報導12/18國際移工日後、春節照顧高峰前夕，勞雇爭議再掀街頭衝突！超過百名看護工與聲援勞團，冒雨走上台北車站外，爭取納入勞基法、調升凍漲四年的家庭看護工",
+          "additional_sources": []
+        },
+        {
+          "title": "技嘉尾牙重磅請來華莎開唱 網友:還缺洗碗工嗎?",
+          "link": "https://tw.stock.yahoo.com/news/%E6%8A%80%E5%98%89%E5%B0%BE%E7%89%99%E9%87%8D%E7%A3%85%E8%AB%8B%E4%BE%86%E8%8F%AF%E8%8E%8E%E9%96%8B%E5%94%B1-%E7%B6%B2%E5%8F%8B-%E9%82%84%E7%BC%BA%E6%B4%97%E7%A2%97%E5%B7%A5%E5%97%8E-094710240.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:47:10+08:00",
+          "summary": "財經中心／唐詩晴、張智凱 台北報導年底科技廠尾牙旺季正式開打，板卡大廠技嘉這回卡司陣容超狂！董事長葉培城日前才公開喊話，要大家記住輝達執行長黃仁勳對AI產業的貢獻，如今技嘉24號尾牙卡司曝光，果然直接",
+          "additional_sources": []
+        },
+        {
+          "title": "詹迷勇敢做多！芝商所推NBA籃球期貨",
+          "link": "https://tw.news.yahoo.com/%E8%A9%B9%E8%BF%B7%E5%8B%87%E6%95%A2%E5%81%9A%E5%A4%9A-%E8%8A%9D%E5%95%86%E6%89%80%E6%8E%A8nba%E7%B1%83%E7%90%83%E6%9C%9F%E8%B2%A8-093431753.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:34:31+08:00",
+          "summary": "[NOWNEWS今日新聞]如今想在美國職籃（NBA）上下注的方法不少，包括透過傳統運動彩券投注站與預測市場。芝商所（CME）於12月15日推出全球首個籃球期貨，將推出與NBA數據掛鉤的月度及周度期貨合",
+          "additional_sources": []
+        },
+        {
+          "title": "蔣萬安公布市府團隊 強調不分黨派、唯才是用",
+          "link": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%85%AC%E5%B8%83%E5%B8%82%E5%BA%9C%E5%9C%98%E9%9A%8A-%E5%BC%B7%E8%AA%BF%E4%B8%8D%E5%88%86%E9%BB%A8%E6%B4%BE-%E5%94%AF%E6%89%8D%E6%98%AF%E7%94%A8-093145638.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:31:45+08:00",
+          "summary": "台北市政府今天(20日)公布新任期市府團隊人事名單。蔣萬安表示，秉持「不分黨派、不分地域、唯才是用」的用人原則，廣納具備中央及地方行政歷練與各領域專業的人才，並拔擢具備豐富市政經驗的同仁。此次人事布局",
+          "additional_sources": []
+        },
+        {
+          "title": "0050放10年「多做1事」竟多203萬！專家曝滾雪球3招",
+          "link": "https://tw.stock.yahoo.com/news/0050%E6%94%BE10%E5%B9%B4-%E5%A4%9A%E5%81%9A1%E4%BA%8B-%E7%AB%9F%E5%A4%9A203%E8%90%AC-%E5%B0%88%E5%AE%B6%E6%9B%9D%E6%BB%BE%E9%9B%AA%E7%90%833%E6%8B%9B-092826178.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:28:26+08:00",
+          "summary": "財經中心／綜合報導許多台灣人熱衷投資ETF，每個月定期定額又無需盯盤，加上穩定配息帶來的額外現金流，宛如多領一筆獎金。不過領到配息後該繼續投入市場，還是用來享受生活？財經達人「股海老牛」以元大台灣50",
+          "additional_sources": []
+        },
+        {
+          "title": "昔日面對威權沉默 濟南教會成流亡港人避風港",
+          "link": "https://tw.news.yahoo.com/%E6%98%94%E6%97%A5%E9%9D%A2%E5%B0%8D%E5%A8%81%E6%AC%8A%E6%B2%89%E9%BB%98-%E6%BF%9F%E5%8D%97%E6%95%99%E6%9C%83%E6%88%90%E6%B5%81%E4%BA%A1%E6%B8%AF%E4%BA%BA%E9%81%BF%E9%A2%A8%E6%B8%AF-092356021.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:23:56+08:00",
+          "summary": "2019年，香港爆發反送中運動，不少港人為了追求自由民主生活，離開家鄉來到台灣，濟南長老教會成為他們的避風港。但事實上，面對政治壓迫，教會也曾保持沉默，究竟是什麼樣的歷史轉折，讓濟南教會成為守護民主自",
+          "additional_sources": []
+        },
+        {
+          "title": "林信吾殺警案改判無期 徐國勇籲檢察官上訴、法院更審",
+          "link": "https://tw.news.yahoo.com/%E6%9E%97%E4%BF%A1%E5%90%BE%E6%AE%BA%E8%AD%A6%E6%A1%88%E6%94%B9%E5%88%A4%E7%84%A1%E6%9C%9F-%E5%BE%90%E5%9C%8B%E5%8B%87%E7%B1%B2%E6%AA%A2%E5%AF%9F%E5%AE%98%E4%B8%8A%E8%A8%B4-%E6%B3%95%E9%99%A2%E6%9B%B4%E5%AF%A9-092306820.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:23:06+08:00",
+          "summary": "日前高等法院台南分院對「林信吾殺警案」二審宣判，由死刑改判無期徒刑，引發社會輿論，民主進步黨秘書長徐國勇今天(20日)表示，此案發生時，他身為內政部長，對於警察同仁因案喪失性命深感悲痛，也對歹徒兇殘手",
+          "additional_sources": []
+        },
+        {
+          "title": "伊朗國會表決通過 波瓦德正式出任石油部長",
+          "link": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E5%9C%8B%E6%9C%83%E8%A1%A8%E6%B1%BA%E9%80%9A%E9%81%8E-%E6%B3%A2%E7%93%A6%E5%BE%B7%E6%AD%A3%E5%BC%8F%E5%87%BA%E4%BB%BB%E7%9F%B3%E6%B2%B9%E9%83%A8%E9%95%B7-092109576.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:21:09+08:00",
+          "summary": "伊朗國會今天（20日）投票通過，確認代理石油部長波瓦德（Hamid Bovard）正式出任石油部長。伊朗目前仍與美國持續交戰，且天然氣嚴重短缺。 據伊朗國營電視台報導，波瓦德獲得伊朗國會246票贊成，",
+          "additional_sources": []
+        },
+        {
+          "title": "總統盃無人機競賽遭疑不公 經濟部將重新檢視評選程序",
+          "link": "https://tw.news.yahoo.com/%E7%B8%BD%E7%B5%B1%E7%9B%83%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AB%B6%E8%B3%BD%E9%81%AD%E7%96%91%E4%B8%8D%E5%85%AC-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%B0%87%E9%87%8D%E6%96%B0%E6%AA%A2%E8%A6%96%E8%A9%95%E9%81%B8%E7%A8%8B%E5%BA%8F-090815066.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:08:15+08:00",
+          "summary": "紀錄片導演李惠仁受邀擔任「2026總統盃無人機競賽」評審，他質疑評選過程有疏失，最後退出評選工作。經濟部今天(20日)下午表示，關於過程中產生矛盾實屬遺憾，對外界關切的評選程序，經濟部將檢視當日評審紀",
+          "additional_sources": []
+        },
+        {
+          "title": "盧秀燕出席購物節抽出2名百萬現金得主 避談卸任動向",
+          "link": "https://tw.news.yahoo.com/%E7%9B%A7%E7%A7%80%E7%87%95%E5%87%BA%E5%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%8A%BD%E5%87%BA2%E5%90%8D%E7%99%BE%E8%90%AC%E7%8F%BE%E9%87%91%E5%BE%97%E4%B8%BB-%E9%81%BF%E8%AB%87%E5%8D%B8%E4%BB%BB%E5%8B%95%E5%90%91-084904028.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:49:04+08:00",
+          "summary": "第8屆「台中購物節」進入倒數，台中市長盧秀燕今天(20日)出席抽獎活動，特別抽出2名百萬現金得主。由於即將於25日卸任，盧秀燕也回顧8年來透過購物節刺激台中消費的成果。至於卸任後動向，盧秀燕在會後媒體",
+          "additional_sources": []
+        },
+        {
+          "title": "破解川普「中國製」話術！專家：他清楚自己在胡說八道",
+          "link": "https://tw.stock.yahoo.com/news/%E7%A0%B4%E8%A7%A3%E5%B7%9D%E6%99%AE-%E4%B8%AD%E5%9C%8B%E8%A3%BD-%E8%A9%B1%E8%A1%93-%E5%B0%88%E5%AE%B6-%E4%BB%96%E6%B8%85%E6%A5%9A%E8%87%AA%E5%B7%B1%E5%9C%A8%E8%83%A1%E8%AA%AA%E5%85%AB%E9%81%93-084015717.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:40:15+08:00",
+          "summary": "財經中心／李筱舲報導美國總統川普 18 日在海湖莊園接見南韓總統李在明時，談及晶片議題竟脫口稱晶片是「中國製造」，隨後才補上一句「確切地說，是在台灣製造的」，引發外界熱議。對此，總體經濟學家吳嘉隆今（",
+          "additional_sources": []
+        },
+        {
+          "title": "AI取代航管員？美國FAA駁斥",
+          "link": "https://tw.news.yahoo.com/ai%E5%8F%96%E4%BB%A3%E8%88%AA%E7%AE%A1%E5%93%A1-%E7%BE%8E%E5%9C%8Bfaa%E9%A7%81%E6%96%A5-083916090.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:39:16+08:00",
+          "summary": "[NOWNEWS今日新聞]《紐約時報》近日報導聲稱，美國聯邦航空總署（FAA）官員正推動由人工智慧（AI）接手部分原由人類飛航管制員負責的職務；不過，FAA已於週六駁斥這項報導。根據法新社報導，FAA",
+          "additional_sources": []
+        },
+        {
+          "title": "0050想等跌了再買？專家曝月領5萬心法：每一季有股息入帳",
+          "link": "https://tw.stock.yahoo.com/news/0050%E6%83%B3%E7%AD%89%E8%B7%8C%E4%BA%86%E5%86%8D%E8%B2%B7-%E5%B0%88%E5%AE%B6%E6%9B%9D%E6%9C%88%E9%A0%985%E8%90%AC%E5%BF%83%E6%B3%95-%E6%AF%8F-%E5%AD%A3%E6%9C%89%E8%82%A1%E6%81%AF%E5%85%A5%E5%B8%B3-082406261.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:24:06+08:00",
+          "summary": "財經中心／綜合報導許多台灣人熱衷投資ETF，其中元大台灣50（0050）、元大高股息（0056），經常被存股族視為穩健佈局的首選，但同時又怕買在高點而遲遲不敢進場。對此，財經作家施昇輝直言，如果要等到",
+          "additional_sources": []
+        },
+        {
+          "title": "環球晶股臨會登場 美光逾150億元私募案受矚目",
+          "link": "https://tw.stock.yahoo.com/news/%E7%92%B0%E7%90%83%E6%99%B6%E8%82%A1%E8%87%A8%E6%9C%83%E7%99%BB%E5%A0%B4-%E7%BE%8E%E5%85%89%E9%80%BE150%E5%84%84%E5%85%83%E7%A7%81%E5%8B%9F%E6%A1%88%E5%8F%97%E7%9F%9A%E7%9B%AE-081912678.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:19:12+08:00",
+          "summary": "環球晶（6488）將於21日召開股東臨時會，討論以私募方式發行國內無擔保轉換公司債案，發行總面額上限為5億美元，折合新台幣逾150億元，已洽定美國記憶體大廠美光（Micron）為唯一應募人。",
+          "additional_sources": []
+        },
+        {
+          "title": "房貸悄升？國銀11月房貸、72-2比率預計24日公告",
+          "link": "https://tw.stock.yahoo.com/news/%E6%88%BF%E8%B2%B8%E6%82%84%E5%8D%87-%E5%9C%8B%E9%8A%8011%E6%9C%88%E6%88%BF%E8%B2%B8-72-2%E6%AF%94%E7%8E%87%E9%A0%90%E8%A8%8824%E6%97%A5%E5%85%AC%E5%91%8A-081746404.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T16:17:46+08:00",
+          "summary": "國銀「不動產放款天條」銀行法72-2不動產放款比例10月已開始增溫，11月是否持續上升市場關注。金管會預計12月24日公布11月「本國銀行建築貸款及購置住宅貸款餘額情形」及「商業銀行銀行法第72條之2",
+          "additional_sources": []
+        },
+        {
+          "title": "Anthropic市值飆破2兆美元！超越台積電、Meta、博通　躍居全球第七大企業",
+          "link": "https://news.cnyes.com/news/id/6699129",
+          "source": "cnyes",
+          "pubdate": "2026-12-20T21:00:03+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-20 21:00\n人工智慧（AI）新創公司Anthropic(ANT-US) 市值再創新高，正式超越Meta(META-US) 、台積電(TSM-US) 及博通(AVGO-US) ，躍居全球市值第七大企業。Anthropic上市僅一個月，便迅速躋身全球最具價值企業之列…",
+          "additional_sources": []
+        },
+        {
+          "title": "AI恐重演網路泡沫？Bernstein回顧歷史、揭基礎建設泡沫「5大問題」",
+          "link": "https://news.cnyes.com/news/id/6699114",
+          "source": "cnyes",
+          "pubdate": "2026-12-20T20:10:03+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-20 20:10\n從19世紀英國鐵路狂熱，到2000年前後的網路與光纖泡沫，歷史一再證明，即使投資人正確預見產業未來，也不代表能從投資熱潮中獲利。如今，人工智慧（AI）基礎建設正面臨類似考驗。Bernstein 最新報告指出，AI產業大肆宣傳的資料中心規劃容量，可能正…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "ai",
+        "台灣",
+        "美國",
+        "輝達",
+        "市場"
+      ],
+      "article_count": 8,
+      "articles": [
+        {
+          "title": "訂單轉了四手 在中國誰分走叫車司機的錢？",
+          "link": "https://tw.stock.yahoo.com/news/%E8%A8%82%E5%96%AE%E8%BD%89%E4%BA%86%E5%9B%9B%E6%89%8B-%E5%9C%A8%E4%B8%AD%E5%9C%8B%E8%AA%B0%E5%88%86%E8%B5%B0%E5%8F%AB%E8%BB%8A%E5%8F%B8%E6%A9%9F%E7%9A%84%E9%8C%A2-113604957.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T19:36:04+08:00",
+          "summary": "一套由價格排序、訂單轉包、層層抽傭、算法控流共同構成的機制，把多元計程車司機拖入越跑越久、越賺越少的境地。 特惠單低至人民幣1元/公里出頭，訂單最多可轉三手甚至更多，全鏈路綜合抽成突破35%。 不少司",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6699750",
+              "title": "訂單轉了四手 在中國誰分走叫車司機的錢？"
+            }
+          ]
+        },
+        {
+          "title": "國會交接前夕卡關 美參院擋下1.15兆美元國防授權法案",
+          "link": "https://tw.news.yahoo.com/%E5%9C%8B%E6%9C%83%E4%BA%A4%E6%8E%A5%E5%89%8D%E5%A4%95%E5%8D%A1%E9%97%9C-%E7%BE%8E%E5%8F%83%E9%99%A2%E6%93%8B%E4%B8%8B1-15%E5%85%86%E7%BE%8E%E5%85%83%E5%9C%8B%E9%98%B2%E6%8E%88%E6%AC%8A%E6%B3%95%E6%A1%88-103046160.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:30:46+08:00",
+          "summary": "美國參議院今天（20日）拒絕推進明年度的國防政策立法。共和黨高層試圖趕在1月3日民主黨接掌國會前通過該法案。 參議院以56票贊成、42票反對，擋下「國防授權法案」（NDAA）進入審議程序，而距離所需的",
+          "additional_sources": []
+        },
+        {
+          "title": "施崇棠替黃仁勳抱屈，評輝達租賃模式對台廠影響有限",
+          "link": "https://tw.stock.yahoo.com/news/%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-%E8%A9%95%E8%BC%9D%E9%81%94%E7%A7%9F%E8%B3%83%E6%A8%A1%E5%BC%8F%E5%B0%8D%E5%8F%B0%E5%BB%A0%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-100900890.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:09:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-20 18:09:11 張以忠 發佈近期輝達(NVIDIA)面臨出口管制及市場諸多雜音，華碩(2357)董事長施崇棠(附圖)於尾牙前接受媒體聯訪時，特別為輝達及執行",
+          "additional_sources": []
+        },
+        {
+          "title": "華碩AI伺服器訂單續擴張，施崇棠對明年營運具信心",
+          "link": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%A8%82%E5%96%AE%E7%BA%8C%E6%93%B4%E5%BC%B5-%E6%96%BD%E5%B4%87%E6%A3%A0%E5%B0%8D%E6%98%8E%E5%B9%B4%E7%87%9F%E9%81%8B%E5%85%B7%E4%BF%A1%E5%BF%83-100900991.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T18:09:00+08:00",
+          "summary": "MoneyDJ新聞 2026-12-20 18:09:34 張以忠 發佈華碩(2357)董事長施崇棠(附圖)於尾牙前接受媒體聯訪時表示，儘管近期AI產業面臨泡沫化疑慮、出口管制及地緣政治等諸多變數，但",
+          "additional_sources": []
+        },
+        {
+          "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+          "link": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%81%87%E4%BA%82%E6%B5%81ai%E8%82%A1%E6%8B%89%E5%9B%9E%E5%85%8D%E9%A9%9A-%E6%B3%95%E4%BA%BA%E6%8F%AD3%E5%A4%A7ai%E4%B8%BB%E8%BB%B8-%E5%AE%9A%E6%9C%9F%E5%AE%9A%E9%A1%8D5%E5%B9%B4%E5%8B%9D%E7%8E%87100-091002768.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-20T17:10:02+08:00",
+          "summary": "輝達遭調查拖累AI股震盪，富蘭克林稱科技股逆風最忌被洗出場，長抱仍是最佳策略。 OpenAI、Anthropic、Google與Meta持續推新AI模型，顯示AI軍備賽未停歇。 柯提斯將AI分建構、營",
+          "additional_sources": []
+        },
+        {
+          "title": "周末精選／普發萬元最快1月底前入帳 美國安黑名單驚見十台廠、記憶體三陰影籠罩",
+          "link": "https://money.udn.com/money/story/7307/9951560?from=edn_maintab_index",
+          "source": "udn",
+          "pubdate": "2026-12-20T16:04:53+08:00",
+          "summary": "擔心周休二日錯過重要新聞？經濟日報幫您精選周末結束前必看的內容。\n\n春節前領紅包過好年 普發萬元最快1月26日入帳\n立法院18日通過「普發現金1萬元」的總預算先行動支案，將總預算案中，由財政部國庫...",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 談輝達「只租不賣」 華碩施崇棠笑回：",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1797762193.A.D9F.html",
+          "source": "ptt",
+          "pubdate": "2026-12-20T18:23:11+08:00",
+          "summary": "原文標題：\n談輝達「只租不賣」 華碩施崇棠笑回：把租金提高就好 存貨飆至4830億、坦言供應鏈風險\n升高\n原文連結：\nhttps://www.wealth.com.tw/articles/08e1d98b-1397-460b-b00c-229c1220ac21\n發布時間：\n2026/12/20 17…",
+          "additional_sources": []
+        },
+        {
+          "title": "[情報] Citadel 自今年夏季以來首度轉向看多AI",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1797765174.A.381.html",
+          "source": "ptt",
+          "pubdate": "2026-12-20T19:12:52+08:00",
+          "summary": "[情報] Citadel轉向看多AI！企業支出回溫、GPU租金創高、估值修正\n\n來源：Citadel Securities\n原文：\nhttps://www.citadelsecurities.com/news-and-insights/global-macro-strategy/leaning-bu…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US TSLA 特斯拉",
+      "keywords": [
+        "成長",
+        "spacex",
+        "斯拉",
+        "特斯",
+        "自動"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "[標的] TSLA特斯拉還有救嗎？",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1797752235.A.26B.html",
+          "source": "ptt",
+          "pubdate": "2026-12-20T15:37:13+08:00",
+          "summary": "標的：TSLA.US 特斯拉\n分類：討論\n分析/正文：\n小弟五年特粉\n\n五年股價來來回回\n\n都只有抱著不賣\n\n目前是扣掉通膨沒賺到錢\n\n幾年前特斯拉還可以有夢想\n\n營收利潤有成長空間，例如：\n\n1.DOJO超算晶片\n\n取消了，可能改成AI5\n\n2.semi卡車和卡車自動駕駛\n\n緩慢進行中，看起來也沒…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "US"
+}
