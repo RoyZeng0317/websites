@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T22:35:11.064639",
+  "group_count": 9,
+  "total_articles": 59,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "ai",
+        "美國",
+        "3",
+        "點",
+        "晶片"
+      ],
+      "article_count": 44,
+      "articles": [
+        {
+          "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%82%84%E8%83%BD%E5%86%8D%E6%93%B4%E5%BC%B5-%E9%BE%94%E6%98%8E%E9%91%AB%E6%9B%9D%E9%AD%8F%E5%93%B2%E5%AE%B6-%E5%90%83%E5%85%89%E6%A1%8C%E4%B8%8A%E9%A3%9F%E7%89%A9-%E8%B6%85%E7%8B%82%E7%AD%96%E7%95%A5-%E5%B0%8D%E6%89%8B%E6%B0%B8%E9%81%A0%E8%BF%BD%E4%B8%8D%E4%B8%8A-133520666.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:35:20+08:00",
+          "summary": "龔明鑫稱魏哲家曾說要把桌上食物吃光，靠大量訂單訓練先進製程良率，不留練兵機會給對手。 台灣今年前三季經濟成長率14.22%，全年有望衝上13.54%，主因是AI革命與非紅供應鏈布局。 台積電最先進技術",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6705051",
+              "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上"
+            }
+          ]
+        },
+        {
+          "title": "台灣大尾牙登場　蔡明忠再喊年營收拚兆元",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E5%A4%A7%E5%B0%BE%E7%89%99%E7%99%BB%E5%A0%B4-%E8%94%A1%E6%98%8E%E5%BF%A0%E5%86%8D%E5%96%8A%E5%B9%B4%E7%87%9F%E6%94%B6%E6%8B%9A%E5%85%86%E5%85%83-141012383.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T22:10:12+08:00",
+          "summary": "（中央社記者江明晏台北2026年12月25日電）台灣大哥大(3045)今天舉辦2026年尾牙，近5000名員工參與，台灣大AI升級成果帶動獲利創高，前11月EPS達新台幣5.64元居電信業之冠；董事長",
+          "additional_sources": []
+        },
+        {
+          "title": "跨年匹克球賽登場　林家文揪主治醫師拚四強",
+          "link": "https://tw.news.yahoo.com/%E8%B7%A8%E5%B9%B4%E5%8C%B9%E5%85%8B%E7%90%83%E8%B3%BD%E7%99%BB%E5%A0%B4-%E6%9E%97%E5%AE%B6%E6%96%87%E6%8F%AA%E4%B8%BB%E6%B2%BB%E9%86%AB%E5%B8%AB%E6%8B%9A%E5%9B%9B%E5%BC%B7-140935905.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T22:09:35+08:00",
+          "summary": "今年7月在法國里昂聽障網球世界盃聯手擊敗德國隊、勇奪銅牌的林家文與賴妤甄，25日再度合體揮拍，不過這次挑戰的是近年快速興起的匹克球運動。兩人也將參加12月31日登場的跨年匹克球錦標賽，有機會在混合雙打",
+          "additional_sources": []
+        },
+        {
+          "title": "AI代理引發非典型損失 全球資安保險市場重塑核保界線",
+          "link": "https://tw.stock.yahoo.com/news/ai%E4%BB%A3%E7%90%86%E5%BC%95%E7%99%BC%E9%9D%9E%E5%85%B8%E5%9E%8B%E6%90%8D%E5%A4%B1-%E5%85%A8%E7%90%83%E8%B3%87%E5%AE%89%E4%BF%9D%E9%9A%AA%E5%B8%82%E5%A0%B4%E9%87%8D%E5%A1%91%E6%A0%B8%E4%BF%9D%E7%95%8C%E7%B7%9A-140923044.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T22:09:23+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導具備自主決策能力的 AI 代理（AI Agent）加速導入企業流程，正促使全球資安保險市場重新檢視傳統保單條款與核保標準。保險專業平台 Beinsure 發布最新研究指出",
+          "additional_sources": []
+        },
+        {
+          "title": "NASA用商用無人機測月球軟體 火箭探測器MoonFall預定2028登月",
+          "link": "https://tw.stock.yahoo.com/news/nasa%E7%94%A8%E5%95%86%E7%94%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%B8%AC%E6%9C%88%E7%90%83%E8%BB%9F%E9%AB%94-%E7%81%AB%E7%AE%AD%E6%8E%A2%E6%B8%AC%E5%99%A8moonfall%E9%A0%90%E5%AE%9A2028%E7%99%BB%E6%9C%88-140531731.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T22:05:31+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導美國太空總署（NASA）旗下噴氣推進實驗室近期完成「MoonFall」月球無人機的初步設計，並直接採用市售商用無人機搭載任務電子設備與飛行軟體，在南加州展開實地飛行測",
+          "additional_sources": []
+        },
+        {
+          "title": "美新創研發吸氣式電推進器 低軌衛星擬以大氣為燃料",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%96%B0%E5%89%B5%E7%A0%94%E7%99%BC%E5%90%B8%E6%B0%A3%E5%BC%8F%E9%9B%BB%E6%8E%A8%E9%80%B2%E5%99%A8-%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E6%93%AC%E4%BB%A5%E5%A4%A7%E6%B0%A3%E7%82%BA%E7%87%83%E6%96%99-140257197.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T22:02:57+08:00",
+          "summary": "圖／本報資料庫商傳媒｜林昭衡／綜合外電報導傳統人造衛星通常在服役約五年後便耗盡燃料，最終墜入大氣層燒毀或成為太空垃圾。美國航太科技新創公司 Viridian Space Corporation 著手研",
+          "additional_sources": []
+        },
+        {
+          "title": "暖化致白令海酸化嚴重 科學家：恐腐蝕帝王蟹等生物外殼",
+          "link": "https://tw.news.yahoo.com/%E6%9A%96%E5%8C%96%E8%87%B4%E7%99%BD%E4%BB%A4%E6%B5%B7%E9%85%B8%E5%8C%96%E5%9A%B4%E9%87%8D-%E7%A7%91%E5%AD%B8%E5%AE%B6-%E6%81%90%E8%85%90%E8%9D%95%E5%B8%9D%E7%8E%8B%E8%9F%B9%E7%AD%89%E7%94%9F%E7%89%A9%E5%A4%96%E6%AE%BC-135556267.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:55:56+08:00",
+          "summary": "美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的漁場，盛產如紅帝王蟹(red king crab)和雪蟹(snow crab)等高經濟",
+          "additional_sources": []
+        },
+        {
+          "title": "微軟推出免費離線AI工具 免連網在地端電腦直接跑模型",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BE%AE%E8%BB%9F%E6%8E%A8%E5%87%BA%E5%85%8D%E8%B2%BB%E9%9B%A2%E7%B7%9Aai%E5%B7%A5%E5%85%B7-%E5%85%8D%E9%80%A3%E7%B6%B2%E5%9C%A8%E5%9C%B0%E7%AB%AF%E9%9B%BB%E8%85%A6%E7%9B%B4%E6%8E%A5%E8%B7%91%E6%A8%A1%E5%9E%8B-134343860.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:43:43+08:00",
+          "summary": "商傳媒｜何映辰／台北報導對於重視隱私或擔心敏感資料上傳雲端的電腦使用者而言，在本地設備直接執行人工智慧迎來新選擇。微軟推出名為 Foundry Local 的免費工具，讓使用者無需訂閱服務也不必連接網",
+          "additional_sources": []
+        },
+        {
+          "title": "歐元兌美元年跌近9% 恐創2015年以來最差年度表現",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E5%85%83%E5%85%8C%E7%BE%8E%E5%85%83%E5%B9%B4%E8%B7%8C%E8%BF%919-%E6%81%90%E5%89%B52015%E5%B9%B4%E4%BB%A5%E4%BE%86%E6%9C%80%E5%B7%AE%E5%B9%B4%E5%BA%A6%E8%A1%A8%E7%8F%BE-133935086.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:39:35+08:00",
+          "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導歐元兌美元匯率今年累計重挫近 9%，跌至 1 歐元兌 1.07 美元的低點。根據《金融時報》（Financial Times）報導，若目前的弱勢格局持續，歐元將寫",
+          "additional_sources": []
+        },
+        {
+          "title": "資安投資難防勒索攻擊 思科揭企業忽略網路分段等基本功",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B3%87%E5%AE%89%E6%8A%95%E8%B3%87%E9%9B%A3%E9%98%B2%E5%8B%92%E7%B4%A2%E6%94%BB%E6%93%8A-%E6%80%9D%E7%A7%91%E6%8F%AD%E4%BC%81%E6%A5%AD%E5%BF%BD%E7%95%A5%E7%B6%B2%E8%B7%AF%E5%88%86%E6%AE%B5%E7%AD%89%E5%9F%BA%E6%9C%AC%E5%8A%9F-133519115.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:35:19+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導面對日益頻繁的網路漏洞與自動化威脅，不少企業雖持續投入防禦預算，卻仍頻傳遭勒索軟體入侵。網通大廠思科系統資安業務資深副總裁暨總經理 Peter Bailey 於媒體座談會指出，",
+          "additional_sources": []
+        },
+        {
+          "title": "Meta推Muse分流留言 三大AI巨頭齊發行銷工具",
+          "link": "https://tw.stock.yahoo.com/news/meta%E6%8E%A8muse%E5%88%86%E6%B5%81%E7%95%99%E8%A8%80-%E4%B8%89%E5%A4%A7ai%E5%B7%A8%E9%A0%AD%E9%BD%8A%E7%99%BC%E8%A1%8C%E9%8A%B7%E5%B7%A5%E5%85%B7-133408771.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:34:08+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導面對社群互動量龐大帶來的管理負擔，行銷圈開始導入 AI 輔助流程。美國社群行銷媒體《Social Media Examiner》報導，該機構社群經理利用 Meta",
+          "additional_sources": []
+        },
+        {
+          "title": "逾三分之二美國加密貨幣ETF難損益兩平 年費收入不足30萬美元",
+          "link": "https://tw.stock.yahoo.com/news/%E9%80%BE%E4%B8%89%E5%88%86%E4%B9%8B%E4%BA%8C%E7%BE%8E%E5%9C%8B%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3etf%E9%9B%A3%E6%90%8D%E7%9B%8A%E5%85%A9%E5%B9%B3-%E5%B9%B4%E8%B2%BB%E6%94%B6%E5%85%A5%E4%B8%8D%E8%B6%B330%E8%90%AC%E7%BE%8E%E5%85%83-132619773.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:26:19+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導美國加密貨幣指數股票型基金市場呈現極端兩極化發展。根據《彭博》報導，美國目前約有三分之二的加密貨幣指數股票型基金，每年產生的管理費收入不到 30 萬美元，難以跨過營運的損益",
+          "additional_sources": []
+        },
+        {
+          "title": "蘇丹準軍事組織越境攻擊 政府軍：仍持續交火中",
+          "link": "https://tw.news.yahoo.com/%E8%98%87%E4%B8%B9%E6%BA%96%E8%BB%8D%E4%BA%8B%E7%B5%84%E7%B9%94%E8%B6%8A%E5%A2%83%E6%94%BB%E6%93%8A-%E6%94%BF%E5%BA%9C%E8%BB%8D-%E4%BB%8D%E6%8C%81%E7%BA%8C%E4%BA%A4%E7%81%AB%E4%B8%AD-132302103.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:23:02+08:00",
+          "summary": "蘇丹政府的國防軍（SAF）今天（25日）表示，正與自衣索比亞越境的準軍事組織「快速支援部隊」（Rapid Support Forces, RSF）武裝人員交火。 蘇丹內戰已持續3年，造成數萬人喪生、數",
+          "additional_sources": []
+        },
+        {
+          "title": "康乃爾大學2027年全面提供免費AI 副教務長示警：免費用戶就是產品",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BA%B7%E4%B9%83%E7%88%BE%E5%A4%A7%E5%AD%B82027%E5%B9%B4%E5%85%A8%E9%9D%A2%E6%8F%90%E4%BE%9B%E5%85%8D%E8%B2%BBai-%E5%89%AF%E6%95%99%E5%8B%99%E9%95%B7%E7%A4%BA%E8%AD%A6-%E5%85%8D%E8%B2%BB%E7%94%A8%E6%88%B6%E5%B0%B1%E6%98%AF%E7%94%A2%E5%93%81-131759183.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:17:59+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導美國康乃爾大學預計於 2027 年初開始，向全校學生、教職員全面開放免費的生成式 AI 工具。校方於 10 月宣布將提供 ChatGPT、Claude、Co",
+          "additional_sources": []
+        },
+        {
+          "title": "缺水缺電恐影響半導體擴產 龔明鑫：勿自我設限",
+          "link": "https://tw.news.yahoo.com/%E7%BC%BA%E6%B0%B4%E7%BC%BA%E9%9B%BB%E6%81%90%E5%BD%B1%E9%9F%BF%E5%8D%8A%E5%B0%8E%E9%AB%94%E6%93%B4%E7%94%A2-%E9%BE%94%E6%98%8E%E9%91%AB-%E5%8B%BF%E8%87%AA%E6%88%91%E8%A8%AD%E9%99%90-131500150.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:15:00+08:00",
+          "summary": "人工智慧(AI)商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸。經濟部長龔明鑫今天(25日)接受網路節目《Emmy追劇時間》專訪時表示，已有半導體業者提出2030",
+          "additional_sources": []
+        },
+        {
+          "title": "Meta推AI生成影片工具 引發社群廣告恐淪「死網」質疑",
+          "link": "https://tw.stock.yahoo.com/news/meta%E6%8E%A8ai%E7%94%9F%E6%88%90%E5%BD%B1%E7%89%87%E5%B7%A5%E5%85%B7-%E5%BC%95%E7%99%BC%E7%A4%BE%E7%BE%A4%E5%BB%A3%E5%91%8A%E6%81%90%E6%B7%AA-%E6%AD%BB%E7%B6%B2-%E8%B3%AA%E7%96%91-130406970.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:04:06+08:00",
+          "summary": "圖／示意圖商傳媒｜葉安庭／綜合外電報導Meta 旗下的 AI 影像生成模型 Muse Video 2 日前因展示片段引發網路熱烈討論，也讓科技界再次警惕「死網理論」（Dead Internet The",
+          "additional_sources": []
+        },
+        {
+          "title": "首屆總統盃無人機競賽  逾400隊挑戰挑戰決賽",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A6%96%E5%B1%86%E7%B8%BD%E7%B5%B1%E7%9B%83%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AB%B6%E8%B3%BD-%E9%80%BE400%E9%9A%8A%E6%8C%91%E6%88%B0%E6%8C%91%E6%88%B0%E6%B1%BA%E8%B3%BD-130026533.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:00:26+08:00",
+          "summary": "臺灣無人機產業發展三年便展現強勁成長動能，產值今年預估將突破200億元，全來自國際環境與國家政策支持。首屆「2026總統盃無人機競賽」25日舉行決賽，結合「五項競賽、四項展示、一項體驗」，吸引逾3,0",
+          "additional_sources": []
+        },
+        {
+          "title": "歐洲太空總署推太空網際網路 即時搶傳關鍵災防影像",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E5%A4%AA%E7%A9%BA%E7%B8%BD%E7%BD%B2%E6%8E%A8%E5%A4%AA%E7%A9%BA%E7%B6%B2%E9%9A%9B%E7%B6%B2%E8%B7%AF-%E5%8D%B3%E6%99%82%E6%90%B6%E5%82%B3%E9%97%9C%E9%8D%B5%E7%81%BD%E9%98%B2%E5%BD%B1%E5%83%8F-124546278.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:45:46+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導歐洲太空總署（ESA）發布最新研究進展，將具備容忍中斷特性的「太空網際網路」技術導入地球觀測衛星。這項技術可望大幅改善衛星影像傳輸延遲，確保自然災害發生時的緊急觀",
+          "additional_sources": []
+        },
+        {
+          "title": "伊朗國會議長證實 戰時助中國船隻通行荷莫茲海峽",
+          "link": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E5%9C%8B%E6%9C%83%E8%AD%B0%E9%95%B7%E8%AD%89%E5%AF%A6-%E6%88%B0%E6%99%82%E5%8A%A9%E4%B8%AD%E5%9C%8B%E8%88%B9%E9%9A%BB%E9%80%9A%E8%A1%8C%E8%8D%B7%E8%8E%AB%E8%8C%B2%E6%B5%B7%E5%B3%BD-124455052.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:44:55+08:00",
+          "summary": "伊朗國營媒體25日引述伊朗首席談判代表說法指出，在與美國交戰期間，伊朗採取相關措施，以確保中國船隻安全通過具戰略地位的荷莫茲海峽（Strait of Hormuz）。 美伊戰爭始於今年2月底美國與以色",
+          "additional_sources": []
+        },
+        {
+          "title": "印度部署43台國產超級電腦 總算力衝上100 Petaflops",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8D%B0%E5%BA%A6%E9%83%A8%E7%BD%B243%E5%8F%B0%E5%9C%8B%E7%94%A2%E8%B6%85%E7%B4%9A%E9%9B%BB%E8%85%A6-%E7%B8%BD%E7%AE%97%E5%8A%9B%E8%A1%9D%E4%B8%8A100-petaflops-123521124.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:35:21+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導印度在高速運算自主化取得進展。印度電子和資訊科技部國務部長 Jitin Prasada 於週四宣布，印度已在全國部署 43 台國產超級電腦，總運算能力達到約",
+          "additional_sources": []
+        },
+        {
+          "title": "龔明鑫：不擔心AI短期風雨　有廠商預定2030年後土地",
+          "link": "https://tw.stock.yahoo.com/news/%E9%BE%94%E6%98%8E%E9%91%AB-%E4%B8%8D%E6%93%94%E5%BF%83ai%E7%9F%AD%E6%9C%9F%E9%A2%A8%E9%9B%A8-%E6%9C%89%E5%BB%A0%E5%95%86%E9%A0%90%E5%AE%9A2030%E5%B9%B4%E5%BE%8C%E5%9C%9F%E5%9C%B0-123504486.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:35:04+08:00",
+          "summary": "（中央社記者蘇思云台北2026年12月25日電）經濟部長龔明鑫今天表示，觀察9、10月台灣出口維持高成長，台灣2026年經濟成長率有可能達13.54%；AI實質發展不可逆，不擔心AI浪潮短期風風雨雨，",
+          "additional_sources": []
+        },
+        {
+          "title": "全球首款嗅覺追蹤智慧狗項圈亮相 結合毫米波感測開價273美元",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E9%A6%96%E6%AC%BE%E5%97%85%E8%A6%BA%E8%BF%BD%E8%B9%A4%E6%99%BA%E6%85%A7%E7%8B%97%E9%A0%85%E5%9C%88%E4%BA%AE%E7%9B%B8-%E7%B5%90%E5%90%88%E6%AF%AB%E7%B1%B3%E6%B3%A2%E6%84%9F%E6%B8%AC%E9%96%8B%E5%83%B9273%E7%BE%8E%E5%85%83-122630875.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:26:30+08:00",
+          "summary": "圖／本報資料庫商傳媒｜簡明心／綜合外電報導智慧穿戴裝置不再只是人類的專利，寵物健康監測正跨入更深層的行為數據分析領域。硬體新創團隊預計在即將登場的美國消費性電子展（CES，全球規模最大的年度科技消費品",
+          "additional_sources": []
+        },
+        {
+          "title": "跨國人資龍頭德科集團遭勒索軟體鎖定 駭客威脅外洩企業資料",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B7%A8%E5%9C%8B%E4%BA%BA%E8%B3%87%E9%BE%8D%E9%A0%AD%E5%BE%B7%E7%A7%91%E9%9B%86%E5%9C%98%E9%81%AD%E5%8B%92%E7%B4%A2%E8%BB%9F%E9%AB%94%E9%8E%96%E5%AE%9A-%E9%A7%AD%E5%AE%A2%E5%A8%81%E8%84%85%E5%A4%96%E6%B4%A9%E4%BC%81%E6%A5%AD%E8%B3%87%E6%96%99-122252194.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:22:52+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導瑞士跨國人力資源顧問巨頭德科集團（The Adecco Group）傳出遭遇網路攻擊，勒索軟體犯罪組織 Falcon 宣稱已入侵該公司系統並取得內部資料，揚言在",
+          "additional_sources": []
+        },
+        {
+          "title": "AI 墜飾 Friend 訂閱費飆至每月 999 美元 執行長稱投資人根本不在乎",
+          "link": "https://tw.stock.yahoo.com/news/ai-%E5%A2%9C%E9%A3%BE-friend-%E8%A8%82%E9%96%B1%E8%B2%BB%E9%A3%86%E8%87%B3%E6%AF%8F%E6%9C%88-999-122246333.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:22:46+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導穿戴式 AI 伴侶裝置新創公司 Friend 祭出極端定價策略。執行長 Avi Schiffmann 於週二宣布，將旗下 AI 墜飾的收費模式從原本一次性買斷的",
+          "additional_sources": []
+        },
+        {
+          "title": "軟體交付平台推強化容器鏡像 號稱零時差漏洞24小時內自動修復",
+          "link": "https://tw.stock.yahoo.com/news/%E8%BB%9F%E9%AB%94%E4%BA%A4%E4%BB%98%E5%B9%B3%E5%8F%B0%E6%8E%A8%E5%BC%B7%E5%8C%96%E5%AE%B9%E5%99%A8%E9%8F%A1%E5%83%8F-%E8%99%9F%E7%A8%B1%E9%9B%B6%E6%99%82%E5%B7%AE%E6%BC%8F%E6%B4%9E24%E5%B0%8F%E6%99%82%E5%85%A7%E8%87%AA%E5%8B%95%E4%BF%AE%E5%BE%A9-121842953.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:18:42+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導軟體交付平台 Harness 於週四宣布，正式推出納入 Security Testing Agent 的「Hardened Images」功能，主打能自動化",
+          "additional_sources": []
+        },
+        {
+          "title": "矽谷創投巨頭 a16z 遭爆投資多款 AI 數位脫衣應用",
+          "link": "https://tw.stock.yahoo.com/news/%E7%9F%BD%E8%B0%B7%E5%89%B5%E6%8A%95%E5%B7%A8%E9%A0%AD-a16z-%E9%81%AD%E7%88%86%E6%8A%95%E8%B3%87%E5%A4%9A%E6%AC%BE-ai-%E6%95%B8%E4%BD%8D%E8%84%AB%E8%A1%A3%E6%87%89%E7%94%A8-121420614.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:14:20+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導科技監督團體 Tech Transparency Project（TTP）發布最新調查報告指出，美國矽谷知名風險投資公司 Andreessen Horowitz（又稱 a",
+          "additional_sources": []
+        },
+        {
+          "title": "美中延長貿易休戰至 2027 年 美股期指週四盤前全面走揚",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%AD%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E8%87%B3-2027-%E5%B9%B4-%E7%BE%8E%E8%82%A1%E6%9C%9F%E6%8C%87%E9%80%B1%E5%9B%9B%E7%9B%A4%E5%89%8D%E5%85%A8%E9%9D%A2%E8%B5%B0%E6%8F%9A-121404111.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:14:04+08:00",
+          "summary": "商傳媒｜葉安庭／綜合外電報導美中兩國政府正式同意將貿易休戰協議延長六個月至 2027 年 7 月 10 日。這項決定維持了雙方於 2025 年 10 月在韓國釜山廣域市達成的關稅與關鍵礦物共識，短暫舒",
+          "additional_sources": []
+        },
+        {
+          "title": "「都市林」營造將上路   政院確定《國土綠蔭推動法》框架",
+          "link": "https://tw.stock.yahoo.com/news/%E9%83%BD%E5%B8%82%E6%9E%97-%E7%87%9F%E9%80%A0%E5%B0%87%E4%B8%8A%E8%B7%AF-%E6%94%BF%E9%99%A2%E7%A2%BA%E5%AE%9A-%E5%9C%8B%E5%9C%9F%E7%B6%A0%E8%94%AD%E6%8E%A8%E5%8B%95%E6%B3%95-%E6%A1%86%E6%9E%B6-121116648.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T20:11:16+08:00",
+          "summary": "環境部統合內政部、農業部、數位發展部及相關機關，短短半年時間提出提出116年至121年六年期「國土綠蔭氣候調適計畫（草案）」，確定《國土綠蔭推動法》草案架構 。",
+          "additional_sources": []
+        },
+        {
+          "title": "AI偽裝真人客服騙密碼 美資安廠攔截大規模自動化攻擊",
+          "link": "https://tw.stock.yahoo.com/news/ai%E5%81%BD%E8%A3%9D%E7%9C%9F%E4%BA%BA%E5%AE%A2%E6%9C%8D%E9%A8%99%E5%AF%86%E7%A2%BC-%E7%BE%8E%E8%B3%87%E5%AE%89%E5%BB%A0%E6%94%94%E6%88%AA%E5%A4%A7%E8%A6%8F%E6%A8%A1%E8%87%AA%E5%8B%95%E5%8C%96%E6%94%BB%E6%93%8A-115525254.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:55:25+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導美國佛羅里達州奧蘭多資安業者 ThreatLocker 週三成功抵禦一波破紀錄的自動化網路攻擊。駭客利用名為 Artex 的 AI 工具，鎖定該公司旗下多達 750 名用",
+          "additional_sources": []
+        },
+        {
+          "title": "豐田美國純電車銷量逆勢飆183% 第三季躍居全美第三大品牌",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B1%90%E7%94%B0%E7%BE%8E%E5%9C%8B%E7%B4%94%E9%9B%BB%E8%BB%8A%E9%8A%B7%E9%87%8F%E9%80%86%E5%8B%A2%E9%A3%86183-%E7%AC%AC%E4%B8%89%E5%AD%A3%E8%BA%8D%E5%B1%85%E5%85%A8%E7%BE%8E%E7%AC%AC%E4%B8%89%E5%A4%A7%E5%93%81%E7%89%8C-114018505.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:40:18+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導在美國電動車市場整體陷入低迷之際，日本汽車龍頭豐田（Toyota）繳出亮眼成績單。根據汽車產業服務公司 Cox Automotive 最新統計數據，2026 年前九個月，豐",
+          "additional_sources": []
+        },
+        {
+          "title": "SpaceX 獲准發射百萬座太空 AI 資料中心 天文界憂軌道擁擠引發連鎖碰撞",
+          "link": "https://tw.stock.yahoo.com/news/spacex-%E7%8D%B2%E5%87%86%E7%99%BC%E5%B0%84%E7%99%BE%E8%90%AC%E5%BA%A7%E5%A4%AA%E7%A9%BA-ai-%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-%E5%A4%A9%E6%96%87%E7%95%8C%E6%86%82%E8%BB%8C%E9%81%93%E6%93%81%E6%93%A0%E5%BC%95%E7%99%BC%E9%80%A3%E9%8E%96%E7%A2%B0%E6%92%9E-113430801.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:34:30+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導美國聯邦通訊委員會（FCC）正式核發許可，批准由馬斯克（Elon Musk）掌舵的太空探索科技公司 SpaceX 在地球軌道部署多達 100 萬座「Starmin",
+          "additional_sources": []
+        },
+        {
+          "title": "美中延長貿易休戰6個月 關鍵礦物供應暫穩激勵稀土概念股大漲",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%AD%E5%BB%B6%E9%95%B7%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B06%E5%80%8B%E6%9C%88-%E9%97%9C%E9%8D%B5%E7%A4%A6%E7%89%A9%E4%BE%9B%E6%87%89%E6%9A%AB%E7%A9%A9%E6%BF%80%E5%8B%B5%E7%A8%80%E5%9C%9F%E6%A6%82%E5%BF%B5%E8%82%A1%E5%A4%A7%E6%BC%B2-112706185.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:27:06+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導美中貿易對峙迎來暫時降溫。美國財政部長史考特·貝森特（Scott Bessent）與美國貿易代表賈米森·格里爾（Jamieson Greer）宣布，美中雙方已同意將現行貿",
+          "additional_sources": []
+        },
+        {
+          "title": "關稅底定    台積電帶供應鏈赴美   工具機與機械大廠全看好北美市場",
+          "link": "https://tw.stock.yahoo.com/news/%E9%97%9C%E7%A8%85%E5%BA%95%E5%AE%9A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B8%B6%E4%BE%9B%E6%87%89%E9%8F%88%E8%B5%B4%E7%BE%8E-%E5%B7%A5%E5%85%B7%E6%A9%9F%E8%88%87%E6%A9%9F%E6%A2%B0%E5%A4%A7%E5%BB%A0%E5%85%A8%E7%9C%8B%E5%A5%BD%E5%8C%97%E7%BE%8E%E5%B8%82%E5%A0%B4-112338846.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:23:38+08:00",
+          "summary": "美國關稅政策逐步明朗，台灣確認是15％稅率，讓機械產業的不確定性壓力大幅降低。國內老字號工具機台中精機看好台積電與供應鏈赴美加大投資，讓北美市場有更好的機會。而機械大廠上銀亦看好半導體、汽車產業回流美",
+          "additional_sources": []
+        },
+        {
+          "title": "川普將簽署晶片新法 野村投信：台廠接單洗牌 客戶結構與毛利率成關鍵",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%B0%87%E7%B0%BD%E7%BD%B2%E6%99%B6%E7%89%87%E6%96%B0%E6%B3%95-%E9%87%8E%E6%9D%91%E6%8A%95%E4%BF%A1-%E5%8F%B0%E5%BB%A0%E6%8E%A5%E5%96%AE%E6%B4%97%E7%89%8C-%E5%AE%A2%E6%88%B6%E7%B5%90%E6%A7%8B%E8%88%87%E6%AF%9B%E5%88%A9%E7%8E%87%E6%88%90%E9%97%9C%E9%8D%B5-112338694.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:23:38+08:00",
+          "summary": "美國國會通過嚴格晶片出口管制法案，美國總統川普表態將簽署晶片新法；野村投信分析，此法案重點並非全面限制AI產業發展，而是加強特定市場(中國大陸)及終端用途的管理。對台灣供應鏈而言，影響將取決於客戶所在",
+          "additional_sources": []
+        },
+        {
+          "title": "ETF投資夯 貝萊德調查：台灣人最愛股票型、高股息",
+          "link": "https://tw.stock.yahoo.com/news/etf%E6%8A%95%E8%B3%87%E5%A4%AF-%E8%B2%9D%E8%90%8A%E5%BE%B7%E8%AA%BF%E6%9F%A5-%E5%8F%B0%E7%81%A3%E4%BA%BA%E6%9C%80%E6%84%9B%E8%82%A1%E7%A5%A8%E5%9E%8B-%E9%AB%98%E8%82%A1%E6%81%AF-112324033.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:23:24+08:00",
+          "summary": "ETF是2026年投資當紅產品，貝萊德iShares近日公布一系列《2026台灣ETF投資人洞察報告》顯示， 台灣在亞太各市場中， ETF 滲透率達53％，遠高於香港、新加坡31％、18.7％，居亞太",
+          "additional_sources": []
+        },
+        {
+          "title": "網球名將塞雷娜·威廉絲跨界寫程式 宣布自製專屬 AI 代理人",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B6%B2%E7%90%83%E5%90%8D%E5%B0%87%E5%A1%9E%E9%9B%B7%E5%A8%9C-%E5%A8%81%E5%BB%89%E7%B5%B2%E8%B7%A8%E7%95%8C%E5%AF%AB%E7%A8%8B%E5%BC%8F-%E5%AE%A3%E5%B8%83%E8%87%AA%E8%A3%BD%E5%B0%88%E5%B1%AC-ai-%E4%BB%A3%E7%90%86%E4%BA%BA-112048194.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:20:48+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導擁有 23 座大滿貫單打冠軍的美國網球名將塞雷娜·威廉絲（Serena Williams）於週三（12月23日）在社群平台 X 上宣布，她正著手打造專屬的 AI 代理人（",
+          "additional_sources": []
+        },
+        {
+          "title": "美中科技戰延燒 台灣擬強化高階晶片出口管制",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E7%A7%91%E6%8A%80%E6%88%B0%E5%BB%B6%E7%87%92-%E5%8F%B0%E7%81%A3%E6%93%AC%E5%BC%B7%E5%8C%96%E9%AB%98%E9%9A%8E%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-111549082.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:15:49+08:00",
+          "summary": "美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，台美政府之間已有一定默契，雙方定期召開會議、交換資訊，隨著台美簽署對等貿易協定(ART)，相關出口管制措施也將進一",
+          "additional_sources": []
+        },
+        {
+          "title": "俄羅斯最大國有銀行砸千億組晶片聯盟 供應巡弋飛彈電子零件",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BF%84%E7%BE%85%E6%96%AF%E6%9C%80%E5%A4%A7%E5%9C%8B%E6%9C%89%E9%8A%80%E8%A1%8C%E7%A0%B8%E5%8D%83%E5%84%84%E7%B5%84%E6%99%B6%E7%89%87%E8%81%AF%E7%9B%9F-%E4%BE%9B%E6%87%89%E5%B7%A1%E5%BC%8B%E9%A3%9B%E5%BD%88%E9%9B%BB%E5%AD%90%E9%9B%B6%E4%BB%B6-111204689.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:12:04+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導面對西方國家在烏克蘭戰爭爆發後實施的國際制裁——全面封鎖高階晶片與製造設備出口以削弱俄軍戰力——俄羅斯正試圖透過國有資本重組本土半導體供應鏈。外媒《The Insid",
+          "additional_sources": []
+        },
+        {
+          "title": "求職網SEEK傳用歷史被拒紀錄篩選履歷 AI招募倫理引發爭議",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B1%82%E8%81%B7%E7%B6%B2seek%E5%82%B3%E7%94%A8%E6%AD%B7%E5%8F%B2%E8%A2%AB%E6%8B%92%E7%B4%80%E9%8C%84%E7%AF%A9%E9%81%B8%E5%B1%A5%E6%AD%B7-ai%E6%8B%9B%E5%8B%9F%E5%80%AB%E7%90%86%E5%BC%95%E7%99%BC%E7%88%AD%E8%AD%B0-111026874.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:10:26+08:00",
+          "summary": "商傳媒｜林昭衡／綜合外電報導澳洲知名就業平台 SEEK 傳出計畫利用求職者過去「被拒絕」的歷史紀錄，作為評估未來應徵職缺合適度的依據。外媒《The Post》指出，根據該公司隱私權政策的變動，SEEK",
+          "additional_sources": []
+        },
+        {
+          "title": "宏都拉斯有望與台灣復交？外交部已完成評估",
+          "link": "https://tw.news.yahoo.com/%E5%AE%8F%E9%83%BD%E6%8B%89%E6%96%AF%E6%9C%89%E6%9C%9B%E8%88%87%E5%8F%B0%E7%81%A3%E5%BE%A9%E4%BA%A4-%E5%A4%96%E4%BA%A4%E9%83%A8%E5%B7%B2%E5%AE%8C%E6%88%90%E8%A9%95%E4%BC%B0-110450925.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:04:50+08:00",
+          "summary": "[NOWNEWS今日新聞]宏都拉斯外交部近日已完成與台灣恢復邦交的「技術分析評估」，外交部長阿奎羅（MireyaAgüero）證實，相關報告著重評估經貿與財政衝擊，最終決定權將由總統阿斯夫拉（Nasr",
+          "additional_sources": []
+        },
+        {
+          "title": "克宮：與烏克蘭停火協議仍在運作中",
+          "link": "https://tw.news.yahoo.com/%E5%85%8B%E5%AE%AE-%E8%88%87%E7%83%8F%E5%85%8B%E8%98%AD%E5%81%9C%E7%81%AB%E5%8D%94%E8%AD%B0%E4%BB%8D%E5%9C%A8%E9%81%8B%E4%BD%9C%E4%B8%AD-110041285.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:00:41+08:00",
+          "summary": "針對俄羅斯國防部指控烏克蘭多次違反停火協議，克里姆林宮25日表示，停火協議仍在有效運作中。 克里姆林宮發言人培斯科夫(Dmitry Peskov)補充道，莫斯科方面希望後續幾波的休戰安排也能夠順利運作",
+          "additional_sources": []
+        },
+        {
+          "title": "這15檔外資押寶！川普晶片禁令來襲 台股下周誰搶當2027先鋒？",
+          "link": "https://tw.stock.yahoo.com/news/%E9%80%9915%E6%AA%94%E5%A4%96%E8%B3%87%E6%8A%BC%E5%AF%B6-%E5%B7%9D%E6%99%AE%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E4%BE%86%E8%A5%B2-%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8%E8%AA%B0%E6%90%B6%E7%95%B62027%E5%85%88%E9%8B%92-104911137.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T18:49:11+08:00",
+          "summary": "美國總統川普24日透露即將簽署晶片出口管制法案，消息引發美股半導體族群賣壓，費城半導體指數周四（24日）終場收跌0.9%；台指期夜盤也跟著由紅翻黑，挫跌299點（0.78%）至37,988點，38,0",
+          "additional_sources": []
+        },
+        {
+          "title": "美國醫保擬限縮給付連續血糖監測儀 德康醫療股價一度重挫逾15%",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E9%86%AB%E4%BF%9D%E6%93%AC%E9%99%90%E7%B8%AE%E7%B5%A6%E4%BB%98%E9%80%A3%E7%BA%8C%E8%A1%80%E7%B3%96%E7%9B%A3%E6%B8%AC%E5%84%80-%E5%BE%B7%E5%BA%B7%E9%86%AB%E7%99%82%E8%82%A1%E5%83%B9-%E5%BA%A6%E9%87%8D%E6%8C%AB%E9%80%BE15-104404853.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T18:44:04+08:00",
+          "summary": "商傳媒｜康語柔／綜合外電報導美國聯邦醫療保險（Medicare，主要保障 65 歲以上長者與部分身心障礙者的公費醫療保險）近日迎來給付政策調整。負責管理醫療器材理賠的承保機構提出一項草案，計畫擴大給付",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 美國恐對古巴進行軍事行動 北京：堅決反",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798201853.A.A3A.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T20:30:51+08:00",
+          "summary": "2026-12-25 16:37 聯合報／ 記者\n廖士鋒\n\n美國總統川普已表示，未來幾週內將確認是否對古巴採取軍事行動。大陸外交部今天回應，在國際關係中使用武力或以武力相威脅，嚴重違反《聯合國憲章》，中方堅決反對。\n\n\n川普24日接受美國國家廣播公司電話訪問，被問到是否會對古巴動武時說：「我們還不知…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US MSFT 微軟",
+      "keywords": [
+        "ai",
+        "投資",
+        "美國",
+        "半導",
+        "導體"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "AI加速材料研發開創新局 美日製造業迎革命第二階段",
+          "link": "https://tw.stock.yahoo.com/news/ai%E5%8A%A0%E9%80%9F%E6%9D%90%E6%96%99%E7%A0%94%E7%99%BC%E9%96%8B%E5%89%B5%E6%96%B0%E5%B1%80-%E7%BE%8E%E6%97%A5%E8%A3%BD%E9%80%A0%E6%A5%AD%E8%BF%8E%E9%9D%A9%E5%91%BD%E7%AC%AC%E4%BA%8C%E9%9A%8E%E6%AE%B5-133118206.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:31:18+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導近期美日股市的 AI 相關類股出現回檔修正，但日媒《鑽石週刊》（Diamond Online）分析指出，這並非「AI 泡沫破裂」，而是代表 AI 革命正邁入「第二階段」。市場投",
+          "additional_sources": []
+        },
+        {
+          "title": "陳立武父子創投基金募資逾8000萬美元！微軟、Salesforce、Zoom執行長都出資",
+          "link": "https://news.cnyes.com/news/id/6704678",
+          "source": "cnyes",
+          "pubdate": "2026-12-25T17:10:03+08:00",
+          "summary": "鉅亨網新聞中心2026-12-25 17:10\n英特爾(INTC-US) 執行長陳立武（Lip-Bu Tan）持續擴大在科技投資領域的布局。根據美國科技媒體《WIRED》22日報導，陳立武與兒子Andrew Tan及另外兩名共同創辦人設立的早期創投機構Salience Capital，已獲得超過80…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US AMZN 亞馬遜",
+      "keywords": [
+        "24",
+        "引發",
+        "芬蘭",
+        "4",
+        "一名"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "芬蘭戰機擊落不明飛行物 總統：極可能為俄飛彈",
+          "link": "https://tw.news.yahoo.com/%E8%8A%AC%E8%98%AD%E6%88%B0%E6%A9%9F%E6%93%8A%E8%90%BD%E4%B8%8D%E6%98%8E%E9%A3%9B%E8%A1%8C%E7%89%A9-%E7%B8%BD%E7%B5%B1-%E6%A5%B5%E5%8F%AF%E8%83%BD%E7%82%BA%E4%BF%84%E9%A3%9B%E5%BD%88-130245141.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T21:02:45+08:00",
+          "summary": "芬蘭總統史塔布(Alexander Stubb)今天(25日)表示，芬蘭空軍擊落的一個無人飛行物體，極有可能是俄羅斯的飛彈，並補充說，這似乎並非針對芬蘭的蓄意行動。 一架芬蘭戰鬥機23日在該國中部皮赫",
+          "additional_sources": []
+        },
+        {
+          "title": "民主剛果連4日暴雨 至少115人死亡、12人失蹤",
+          "link": "https://tw.news.yahoo.com/%E6%B0%91%E4%B8%BB%E5%89%9B%E6%9E%9C%E9%80%A34%E6%97%A5%E6%9A%B4%E9%9B%A8-%E8%87%B3%E5%B0%91115%E4%BA%BA%E6%AD%BB%E4%BA%A1-12%E4%BA%BA%E5%A4%B1%E8%B9%A4-112147095.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:21:47+08:00",
+          "summary": "法新社報導，據當地官員表示，剛果民主共和國（DR Congo，簡稱民主剛果）首都金夏沙歷經4天暴雨後，造成貧困社區淹水、沖毀道路與民宅，至少115人喪生。 這場豪雨自21日一路延續到24日，並引發土石",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "3706 神達",
+      "keywords": [
+        "公司",
+        "月",
+        "3",
+        "2",
+        "年"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "2027送神、接神日期出爐！年前祭拜灶神、整理神桌及全家大掃除習俗解析",
+          "link": "https://tw.stock.yahoo.com/news/2027%E9%80%81%E7%A5%9E%E3%80%81%E6%8E%A5%E7%A5%9E%E6%97%A5%E6%9C%9F%E5%87%BA%E7%88%90%EF%BC%81%E5%B9%B4%E5%89%8D%E7%A5%AD%E6%8B%9C%E7%81%B6%E7%A5%9E%E3%80%81%E6%95%B4%E7%90%86%E7%A5%9E%E6%A1%8C%E5%8F%8A%E5%85%A8%E5%AE%B6%E5%A4%A7%E6%8E%83%E9%99%A4%E7%BF%92%E4%BF%97%E8%A7%A3%E6%9E%90-114600762.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:46:00+08:00",
+          "summary": "農曆春節前，不少台灣家庭會準備甜湯圓、麥芽糖、水果及甜粿祭拜灶神，接著整理神桌、清理香爐、打掃廚房，為迎接新年做好準備。",
+          "additional_sources": []
+        },
+        {
+          "title": "【公告】115年11月份自結合併財務報告之負債比率、流動比率及速動比率",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-115%E5%B9%B411%E6%9C%88%E4%BB%BD%E8%87%AA%E7%B5%90%E5%90%88%E4%BD%B5%E8%B2%A1%E5%8B%99%E5%A0%B1%E5%91%8A%E4%B9%8B%E8%B2%A0%E5%82%B5%E6%AF%94%E7%8E%87-%E6%B5%81%E5%8B%95%E6%AF%94%E7%8E%87%E5%8F%8A%E9%80%9F%E5%8B%95%E6%AF%94%E7%8E%87-112959185.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:29:59+08:00",
+          "summary": "日 期：2026年12月25日公司名稱：唐鋒(4609)主 旨：115年11月份自結合併財務報告之負債比率、流動比率及速動比率發言人：簡麗貞說 明：1.事實發生日:115/12/252.發生緣由:依櫃",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "法案",
+        "晶片",
+        "川普",
+        "美國",
+        "軟銀"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "川普改口將簽署晶片限制法案！收緊中國AI晶片取得管道、曾憂引發美中貿易戰",
+          "link": "https://news.cnyes.com/news/id/6704881",
+          "source": "cnyes",
+          "pubdate": "2026-12-25T20:10:03+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-25 20:10\n美國總統川普周三（24日）表示，他將簽署國會全票通過、旨在進一步限制中國取得美國先進人工智慧（AI）晶片的法案，一改此前對法案態度保留的立場。川普先前曾警告，相關限制措施可能衝擊美國晶片產業，甚至引發大規模貿易戰。\n根據《路透》報導，美國國會紀錄顯示…",
+          "additional_sources": []
+        },
+        {
+          "title": "Re: [新聞] 軟銀子公司IPO暫停 孫正義5000億美元資料",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798204950.A.0AE.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T21:22:28+08:00",
+          "summary": ": 心得/評論：\n: 孫正義沒錢了嗎  還是目前投資環境風險太高了\n: 所以內部被叫暫停了\n: 還是輝達支持信貸 被老黃停掉了 資金斷了\n5000億是整個園區計畫的金額, 不是全部由軟銀負責\n\n\n5000億包括1780億美元, SB Energy負責的8GW園區基礎建設\n\n包括17棟資料中心建築、機…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "6770 力積電",
+      "keywords": [
+        "交易",
+        "公司",
+        "不適",
+        "適用",
+        "3"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "【公告】代子公司福清茂利電子有限公司公告處分結構性存款商品",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%A6%8F%E6%B8%85%E8%8C%82%E5%88%A9%E9%9B%BB%E5%AD%90%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%99%95%E5%88%86%E7%B5%90%E6%A7%8B%E6%80%A7%E5%AD%98%E6%AC%BE%E5%95%86%E5%93%81-113001655.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-25T19:30:01+08:00",
+          "summary": "日 期：2026年12月25日公司名稱：兆利(3548)主 旨：代子公司福清茂利電子有限公司公告處分結構性存款商品發言人：陳穎萱說 明：1.標的物之名稱及性質（屬特別股者，並應標明特別股約定發行條件，",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "2330 台積電",
+      "keywords": [
+        "設備",
+        "中國",
+        "進口",
+        "製造",
+        "億美"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "中國半導體設備進口額創新高！蝕刻與薄膜沉積採購增、曝光機反降",
+          "link": "https://news.cnyes.com/news/id/6704638",
+          "source": "cnyes",
+          "pubdate": "2026-12-25T18:30:09+08:00",
+          "summary": "鉅亨網新聞中心2026-12-25 18:30\n中國半導體設備進口結構出現變化。根據半導體研究機構SemiAnalysis統計，2026年前11個月，中國晶圓製造設備（WFE）進口額達315億美元，創歷史新高。值得注意的是，中國晶片製造商並未如市場原先預期，在美國《MATCH法案》可能生效前大舉囤積…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "4576 大銀微系統",
+      "keywords": [
+        "斯拉",
+        "特斯",
+        "機器",
+        "年",
+        "德國"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "[新聞] 特斯拉獲德國批准收購埃馬克機床資產 人",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798195370.A.406.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T18:42:48+08:00",
+          "summary": "原文標題：\n請勿刪減或自創標題，違者4-1處分，此行請刪除\n特斯拉獲德國批准收購埃馬克機床資產 人形機器人量產布局再下一城\n原文連結：\n網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分\n。\nhttps://finance.biggo.com.tw/news/9d652aa1-eef5-…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "大盤/未分類",
+      "keywords": [
+        "ai",
+        "美國",
+        "中國",
+        "模型",
+        "歐洲"
+      ],
+      "article_count": 4,
+      "articles": [
+        {
+          "title": "美國《MATCH法案》引爆盟友反彈！歐洲痛批霸權行徑、日本半導體業恐遭中美夾擊",
+          "link": "https://news.cnyes.com/news/id/6704679",
+          "source": "cnyes",
+          "pubdate": "2026-12-25T14:10:03+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-25 14:10\n美國國會全票通過針對中國半導體產業的《MATCH法案》，原本意在進一步限制中國取得先進晶片製造設備，卻意外引發歐洲盟友強烈反彈。從荷蘭、德國到瑞士，多家歐洲媒體接連批評美國將出口管制擴大至盟友企業，形同干涉其他國家的經貿自主權，甚至警告華府此舉可能反…",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 分析：兩大因素衝擊 中國AI產業深陷陰霾",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798196578.A.A00.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T19:02:56+08:00",
+          "summary": "原文標題：\n分析：兩大因素衝擊 中國AI產業深陷陰霾\n原文連結：\nhttps://www.epochtimes.com/b5/26/12/22/n14912318.htm\n發布時間：\n2026-12-23 09:18\n記者署名：\n張婷\n原文內容：\n中國人工智能（AI）行業正籠罩在陰霾之中。上海市委書…",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 反駁砍單 中際旭創2027續擴產",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798201325.A.D27.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T20:22:03+08:00",
+          "summary": "文章標題 請使用 原新聞標題 勿刪減或自創標題，違者4-1處分\n原文標題：\n請勿刪減或自創標題，違者4-1處分，此行請刪除\n反駁砍單 中際旭創2027續擴產\n原文連結：\n網址超過一行，請用縮網址，連結不能點擊者板規 1-2-2 處分\n。\nhttps://www.ctee.com.tw/news/20…",
+          "additional_sources": []
+        },
+        {
+          "title": "[標的] 大盤利空出盡（多）",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798201596.A.F7B.html",
+          "source": "ptt",
+          "pubdate": "2026-12-25T20:26:34+08:00",
+          "summary": "-------------------------------------------------------------------------\n\n2.發標的文未充實內文，\n多空理由不充實\n者，板規 1-1-5 或 4-2-4 處分。\n\n3.進退場機制若非長期投資，請\n輸入停損價\n，否則依板規 1…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "ALL"
+}
