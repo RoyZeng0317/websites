@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T22:00:21.549493",
+  "group_count": 1,
+  "total_articles": 1,
+  "groups": [
+    {
+      "group": "HK 1810 小米",
+      "keywords": [
+        "汽車",
+        "三季",
+        "利潤",
+        "季度",
+        "利率"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "[新聞] 中國車企營收增加1700億 利潤卻減少1000",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798293513.A.AAE.html",
+          "source": "ptt",
+          "pubdate": "2026-12-26T21:58:30+08:00",
+          "summary": "原文標題：\n中國車企營收增加1700億 利潤卻減少1000億\n原文連結：\nhttps://www.epochtimes.com/b5/26/12/24/n14913592.htm\n發布時間：\n2026-12-25 06:59\n記者署名：\n劉毅\n原文內容：\n2026年前10個月，\n中國\n汽車製造業營業…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "HK"
+}
