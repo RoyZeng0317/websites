@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T22:17:24.336651",
+  "group_count": 5,
+  "total_articles": 54,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "美國",
+        "報導",
+        "ai",
+        "晶片",
+        "可能"
+      ],
+      "article_count": 46,
+      "articles": [
+        {
+          "title": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸",
+          "link": "https://tw.stock.yahoo.com/news/bernstein-50%E5%A0%B4%E8%B7%AF%E6%BC%94%E6%8F%ADai%E7%94%A2%E6%A5%AD%E5%88%86%E6%AD%A7-%E4%BA%9E%E6%B4%B2%E6%8A%95%E8%B3%87%E4%BA%BA%E5%81%8F%E6%82%B2%E8%A7%80-%E9%9B%BB%E5%8A%9B%E8%88%87%E8%9E%8D%E8%B3%87%E6%88%90%E6%96%B0%E7%93%B6%E9%A0%B8-131002865.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T21:10:02+08:00",
+          "summary": "Bernstein指AI基建焦點轉向電力、土地、融資與訂單分配。 投資人關注OpenAI、Anthropic年化營收與Ramp Token支出；Bernstein仍看好算力建置持續擴大。 分散建置與C",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6705779",
+              "title": "Bernstein 50場路演揭AI產業分歧！亞洲投資人偏悲觀、電力與融資成新瓶頸"
+            }
+          ]
+        },
+        {
+          "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8D%E8%BF%943%E8%90%AC8%E5%BE%8C%E5%81%9C%E7%9C%8B%E8%81%BD-2027%E5%B9%B4%E8%BF%8E%E7%8D%B2%E5%88%A9%E9%A9%97%E8%AD%89%E6%9C%9F-ai%E5%BB%B6%E4%BC%B8%E5%95%86%E6%A9%9F-%E9%AB%98%E6%81%AF%E9%98%B2%E7%A6%A6%E6%88%90%E7%84%A6%E9%BB%9E-103235944.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:32:35+08:00",
+          "summary": "台股24日強彈重返3萬8千點，但成交量縮至5,864億元，法人對現階段維持中性、審慎。 AI與半導體供應鏈訂單多數穩定，但CSP與中國相關訂單鬆動，市場檢視AI基建回收效益。 法人看好AI伺服器、AS",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6705898",
+              "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點"
+            }
+          ]
+        },
+        {
+          "title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊  官方：未涉及客戶資金",
+          "link": "https://tw.stock.yahoo.com/news/coinbase%E9%81%AD%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-%E7%B4%848000%E8%90%AC%E7%BE%8E%E5%85%83%E5%8A%A0%E5%AF%86%E8%B3%87%E7%94%A2%E9%81%AD%E7%AB%8A-%E5%AE%98%E6%96%B9-%E6%9C%AA%E6%B6%89%E5%8F%8A%E5%AE%A2%E6%88%B6%E8%B3%87%E9%87%91-101003288.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:10:03+08:00",
+          "summary": "Coinbase證實平台漏洞遭竊，公司少量自有資金受影響，未波及客戶資產、帳戶或交易系統 鏈上資料顯示約40個地址自Coinbase 10熱錢包轉出逾8,600萬美元，已被迅速換成ETH、DAI 攻擊",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6705569",
+              "title": "Coinbase遭駭客攻擊！約8000萬美元加密資產遭竊  官方：未涉及客戶資金"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic如何「焚書坑儒」？韓報告揭手法",
+          "link": "https://tw.news.yahoo.com/anthropic%E5%A6%82%E4%BD%95-%E7%84%9A%E6%9B%B8%E5%9D%91%E5%84%92-%E9%9F%93%E5%A0%B1%E5%91%8A%E6%8F%AD%E6%89%8B%E6%B3%95-135158714.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T21:51:58+08:00",
+          "summary": "[NOWNEWS今日新聞]美國AI科技巨頭Anthropic為訓練其大型語言模型，在全球秘密進行大量購買實體書的工作，跨海運送後，切下書頁逐一掃描，並將這些書全數銷毀。台日韓竟有850噸書籍被收購，其",
+          "additional_sources": []
+        },
+        {
+          "title": "美國擴大AI晶片管制法案　郭明錤示警台股2大未爆彈",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E6%93%B4%E5%A4%A7ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E9%83%AD%E6%98%8E%E9%8C%A4%E7%A4%BA%E8%AD%A6%E5%8F%B0%E8%82%A12%E5%A4%A7%E6%9C%AA%E7%88%86%E5%BD%88-134746670.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T21:47:46+08:00",
+          "summary": "美國國會通過《2026年出口管制現代化法案》（S.6088），進一步加強對AI晶片、半導體設備及雲端算力的管制，川普（Donald Trump）已表態將簽署此法案。知名分析師郭明錤指出，此舉象徵川普對",
+          "additional_sources": []
+        },
+        {
+          "title": "【公告】(補充115/10/13公告)欣興收到桃園市政府勞動檢查處准予復工通知函",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E8%A3%9C%E5%85%85115-10-13%E5%85%AC%E5%91%8A-%E6%AC%A3%E8%88%88%E6%94%B6%E5%88%B0%E6%A1%83%E5%9C%92%E5%B8%82%E6%94%BF%E5%BA%9C%E5%8B%9E%E5%8B%95%E6%AA%A2%E6%9F%A5%E8%99%95%E5%87%86%E4%BA%88%E5%BE%A9%E5%B7%A5%E9%80%9A%E7%9F%A5%E5%87%BD-132554654.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T21:25:54+08:00",
+          "summary": "日 期：2026年12月27日公司名稱：欣興(3037)主 旨：(補充115/10/13公告)欣興收到桃園市政府勞動檢查處准予復工通知函發言人：鍾明峰說 明：1.事實發生日：115/12/242.事實",
+          "additional_sources": []
+        },
+        {
+          "title": "美通過晶片管制輝達跌逾4.5%　分析師點2優勢：看好明年漲65%",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E9%80%9A%E9%81%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%BC%9D%E9%81%94%E8%B7%8C%E9%80%BE4-5-%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E2%E5%84%AA%E5%8B%A2-%E7%9C%8B%E5%A5%BD%E6%98%8E%E5%B9%B4%E6%BC%B265-130917048.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T21:09:17+08:00",
+          "summary": "美國眾議院日前通過出口管制法案限制大陸取得先進晶片，輝達股價隨即下跌逾4.5%。然而，美國投資網站《The Motley Fool》分析師喬漢（Harsh Chauhan）認為，輝達仍具備克服相關衝擊",
+          "additional_sources": []
+        },
+        {
+          "title": "沒錢的台灣人只好去日本玩？日媒專文掀熱議",
+          "link": "https://tw.news.yahoo.com/%E6%B2%92%E9%8C%A2%E7%9A%84%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%8F%AA%E5%A5%BD%E5%8E%BB%E6%97%A5%E6%9C%AC%E7%8E%A9-%E6%97%A5%E5%AA%92%E5%B0%88%E6%96%87%E6%8E%80%E7%86%B1%E8%AD%B0-123929740.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T20:39:29+08:00",
+          "summary": "[NOWNEWS今日新聞]許多台灣人相當熱愛去日本旅遊，更因國旅價格高昂，時常自嘲太窮了不如飛日本。這樣的現象也被日媒注意到，日媒《週刊現代》副總編輯近藤大介27日刊出專文指出，近5年每次訪台，都感受",
+          "additional_sources": []
+        },
+        {
+          "title": "結束170年歷史 巴黎市中心BHV百貨永久關門",
+          "link": "https://tw.news.yahoo.com/%E7%B5%90%E6%9D%9F170%E5%B9%B4%E6%AD%B7%E5%8F%B2-%E5%B7%B4%E9%BB%8E%E5%B8%82%E4%B8%AD%E5%BF%83bhv%E7%99%BE%E8%B2%A8%E6%B0%B8%E4%B9%85%E9%97%9C%E9%96%80-122641665.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T20:26:41+08:00",
+          "summary": "位於巴黎市中心具指標性的BHV百貨公司，在經營了170年後，即將於今天(27日)永久關上大門。BHV長久以來深受巴黎人喜愛，提供了數世代的巴黎人從高級鋼筆到獨特的門把等包羅萬象的商品。 對於許多仍記得",
+          "additional_sources": []
+        },
+        {
+          "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
+          "link": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%AA%92-%E8%BC%9D%E9%81%94%E4%B8%AD%E6%9D%B1%E4%BE%9B%E6%87%89%E9%8F%88%E7%96%91%E9%81%AD%E6%BB%B2%E9%80%8F-%E7%8A%AF%E7%BD%AA%E9%9B%86%E5%9C%98%E8%A1%8C%E8%B3%84%E5%93%A1%E5%B7%A5%E6%8F%9B%E6%99%B6%E7%89%87-121246497.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T20:12:46+08:00",
+          "summary": "（中央社倫敦2026年12月27日綜合外電報導）英國「星期日泰晤士報」披露，跨國組織犯罪集團「基納罕集團」據稱已滲透科技巨擘輝達（Nvidia）在中東的供應鏈，以取得其先進人工智慧（AI）晶片，輝達正",
+          "additional_sources": []
+        },
+        {
+          "title": "同一棟大樓，買不同樓層居住品質可能差很大！座向、機房、管線與12大選屋條件解析",
+          "link": "https://tw.stock.yahoo.com/news/%E5%90%8C%E4%B8%80%E6%A3%9F%E5%A4%A7%E6%A8%93%EF%BC%8C%E8%B2%B7%E4%B8%8D%E5%90%8C%E6%A8%93%E5%B1%A4%E5%B1%85%E4%BD%8F%E5%93%81%E8%B3%AA%E5%8F%AF%E8%83%BD%E5%B7%AE%E5%BE%88%E5%A4%A7%EF%BC%81%E5%BA%A7%E5%90%91%E3%80%81%E6%A9%9F%E6%88%BF%E3%80%81%E7%AE%A1%E7%B7%9A%E8%88%8712%E5%A4%A7%E9%81%B8%E5%B1%8B%E6%A2%9D%E4%BB%B6%E8%A7%A3%E6%9E%90-113600477.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T19:36:00+08:00",
+          "summary": "阿明整理12類選屋重點，涵蓋建築、公共設備、環境及長期支出。預售屋靠圖面與契約確認，中古屋增加現場查勘，都更地主還要核對權利價值與選配規則。",
+          "additional_sources": []
+        },
+        {
+          "title": "中國完成對美兩起貿易壁壘調查　將適時公布結論",
+          "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E5%AE%8C%E6%88%90%E5%B0%8D%E7%BE%8E%E5%85%A9%E8%B5%B7%E8%B2%BF%E6%98%93%E5%A3%81%E5%A3%98%E8%AA%BF%E6%9F%A5-%E5%B0%87%E9%81%A9%E6%99%82%E5%85%AC%E5%B8%83%E7%B5%90%E8%AB%96-112243747.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T19:22:43+08:00",
+          "summary": "（中央社台北2026年12月27日電）中國商務部今天表示，針對美國「破壞全球產供鏈」和「阻礙綠色產品貿易」發起的兩起貿易壁壘調查已經如期完成，已依法得出最終調查結論，將適時公布。中國商務部官網今天發布",
+          "additional_sources": []
+        },
+        {
+          "title": "預售屋貸款不足掌握八大重點！差額30%門檻、建商分期義務、解約退款及每月還款金額解析",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A0%90%E5%94%AE%E5%B1%8B%E8%B2%B8%E6%AC%BE%E4%B8%8D%E8%B6%B3%E6%8E%8C%E6%8F%A1%E5%85%AB%E5%A4%A7%E9%87%8D%E9%BB%9E%EF%BC%81%E5%B7%AE%E9%A1%8D30%E9%96%80%E6%AA%BB%E3%80%81%E5%BB%BA%E5%95%86%E5%88%86%E6%9C%9F%E7%BE%A9%E5%8B%99%E3%80%81%E8%A7%A3%E7%B4%84%E9%80%80%E6%AC%BE%E5%8F%8A%E6%AF%8F%E6%9C%88%E9%82%84%E6%AC%BE%E9%87%91%E9%A1%8D%E8%A7%A3%E6%9E%90-111500991.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T19:15:00+08:00",
+          "summary": "以總價1,500萬元的預售屋為例，契約預定貸款1,200萬元，實際只核貸750萬元，差額達450萬元。若符合不可歸責於買賣雙方等條件，買方可依規定選擇分期或解除契約。\n\n內政部曾於2022年及2024",
+          "additional_sources": []
+        },
+        {
+          "title": "緊急預備金存6個月太吃力？ 專家點出5項必要開銷 找出真正保命錢",
+          "link": "https://tw.stock.yahoo.com/news/%E7%B7%8A%E6%80%A5%E9%A0%90%E5%82%99%E9%87%91%E5%AD%986%E5%80%8B%E6%9C%88%E5%A4%AA%E5%90%83%E5%8A%9B-%E5%B0%88%E5%AE%B6%E9%BB%9E%E5%87%BA5%E9%A0%85%E5%BF%85%E8%A6%81%E9%96%8B%E9%8A%B7-%E6%89%BE%E5%87%BA%E7%9C%9F%E6%AD%A3%E4%BF%9D%E5%91%BD%E9%8C%A2-110530214.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T19:05:30+08:00",
+          "summary": "失業、突發醫療支出或汽車故障，都可能讓原本穩定的財務狀況瞬間吃緊。一般建議民眾準備相當於3至6個月生活開支的緊急預備金，但對許多收入停滯、生活成本居高不下的家庭而言，並不容易存到這筆錢。專家指出，緊急",
+          "additional_sources": []
+        },
+        {
+          "title": "美中貿易休戰期 中商務部暫緩公佈對美貿易壁壘調查結果",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%B8%AD%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E6%9C%9F-%E4%B8%AD%E5%95%86%E5%8B%99%E9%83%A8%E6%9A%AB%E7%B7%A9%E5%85%AC%E4%BD%88%E5%B0%8D%E7%BE%8E%E8%B2%BF%E6%98%93%E5%A3%81%E5%A3%98%E8%AA%BF%E6%9F%A5%E7%B5%90%E6%9E%9C-105705910.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:57:05+08:00",
+          "summary": "中國今天(27日)表示，已結束兩項針對美國貿易壁壘的調查，但並未透露調查結果。正值美中兩大強權數日前剛延長貿易休戰協議，此舉使得北京的下一步動向仍充滿變數。 這項聲明發佈之際，正值這兩個全球最大經濟體",
+          "additional_sources": []
+        },
+        {
+          "title": "川普願簽晶片法案　郭明錤分析股市2變數",
+          "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E9%A1%98%E7%B0%BD%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88-%E9%83%AD%E6%98%8E%E9%8C%A4%E5%88%86%E6%9E%90%E8%82%A1%E5%B8%822%E8%AE%8A%E6%95%B8-103850015.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:38:50+08:00",
+          "summary": "[NOWNEWS今日新聞]美國參眾兩院日前通過最新的《2026年出口管制現代化法案》（ExportControlsModernizationActof2026，S.6088），並祭出更為嚴格的晶片管制",
+          "additional_sources": []
+        },
+        {
+          "title": "駭客入侵中國50家支付系統　企業被盜轉人民幣數百萬",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A7%AD%E5%AE%A2%E5%85%A5%E4%BE%B5%E4%B8%AD%E5%9C%8B50%E5%AE%B6%E6%94%AF%E4%BB%98%E7%B3%BB%E7%B5%B1-%E4%BC%81%E6%A5%AD%E8%A2%AB%E7%9B%9C%E8%BD%89%E4%BA%BA%E6%B0%91%E5%B9%A3%E6%95%B8%E7%99%BE%E8%90%AC-103141898.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:31:41+08:00",
+          "summary": "（中央社台北2026年12月27日電）陸媒財新網報導，中國逾50家第三方支付機構的銀企直連結算帳戶，近日遭駭客利用人工智慧（AI）工具入侵，導致個別企業帳戶資金遭盜轉人民幣數百萬元，最近一波攻擊發生在",
+          "additional_sources": []
+        },
+        {
+          "title": "3大境外金融中心前10月賺近30億美元　OBU成撐場主力",
+          "link": "https://tw.stock.yahoo.com/news/3%E5%A4%A7%E5%A2%83%E5%A4%96%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83%E5%89%8D10%E6%9C%88%E8%B3%BA%E8%BF%9130%E5%84%84%E7%BE%8E%E5%85%83-obu%E6%88%90%E6%92%90%E5%A0%B4%E4%B8%BB%E5%8A%9B-103038524.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T18:30:38+08:00",
+          "summary": "（中央社記者蘇思云台北2026年12月27日電）金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支撐整體獲利引擎，因放款成長，加上",
+          "additional_sources": []
+        },
+        {
+          "title": "禁耶誕節遭美官員痛批 馬爾地夫政策緊急髮夾彎",
+          "link": "https://tw.news.yahoo.com/%E7%A6%81%E8%80%B6%E8%AA%95%E7%AF%80%E9%81%AD%E7%BE%8E%E5%AE%98%E5%93%A1%E7%97%9B%E6%89%B9-%E9%A6%AC%E7%88%BE%E5%9C%B0%E5%A4%AB%E6%94%BF%E7%AD%96%E7%B7%8A%E6%80%A5%E9%AB%AE%E5%A4%BE%E5%BD%8E-095755916.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:57:55+08:00",
+          "summary": "法新社今天(27日)報導，在遭到一名美國官員批評後，馬爾地夫已撤銷了針對耶誕節和新年慶祝活動的禁令。 馬爾地夫位於印度洋，由1,192座小型珊瑚島嶼和環礁組成，地勢低窪，是南亞頂級的奢華旅遊勝地之一。",
+          "additional_sources": []
+        },
+        {
+          "title": "LINE又漲價！3月起「專屬ID」費用翻倍　最高破2千",
+          "link": "https://tw.stock.yahoo.com/news/line%E5%8F%88%E6%BC%B2%E5%83%B9-3%E6%9C%88%E8%B5%B7-%E5%B0%88%E5%B1%ACid-%E8%B2%BB%E7%94%A8%E7%BF%BB%E5%80%8D-%E6%9C%80%E9%AB%98%E7%A0%B42%E5%8D%83-095406152.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:54:06+08:00",
+          "summary": "財經中心／羅亦庭報導LINE官方帳號又要漲價了！因應近年營運及產品開發成本增加，台灣LINE官方宣布，預計自2027年3月起全面調漲官方帳號「專屬ID（Premium ID）」年費，包含網頁版與And",
+          "additional_sources": []
+        },
+        {
+          "title": "輝達新年股價能回穩？黃仁勳承諾「做1事」 美媒：至關重要",
+          "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E6%96%B0%E5%B9%B4%E8%82%A1%E5%83%B9%E8%83%BD%E5%9B%9E%E7%A9%A9-%E9%BB%83%E4%BB%81%E5%8B%B3%E6%89%BF%E8%AB%BE-%E5%81%9A1%E4%BA%8B-%E7%BE%8E%E5%AA%92-%E8%87%B3%E9%97%9C%E9%87%8D%E8%A6%81-094051316.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:40:51+08:00",
+          "summary": "輝達（Nvidia）執行長黃仁勳過去多數時間都是公司股價上漲的關鍵人物，近幾年更帶領輝達從遊戲市場的晶片設計商，轉型為主宰AI領域的巨頭，推升營收與股價更是大漲。但近幾周，黃仁勳反而成為拖累輝達股價的",
+          "additional_sources": []
+        },
+        {
+          "title": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB2027%E9%82%84%E6%9C%83%E6%BC%B2-%E9%99%B3%E9%87%8D%E9%8A%98%E7%9C%8B%E5%A5%BD-%E8%A1%9D3%E5%AD%97%E9%A0%AD-%E6%9C%89%E6%A9%9F%E6%9C%83-093952718.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:39:52+08:00",
+          "summary": "財經中心／綜合報導台股下週進入年底封關倒數階段，投資人持續關注能否看到大盤指數站回4萬點大關；與此同時，不少人也好奇「護國神山」台積電（2330）從歷史高點一路下殺，2027年是否還適合買進。對此，財",
+          "additional_sources": []
+        },
+        {
+          "title": "Anthropic惹議！中國多家AI業者聯手反制、祭MITNC-1.0授權封鎖Claude爬蟲",
+          "link": "https://tw.stock.yahoo.com/news/anthropic%E6%83%B9%E8%AD%B0-%E4%B8%AD%E5%9C%8B%E5%A4%9A%E5%AE%B6ai%E6%A5%AD%E8%80%85%E8%81%AF%E6%89%8B%E5%8F%8D%E5%88%B6-%E7%A5%ADmitnc-1-0%E6%8E%88%E6%AC%8A%E5%B0%81%E9%8E%96claude%E7%88%AC%E8%9F%B2-091003661.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:10:03+08:00",
+          "summary": "Anthropic被指掃描紙本書、用盜版資料訓練模型，且限制外部研究與中國用戶存取，遭科技業批評。 中國原點星輝、聲湃、螞蟻集團AI團隊相繼改授權或封鎖Claude，限制Anthropic使用相關技術",
+          "additional_sources": []
+        },
+        {
+          "title": "日本暴風雪還沒下完？氣象廳示警多地需提防",
+          "link": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E6%9A%B4%E9%A2%A8%E9%9B%AA%E9%82%84%E6%B2%92%E4%B8%8B%E5%AE%8C-%E6%B0%A3%E8%B1%A1%E5%BB%B3%E7%A4%BA%E8%AD%A6%E5%A4%9A%E5%9C%B0%E9%9C%80%E6%8F%90%E9%98%B2-090344968.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T17:03:44+08:00",
+          "summary": "[NOWNEWS今日新聞]日本周末受到入冬最強寒流影響，多地降下大雪，被稱為「日本最冷小鎮」的北海道陸別町，今（27日）清晨更創下零下32.1度的12月歷史最低溫紀錄。這場雪的高峰雖過，但日本氣象廳預",
+          "additional_sources": []
+        },
+        {
+          "title": "郭明錤警告股市2大變數！拆解川普「簽署晶片管制」算計",
+          "link": "https://tw.stock.yahoo.com/news/%E9%83%AD%E6%98%8E%E9%8C%A4%E8%AD%A6%E5%91%8A%E8%82%A1%E5%B8%822%E5%A4%A7%E8%AE%8A%E6%95%B8-%E6%8B%86%E8%A7%A3%E5%B7%9D%E6%99%AE-%E7%B0%BD%E7%BD%B2%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E7%AE%97%E8%A8%88-085530219.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:55:30+08:00",
+          "summary": "美國國會通過史上最嚴格的晶片管制法案，美國總統川普擬簽署，引發北京反制警告與盟友的強烈反彈，恐擾亂供應鏈運作。知名分析師郭明錤認為，後續存在牽動股市的2大變數，關注執行力道與更嚴格的出口管制提案。",
+          "additional_sources": []
+        },
+        {
+          "title": "抗議彈劾最高法院院長 首爾逾2千中學生著制服遊行",
+          "link": "https://tw.news.yahoo.com/%E6%8A%97%E8%AD%B0%E5%BD%88%E5%8A%BE%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7-%E9%A6%96%E7%88%BE%E9%80%BE2%E5%8D%83%E4%B8%AD%E5%AD%B8%E7%94%9F%E8%91%97%E5%88%B6%E6%9C%8D%E9%81%8A%E8%A1%8C-085516853.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:55:16+08:00",
+          "summary": "主辦單位表示，南韓超過2,000名國中與高中生，今天(27日)不畏嚴寒，在首爾舉行示威遊行，抗議針對大法院院長曹喜大(Jo Hee-de)的彈劾案。繼近期南韓大學校園內一連串的抗議活動後，此次由中學生",
+          "additional_sources": []
+        },
+        {
+          "title": "英媒爆毒梟集團砸錢收買輝達員工走私AI晶片",
+          "link": "https://tw.news.yahoo.com/%E8%8B%B1%E5%AA%92%E7%88%86%E6%AF%92%E6%A2%9F%E9%9B%86%E5%9C%98%E7%A0%B8%E9%8C%A2%E6%94%B6%E8%B2%B7%E8%BC%9D%E9%81%94%E5%93%A1%E5%B7%A5%E8%B5%B0%E7%A7%81ai%E6%99%B6%E7%89%87-082705581.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:27:05+08:00",
+          "summary": "[NOWNEWS今日新聞]英國《泰晤士報》稍早披露，跨國犯罪組織基納漢集團（KinahanCartel）透過中間人，涉嫌以10萬美元（約新台幣330萬元）現金與加密貨幣轉帳等多項條件，賄賂輝達（Nvi",
+          "additional_sources": []
+        },
+        {
+          "title": "外資買超助攻台股重返38K 土洋對作下封關行情能否續旺？",
+          "link": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E8%B2%B7%E8%B6%85%E5%8A%A9%E6%94%BB%E5%8F%B0%E8%82%A1%E9%87%8D%E8%BF%9438k-%E5%9C%9F%E6%B4%8B%E5%B0%8D%E4%BD%9C%E4%B8%8B%E5%B0%81%E9%97%9C%E8%A1%8C%E6%83%85%E8%83%BD%E5%90%A6%E7%BA%8C%E6%97%BA-082451956.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:24:51+08:00",
+          "summary": "耶誕行情熱燒，不畏長假效應，台股24日飆漲768.89點，順利以38040點，重返3萬8000點大關，台股本周即將迎來封關大典，多頭氣勢能否一路延燒到2027年成市場關注焦點。",
+          "additional_sources": []
+        },
+        {
+          "title": "國銀對五大信賴產業放款11月成績單 預計30日公布",
+          "link": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%8A%80%E5%B0%8D%E4%BA%94%E5%A4%A7%E4%BF%A1%E8%B3%B4%E7%94%A2%E6%A5%AD%E6%94%BE%E6%AC%BE11%E6%9C%88%E6%88%90%E7%B8%BE%E5%96%AE-%E9%A0%90%E8%A8%8830%E6%97%A5%E5%85%AC%E5%B8%83-082206488.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:22:06+08:00",
+          "summary": "國銀對五大信賴產業放款11月成績單預計30日公布。金管會今年開始推動「獎勵本國銀行辦理五大信賴產業放款方案」首期實施期間為4月至12月，每月都會公布實施成果，12月30日預計將公布11月的成績單，截至",
+          "additional_sources": []
+        },
+        {
+          "title": "美國聯準會12月會議紀錄預期釋鷹浪",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%88%E6%9C%83%E8%AD%B0%E7%B4%80%E9%8C%84%E9%A0%90%E6%9C%9F%E9%87%8B%E9%B7%B9%E6%B5%AA-082034194.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:20:34+08:00",
+          "summary": "國際金融市場本周聚焦31日的美國聯準會（Fed）12月貨幣政策會議紀錄，鑑於通膨黏著且勞動市場穩健，官員在12月例會一致決議升息1碼，會議紀錄預料傳達官員的鷹派立場，支持聯準會進一步升息來遏阻通膨。",
+          "additional_sources": []
+        },
+        {
+          "title": "藍議員跑票挺兒將祭黨紀 李四川：新北情況特殊 藍白合作不變",
+          "link": "https://tw.news.yahoo.com/%E8%97%8D%E8%AD%B0%E5%93%A1%E8%B7%91%E7%A5%A8%E6%8C%BA%E5%85%92%E5%B0%87%E7%A5%AD%E9%BB%A8%E7%B4%80-%E6%9D%8E%E5%9B%9B%E5%B7%9D-%E6%96%B0%E5%8C%97%E6%83%85%E6%B3%81%E7%89%B9%E6%AE%8A-%E8%97%8D%E7%99%BD%E5%90%88%E4%BD%9C%E4%B8%8D%E8%AE%8A-081004020.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:10:04+08:00",
+          "summary": "針對新北市正副議長選舉國民黨議員跑票情事，傳出新北市黨部將祭出嚴格黨紀處分。對此，新北市長李四川今(27)日表示，雖然尊重黨部決定，但應考量新北的特殊情況；同時他也強調，在新北的藍白合作，不論是選前、",
+          "additional_sources": []
+        },
+        {
+          "title": "美國AI晶片出口管制衝擊輝達GPU市場！二手庫存難脫手、數十億美元抵押債務藏風險",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8Bai%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A1%9D%E6%93%8A%E8%BC%9D%E9%81%94gpu%E5%B8%82%E5%A0%B4-%E4%BA%8C%E6%89%8B%E5%BA%AB%E5%AD%98%E9%9B%A3%E8%84%AB%E6%89%8B-%E6%95%B8%E5%8D%81%E5%84%84%E7%BE%8E%E5%85%83%E6%8A%B5%E6%8A%BC%E5%82%B5%E5%8B%99%E8%97%8F%E9%A2%A8%E9%9A%AA-081002857.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T16:10:02+08:00",
+          "summary": "美國加強AI晶片出口管制，輝達Blackwell GPU與AMD晶片流入中國受限，二手市場現貨供過於求。 GPU Mart等轉售商囤貨難脫手，未經驗證買賣與中間商轉售管道也受新限制衝擊。 二手GPU價",
+          "additional_sources": []
+        },
+        {
+          "title": "加速佈局中、彰立委補選 民眾黨明徵召吳皇昇、賴銀柱投入選戰",
+          "link": "https://tw.news.yahoo.com/%E5%8A%A0%E9%80%9F%E4%BD%88%E5%B1%80%E4%B8%AD-%E5%BD%B0%E7%AB%8B%E5%A7%94%E8%A3%9C%E9%81%B8-%E6%B0%91%E7%9C%BE%E9%BB%A8%E6%98%8E%E5%BE%B5%E5%8F%AC%E5%90%B3%E7%9A%87%E6%98%87-%E8%B3%B4%E9%8A%80%E6%9F%B1%E6%8A%95%E5%85%A5%E9%81%B8%E6%88%B0-075520749.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T15:55:20+08:00",
+          "summary": "九合一地方大選落幕，8席區域立委補選將於明年3月13日投票，民眾黨主席黃國昌27日受訪證實，28日將召開臨時中央委員會，正式提案徵召政策會執行長吳皇昇、彰化縣黨部副主委賴銀柱，投入台中、彰化立委補選。",
+          "additional_sources": []
+        },
+        {
+          "title": "烏克蘭前總檢察長：國內人口減少近一半至2,100萬",
+          "link": "https://tw.stock.yahoo.com/news/%E7%83%8F%E5%85%8B%E8%98%AD%E5%89%8D%E7%B8%BD%E6%AA%A2%E5%AF%9F%E9%95%B7-%E5%9C%8B%E5%85%A7%E4%BA%BA%E5%8F%A3%E6%B8%9B%E5%B0%91%E8%BF%91-%E5%8D%8A%E8%87%B32-100%E8%90%AC-074503528.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T15:45:03+08:00",
+          "summary": "烏克蘭前總檢察長盧岑科表示，國內人口已減少至2,100萬。 國家統計局最後一次公布人口數據是在2022年年初，當時烏克蘭人口達4,100萬。 2026年5月，烏克蘭社會政策部長烏柳京估計，基輔控制區的",
+          "additional_sources": []
+        },
+        {
+          "title": "中國金融系統首例！50多家第三方支付遭駭客AI入侵",
+          "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E9%87%91%E8%9E%8D%E7%B3%BB%E7%B5%B1%E9%A6%96%E4%BE%8B-50%E5%A4%9A%E5%AE%B6%E7%AC%AC%E4%B8%89%E6%96%B9%E6%94%AF%E4%BB%98%E9%81%AD%E9%A7%AD%E5%AE%A2ai%E5%85%A5%E4%BE%B5-071803495.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T15:18:03+08:00",
+          "summary": "隨著AI輔助網路攻擊增多，金融機構面臨的網路安全風險正在上升。 除了資金被盜劃的直接損失，銀行業還可能因加密系統和網路防禦升級而承擔高昂成本，企業IT預算及AI投資回報也將受到影響。 50多家第三方支",
+          "additional_sources": []
+        },
+        {
+          "title": "房價可以修正，交易不能停滯！專家呼籲給房地產產業合理經營空間",
+          "link": "https://tw.stock.yahoo.com/news/%E6%88%BF%E5%83%B9%E5%8F%AF%E4%BB%A5%E4%BF%AE%E6%AD%A3%EF%BC%8C%E4%BA%A4%E6%98%93%E4%B8%8D%E8%83%BD%E5%81%9C%E6%BB%AF%EF%BC%81%E5%B0%88%E5%AE%B6%E5%91%BC%E7%B1%B2%E7%B5%A6%E6%88%BF%E5%9C%B0%E7%94%A2%E7%94%A2%E6%A5%AD%E5%90%88%E7%90%86%E7%B6%93%E7%87%9F%E7%A9%BA%E9%96%93-071100155.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T15:11:00+08:00",
+          "summary": "對房仲業者而言，房價適度修正並不可怕，買賣雙方長期談不攏、銀行貸款條件不如預期，讓原本有機會完成的交易一再延後，才是經營上最大的壓力。",
+          "additional_sources": []
+        },
+        {
+          "title": "2027年科技圈「第一場大戲」將上演！CES 2027 AI、機器人與智慧汽車成主軸",
+          "link": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E7%A7%91%E6%8A%80%E5%9C%88-%E7%AC%AC-%E5%A0%B4%E5%A4%A7%E6%88%B2-%E5%B0%87%E4%B8%8A%E6%BC%94-ces-071005699.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T15:10:05+08:00",
+          "summary": "CES 2027 1月6日至9日拉斯維加斯登場，4,100家企業參展，AI為核心主軸。 輝達、聯想、高通聚焦物理AI、混合AI、端側運算；黃仁勳預計1月5日辦專場。 機器人、自動駕駛、AI PC與智慧",
+          "additional_sources": []
+        },
+        {
+          "title": "杜金龍7檔口袋名單大公開！預測台股下周走向 散戶不怕",
+          "link": "https://tw.stock.yahoo.com/news/%E6%9D%9C%E9%87%91%E9%BE%8D7%E6%AA%94%E5%8F%A3%E8%A2%8B%E5%90%8D%E5%96%AE%E5%A4%A7%E5%85%AC%E9%96%8B-%E9%A0%90%E6%B8%AC%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8%E8%B5%B0%E5%90%91-%E6%95%A3%E6%88%B6%E4%B8%8D%E6%80%95-064310245.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T14:43:10+08:00",
+          "summary": "2026年進入尾聲，台股即將在下周封關，分析師杜金龍有信心，能在封關前站回年線之上，對整體行情大大加分，且目前台股本益比僅17倍，相對具有看多空間，並公開7檔口袋名單。",
+          "additional_sources": []
+        },
+        {
+          "title": "日本神戶公車撞公寓外牆！15人受傷送醫",
+          "link": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E7%A5%9E%E6%88%B6%E5%85%AC%E8%BB%8A%E6%92%9E%E5%85%AC%E5%AF%93%E5%A4%96%E7%89%86-15%E4%BA%BA%E5%8F%97%E5%82%B7%E9%80%81%E9%86%AB-064237664.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T14:42:37+08:00",
+          "summary": "[NOWNEWS今日新聞]日本兵庫縣神戶市今（27）日上午驚傳公車撞擊建物事故！一輛載有約20名乘客的路線公車行經垂水區一處住宅街時，突然撞上公寓大樓入口處的外牆，造成68歲男性司機及14名乘客共15",
+          "additional_sources": []
+        },
+        {
+          "title": "封關倒數4天衝4萬點？郭哲榮力挺華邦電、國巨「陳嘉偉反手看空：高檔逃命波」全看這股1.3兆買盤臉色",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B84%E5%A4%A9%E8%A1%9D4%E8%90%AC%E9%BB%9E-%E9%83%AD%E5%93%B2%E6%A6%AE%E5%8A%9B%E6%8C%BA%E8%8F%AF%E9%82%A6%E9%9B%BB-%E5%9C%8B%E5%B7%A8-%E9%99%B3%E5%98%89%E5%81%89%E5%8F%8D%E6%89%8B%E7%9C%8B%E7%A9%BA-%E9%AB%98%E6%AA%94%E9%80%83%E5%91%BD%E6%B3%A2-061432755.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T14:14:32+08:00",
+          "summary": "台股2026年封關進入最後四個交易日（12月28日至31日），加權指數在經歷前波高檔劇烈回檔修正後，截至12月24日收在38,040點，距離4萬點整數大關尚有1,960點、約5.15％的漲幅空間。面對",
+          "additional_sources": []
+        },
+        {
+          "title": "日本少女迷上「蛇舌」　醫師曝恐怖後遺症",
+          "link": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%AC%E5%B0%91%E5%A5%B3%E8%BF%B7%E4%B8%8A-%E8%9B%87%E8%88%8C-%E9%86%AB%E5%B8%AB%E6%9B%9D%E6%81%90%E6%80%96%E5%BE%8C%E9%81%BA%E7%97%87-055702144.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T13:57:02+08:00",
+          "summary": "[NOWNEWS今日新聞]日本青少年之間悄悄掀起一股「分舌」（スプリットタン、SplitTongue）風潮，將舌尖分成兩岔，外觀宛如蛇的舌頭，部分年輕人更將其視為展現個人風格的時尚造型。隨著網紅在In",
+          "additional_sources": []
+        },
+        {
+          "title": "管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭",
+          "link": "https://tw.stock.yahoo.com/news/%E7%AE%A1%E4%B8%AD%E9%96%94%E5%96%8A-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%A8%E9%9C%B8%E5%84%AA%E5%8B%A2-%E5%89%A92%E5%B9%B4-%E5%A5%B9-%E4%B8%8B%E6%88%B0%E5%B8%96-055352447.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T13:53:52+08:00",
+          "summary": "財經中心／綜合報導科技專家許美華在臉書發文談及前台大校長管中閔的預言，對方稱台灣先進晶片獨霸優勢只剩兩年。而談及台積電赴美設廠議題時，管中閔認為「台積電美國廠掏空台灣，因此美國台積電會威脅台灣台積電」",
+          "additional_sources": []
+        },
+        {
+          "title": "失智新藥2件死亡通報　食藥署：尚無法判定用藥關聯性",
+          "link": "https://tw.stock.yahoo.com/news/%E5%A4%B1%E6%99%BA%E6%96%B0%E8%97%A52%E4%BB%B6%E6%AD%BB%E4%BA%A1%E9%80%9A%E5%A0%B1-%E9%A3%9F%E8%97%A5%E7%BD%B2-%E5%B0%9A%E7%84%A1%E6%B3%95%E5%88%A4%E5%AE%9A%E7%94%A8%E8%97%A5%E9%97%9C%E8%81%AF%E6%80%A7-054530620.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T13:45:30+08:00",
+          "summary": "（中央社記者陳婕翎台北2026年12月27日電）治療失智症新藥自去年6月在台灣開始使用，截至12月上旬，接獲2件死亡通報，尚待釐清死因與用藥關聯性，食藥署重申腦水腫等致命風險有仿單載明警語，並要求執行",
+          "additional_sources": []
+        },
+        {
+          "title": "AI攻擊央行、減重藥衝擊食品業　Syz列2027年意外情境",
+          "link": "https://tw.stock.yahoo.com/news/ai%E6%94%BB%E6%93%8A%E5%A4%AE%E8%A1%8C-%E6%B8%9B%E9%87%8D%E8%97%A5%E8%A1%9D%E6%93%8A%E9%A3%9F%E5%93%81%E6%A5%AD-syz%E5%88%972027%E5%B9%B4%E6%84%8F%E5%A4%96%E6%83%85%E5%A2%83-054217721.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T13:42:17+08:00",
+          "summary": "（中央社華盛頓2026年12月26日綜合外電報導）瑞士私人銀行Syz集團列出2027年金融市場可能面臨的10大意外情境，強調這些並非預測，而是市場未曾預期、卻可能發生的事件，內容包括駭客利用人工智慧（",
+          "additional_sources": []
+        },
+        {
+          "title": "泰國百貨布局阿爾法世代　親子消費成零售新商機",
+          "link": "https://tw.news.yahoo.com/%E6%B3%B0%E5%9C%8B%E7%99%BE%E8%B2%A8%E5%B8%83%E5%B1%80%E9%98%BF%E7%88%BE%E6%B3%95%E4%B8%96%E4%BB%A3-%E8%A6%AA%E5%AD%90%E6%B6%88%E8%B2%BB%E6%88%90%E9%9B%B6%E5%94%AE%E6%96%B0%E5%95%86%E6%A9%9F-051336780.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T13:13:36+08:00",
+          "summary": "台泰時報今天（27日）報導，泰國面臨人口高齡化及出生率下降，零售業者開始調整經營策略，透過親子休閒、兒童教育及體驗式消費拓展家庭客群。泰國中央開發公司（Central Pattana，CPN）指出，儘",
+          "additional_sources": []
+        },
+        {
+          "title": "連假精選／台股年漲三成 封關前收復月線有望嗎？",
+          "link": "https://money.udn.com/money/story/5607/9964670?from=edn_maintab_index",
+          "source": "udn",
+          "pubdate": "2026-12-27T14:47:09+08:00",
+          "summary": "擔心三天連假錯過重要新聞？經濟日報幫您精選連假結束前必看的內容。\n\n台股年漲三成 拚擴大戰果 六利多助威台股近期大戶資金退場觀望，延續反覆震盪打底。法人指出，人工智慧（AI）消息面仍主導盤勢表現，美...",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "6770 力積電",
+      "keywords": [
+        "公司",
+        "交易",
+        "仲裁",
+        "本公",
+        "1"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "【公告】堤維西及子公司Beste Motor Co., Ltd.與VarrocCorp Holding BV 及Varroc Engineerin",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%A0%A4%E7%B6%AD%E8%A5%BF%E5%8F%8A%E5%AD%90%E5%85%AC%E5%8F%B8beste-motor-co-ltd-122248123.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T20:22:48+08:00",
+          "summary": "g Limited就過渡管理協議仲裁案及股東協議仲裁費用達成和解日 期：2026年12月27日公司名稱：堤維西(1522)主 旨：堤維西及子公司Beste Motor Co., Ltd.與Varroc",
+          "additional_sources": [
+            {
+              "source": "yahoo",
+              "link": "https://tw.stock.yahoo.com/news/%E5%A0%A4%E7%B6%AD%E8%A5%BF-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%8F%8A%E5%AD%90%E5%85%AC%E5%8F%B8beste-motor-co-ltd-121400403.html",
+              "title": "堤維西 公告本公司及子公司Beste Motor Co., Ltd.與VarrocCorp Holding BV 及Varroc Engineerin..."
+            }
+          ]
+        },
+        {
+          "title": "愛普*董事會決議取得力積電普通股、不高於每股51.8元，上限10億元",
+          "link": "https://tw.stock.yahoo.com/news/%E6%84%9B%E6%99%AE-%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E5%8F%96%E5%BE%97%E5%8A%9B%E7%A9%8D%E9%9B%BB%E6%99%AE%E9%80%9A%E8%82%A1-%E4%B8%8D%E9%AB%98%E6%96%BC%E6%AF%8F%E8%82%A151-8%E5%85%83-%E4%B8%8A%E9%99%9010%E5%84%84%E5%85%83-115500216.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-27T19:55:00+08:00",
+          "summary": "公開資訊觀測站重大訊息公告(6531)愛普*-公告本公司董事會決議取得有價證券1.證券名稱:力晶積成電子製造股份有限公司普通股2.交易日期:115/12/24~115/12/243.董事會通過日期:",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US TSLA 特斯拉",
+      "keywords": [
+        "器人",
+        "機器",
+        "美元",
+        "供應",
+        "市場"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
+          "link": "https://news.cnyes.com/news/id/6705780",
+          "source": "cnyes",
+          "pubdate": "2026-12-27T22:10:02+08:00",
+          "summary": "鉅亨網新聞中心2026-12-27 22:10\n隨著人工智慧（AI）應用逐漸從數位領域延伸至實體世界，機器人硬體產業也可能迎來新一波大規模成長。摩根士丹利最新發布的《2027年機器人產業年鑑》第一部分預測，2050年全球機器人硬體銷售額有望達到25兆美元，帶動上游零組件與材料需求急遽攀升，其中減速器…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "中國",
+        "技術",
+        "台積",
+        "積電",
+        "半導"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "中國晶片製造與台積電差距擴大至5至6年！中芯國際共同創辦人：設備出口限制成關鍵",
+          "link": "https://news.cnyes.com/news/id/6705442",
+          "source": "cnyes",
+          "pubdate": "2026-12-27T20:10:06+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-27 20:10\n中國半導體產業持續推動自主化，但與全球晶圓代工龍頭台積電(2330-TW) 的技術差距恐怕不減反增。中芯國際(00981-HK) 共同創辦人謝志峰近日接受騰訊(00700-HK) 科技《翎聽theSignal》專訪時直言，中國晶片製造技術與台積電的差…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "大盤/未分類",
+      "keywords": [
+        "投資",
+        "可能",
+        "ai",
+        "德銀",
+        "經濟"
+      ],
+      "article_count": 4,
+      "articles": [
+        {
+          "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+          "link": "https://news.cnyes.com/news/id/6705661",
+          "source": "cnyes",
+          "pubdate": "2026-12-27T21:50:02+08:00",
+          "summary": "鉅亨網新聞中心2026-12-27 21:50\n隨著 2026 年進入最後一週，全球金融市場準備迎接年度封關。受元旦假期影響，本週交易日縮短且財報與數據相對清淡，但聯準會(Fed)會議紀要與亞洲貿易數據，仍受市場關注。此外，美國財政部會在下週進行合計1830億美元美債拍賣。\n1.Fed 會議紀要成最…",
+          "additional_sources": []
+        },
+        {
+          "title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大",
+          "link": "https://news.cnyes.com/news/id/6705606",
+          "source": "cnyes",
+          "pubdate": "2026-12-27T19:10:04+08:00",
+          "summary": "鉅亨網編譯莊閔棻2026-12-27 19:10\n人工智慧（AI）投資熱潮已成為支撐美國經濟成長的重要動力，但也可能成為經濟前景最突出的下行風險。德意志銀行(DB-US) 警告，若AI相關資本支出大幅降溫，美國經濟成長恐逼近停滯，失業率可能攀升，通膨則進一步回落，聯準會（Fed）的貨幣政策方向也可能…",
+          "additional_sources": []
+        },
+        {
+          "title": "[心得] 韓國本益比本來就應該比台灣折價55% 歐爸折價",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798374838.A.8D4.html",
+          "source": "ptt",
+          "pubdate": "2026-12-27T20:33:56+08:00",
+          "summary": "有人說韓股本益比才6倍，台股卻12～15倍，韓股明顯比較便宜。\n\n應該先比較兩國企業的獲利品質與資本配置效率。\n\n先看過去十年平均數據：\n\n| 指標 | 韓國 | 台灣 |\n|---|---:|---:|\n| ROE | 7.98% | 13.58% |\n| 股利支付率 | 26% | 55% |…",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] 中國前11個月實際使用外資的降幅擴大",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798380783.A.C7E.html",
+          "source": "ptt",
+          "pubdate": "2026-12-27T22:13:01+08:00",
+          "summary": "原文標題：\n中國前11個月實際使用外資的降幅擴大\n原文連結：\nhttps://www.epochtimes.com/b5/26/12/26/n14914353.htm\n發布時間：\n2026-12-26 15:03\n記者署名：\n寧峰\n原文內容：\n中國\n實際使用外資同比\n降幅擴大\n。\n今年前11個月實際…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "ALL"
+}
