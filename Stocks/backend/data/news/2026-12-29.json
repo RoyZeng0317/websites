@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T01:34:09.374454",
+  "group_count": 2,
+  "total_articles": 11,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "美國",
+        "晶片",
+        "ai",
+        "點",
+        "管制"
+      ],
+      "article_count": 10,
+      "articles": [
+        {
+          "title": "AI晶片愈做愈複雜！輝達重整關鍵測試部門",
+          "link": "https://tw.stock.yahoo.com/news/ai%E6%99%B6%E7%89%87%E6%84%88%E5%81%9A%E6%84%88%E8%A4%87%E9%9B%9C-%E8%BC%9D%E9%81%94%E9%87%8D%E6%95%B4%E9%97%9C%E9%8D%B5%E6%B8%AC%E8%A9%A6%E9%83%A8%E9%96%80-164018700.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:40:18+08:00",
+          "summary": "隨著AI晶片設計日益複雜，輝達重整系統級測試部門，以改善團隊管理。 該部門負責模擬實際使用環境、找出晶片缺陷，並協助產品進入量產階段。 輝達先前招募該部門總監，開出最高42.55萬美元基本年薪，另提供",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6707153",
+              "title": "AI晶片愈做愈複雜！輝達重整關鍵測試部門"
+            }
+          ]
+        },
+        {
+          "title": "今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%B4%85-%E6%98%8E%E5%B9%B4%E9%80%80%E7%87%92-%E5%89%B5%E6%8A%95%E6%8F%AD2027%E5%B9%B416%E5%A4%A7%E7%A7%91%E6%8A%80%E9%A0%90%E8%A8%80-%E4%B8%89%E5%A4%A7%E7%86%B1%E9%96%80%E9%A1%8C%E6%9D%90%E9%81%AD%E9%BB%9E%E5%90%8D-162141865.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:21:41+08:00",
+          "summary": "創投預測2027年個人AI助理泡沫恐破裂，人形機器人退燒，新興雲端業者面臨淘汰潮。 AI模型愈便宜，企業帳單卻可能愈貴，資安及程式碼驗證有望成為新商機。 頂尖新創只需15至20人就能完成過去100人的",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6706956",
+              "title": "今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名"
+            }
+          ]
+        },
+        {
+          "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0%E8%B2%B7%E8%A8%AD%E5%82%99%E4%B9%9F%E8%A6%81%E5%8C%97%E4%BA%AC%E9%BB%9E%E9%A0%AD-%E7%BE%8E%E4%B8%AD%E6%99%B6%E7%89%87%E6%88%B04%E5%A4%A7%E6%A5%B5%E7%AB%AF%E6%83%85%E5%A2%83%E6%9B%9D%E5%85%89-160003918.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:00:03+08:00",
+          "summary": "美國推 ECMA 限制中國AI晶片與設備，北京警告將反制，稀土供應恐成中方籌碼 ZeroHedge推演4種極端情境：稀土禁運、設備管制、貿易休戰破局與台海升級，恐衝擊供應鏈與市場",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6707111",
+              "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光"
+            }
+          ]
+        },
+        {
+          "title": "美日利差高掛逾2個百分點 日圓疲態恐一路延續至2027年",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E6%97%A5%E5%88%A9%E5%B7%AE%E9%AB%98%E6%8E%9B%E9%80%BE2%E5%80%8B%E7%99%BE%E5%88%86%E9%BB%9E-%E6%97%A5%E5%9C%93%E7%96%B2%E6%85%8B%E6%81%90-%E8%B7%AF%E5%BB%B6%E7%BA%8C%E8%87%B32027%E5%B9%B4-172424565.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T01:24:24+08:00",
+          "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導日圓對美元匯率在2026年底持續承壓，截至近期連三個交易日累計貶值約0.2%。市場預期，在美國與日本兩國央行貨幣政策分歧加劇的背景下，日圓疲軟走勢可能一路延伸至2",
+          "additional_sources": []
+        },
+        {
+          "title": "生成式 AI 進軍法界 20分鐘自製判例解說影片",
+          "link": "https://tw.stock.yahoo.com/news/%E7%94%9F%E6%88%90%E5%BC%8F-ai-%E9%80%B2%E8%BB%8D%E6%B3%95%E7%95%8C-20%E5%88%86%E9%90%98%E8%87%AA%E8%A3%BD%E5%88%A4%E4%BE%8B%E8%A7%A3%E8%AA%AA%E5%BD%B1%E7%89%87-171155091.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T01:11:55+08:00",
+          "summary": "商傳媒｜葉安庭／綜合外電報導法律專業工作流程迎來新突破。根據《Reason Magazine》報導，最新的 AI 模型已展現將艱澀司法判例轉化為分析影片的能力，只需輸入通用提示詞並等待約 20 分鐘，",
+          "additional_sources": []
+        },
+        {
+          "title": "萬億資本支出獲利未現 經濟學家估2027年美國AI市場表現分歧",
+          "link": "https://tw.stock.yahoo.com/news/%E8%90%AC%E5%84%84%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E7%8D%B2%E5%88%A9%E6%9C%AA%E7%8F%BE-%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%B6%E4%BC%B02027%E5%B9%B4%E7%BE%8E%E5%9C%8Bai%E5%B8%82%E5%A0%B4%E8%A1%A8%E7%8F%BE%E5%88%86%E6%AD%A7-163510075.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:35:10+08:00",
+          "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導華福證券首席經濟學家管涛指出，隨著建置成本攀升與投資人重新評估估值，2027年美國人工智慧（AI）市場將呈現不均衡的發展態勢。 根據外媒報導，在管涛設定的基準情境",
+          "additional_sources": []
+        },
+        {
+          "title": "AI資料中心搶光記憶體產能 美遊戲機與平板價格全面走揚",
+          "link": "https://tw.stock.yahoo.com/news/ai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E6%90%B6%E5%85%89%E8%A8%98%E6%86%B6%E9%AB%94%E7%94%A2%E8%83%BD-%E7%BE%8E%E9%81%8A%E6%88%B2%E6%A9%9F%E8%88%87%E5%B9%B3%E6%9D%BF%E5%83%B9%E6%A0%BC%E5%85%A8%E9%9D%A2%E8%B5%B0%E6%8F%9A-162939778.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:29:39+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導消費電子產品隨時間降價的常態正在被打破。隨著人工智慧（AI）資料中心大舉搶購儲存晶片，大幅推升消費電子製造商的零組件成本，導致市面上的遊戲機、平板與筆電價格全面走揚。 根",
+          "additional_sources": []
+        },
+        {
+          "title": "低價投影機暗藏軟體陷阱 外媒實測評系統體驗極差",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BD%8E%E5%83%B9%E6%8A%95%E5%BD%B1%E6%A9%9F%E6%9A%97%E8%97%8F%E8%BB%9F%E9%AB%94%E9%99%B7%E9%98%B1-%E5%A4%96%E5%AA%92%E5%AF%A6%E6%B8%AC%E8%A9%95%E7%B3%BB%E7%B5%B1%E9%AB%94%E9%A9%97%E6%A5%B5%E5%B7%AE-162454699.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:24:54+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導市面上平價家用投影機選擇眾多，但消費者在選購時若只看硬體規格，恐面臨軟體系統難以使用的窘境。知名科技媒體《Wired》近日實測一款定價 280 美元（約新台幣 8,960",
+          "additional_sources": []
+        },
+        {
+          "title": "Starlink獨大引發主權隱憂 新創推客製化衛星星座搶攻國防市場",
+          "link": "https://tw.stock.yahoo.com/news/starlink%E7%8D%A8%E5%A4%A7%E5%BC%95%E7%99%BC%E4%B8%BB%E6%AC%8A%E9%9A%B1%E6%86%82-%E6%96%B0%E5%89%B5%E6%8E%A8%E5%AE%A2%E8%A3%BD%E5%8C%96%E8%A1%9B%E6%98%9F%E6%98%9F%E5%BA%A7%E6%90%B6%E6%94%BB%E5%9C%8B%E9%98%B2%E5%B8%82%E5%A0%B4-160752573.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:07:52+08:00",
+          "summary": "圖／本報資料庫商傳媒｜林昭衡／綜合外電報導SpaceX 旗下的低軌衛星網路 Starlink 已成為全球軍事與商業領域不可或缺的通訊骨幹，但單一企業握有高度控制權的架構，也讓部分政府與企業對關鍵通訊的",
+          "additional_sources": []
+        },
+        {
+          "title": "清華大學破解38步SHA-512 首度實現實務雜湊碰撞攻擊",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%E7%A0%B4%E8%A7%A338%E6%AD%A5sha-512-%E9%A6%96%E5%BA%A6%E5%AF%A6%E7%8F%BE%E5%AF%A6%E5%8B%99%E9%9B%9C%E6%B9%8A%E7%A2%B0%E6%92%9E%E6%94%BB%E6%93%8A-160726017.html",
+          "source": "yahoo",
+          "pubdate": "2026-12-29T00:07:26+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導中國清華大學研究人員 Sitong Yuan 與 Hongbo Yu 近日發表最新密碼學研究，成功對 37 步與 38 步的 SHA-512 雜湊演算法實現",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US AAPL 蘋果",
+      "keywords": [
+        "iphone",
+        "相機",
+        "pro",
+        "蘋果",
+        "爆料"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "蘋果摺疊iPhone二代傳重大升級！相機看齊Pro系列 這款配件恐不能用了",
+          "link": "https://news.cnyes.com/news/id/6707164",
+          "source": "cnyes",
+          "pubdate": "2026-12-29T01:00:03+08:00",
+          "summary": "鉅亨網編譯段智恆2026-12-29 01:00\n蘋果(AAPL-US)第二代摺疊手機iPhone Duo 2傳出有望迎來重大相機升級，不僅可能採用與iPhone 18 Pro相同的相機硬體，機背相機模組設計也將向Pro系列看齊。不過，更大的相機模組可能讓使用者無法繼續使用MagSafe磁吸卡套。…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "ALL"
+}
