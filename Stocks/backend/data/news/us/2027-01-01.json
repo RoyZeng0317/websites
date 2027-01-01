@@ -1,0 +1,430 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T23:40:11.651668",
+  "group_count": 5,
+  "total_articles": 43,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "1",
+        "ai",
+        "報導",
+        "2026",
+        "台股"
+      ],
+      "article_count": 36,
+      "articles": [
+        {
+          "title": "安徽衛視跨年轉播節目上熱搜 主持人、演員、觀眾都是AI",
+          "link": "https://tw.stock.yahoo.com/news/%E5%AE%89%E5%BE%BD%E8%A1%9B%E8%A6%96%E8%B7%A8%E5%B9%B4%E8%BD%89%E6%92%AD%E7%AF%80%E7%9B%AE%E4%B8%8A%E7%86%B1%E6%90%9C-%E4%B8%BB%E6%8C%81%E4%BA%BA-%E6%BC%94%E5%93%A1-%E8%A7%80%E7%9C%BE%E9%83%BD%E6%98%AFai-133905548.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:39:05+08:00",
+          "summary": "2027年開年第一天，「安徽衛視跨年主持人演員觀眾都是AI」的詞條衝上微博熱搜榜。 社交平台上，不少網友分享了晚會片段——AI主持人、AI演員，甚至連台下觀眾都是AI生成的虛擬面孔。",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6711367",
+              "title": "安徽衛視跨年轉播節目上熱搜 主持人、演員、觀眾都是AI"
+            }
+          ]
+        },
+        {
+          "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
+          "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8Bmers%E7%96%AB%E6%83%853%E4%BA%BA%E7%A2%BA%E8%A8%BA1%E6%AD%BB-%E7%84%A1%E7%97%87%E7%8B%80%E5%AE%B6%E5%B1%AC%E9%A9%97%E5%87%BA%E6%8A%97%E9%AB%94-who%E8%BF%BD%E6%9F%A5%E6%98%AF%E5%90%A6-%E4%BA%BA%E5%82%B3%E4%BA%BA-115015140.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:50:15+08:00",
+          "summary": "WHO：新疆烏魯木齊 MERS 累計3人確診、1人死亡，為中國首度通報本土感染，感染源至今未明。 首例12名接觸者中有無症狀同住親屬驗出中和抗體，WHO稱仍待確認是否人傳人，病毒序列與哈薩克駱駝株相似",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6710489",
+              "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」"
+            }
+          ]
+        },
+        {
+          "title": "華爾街看好標普500指數2027年走勢 目標價分歧高達9,000點",
+          "link": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%88%BE%E8%A1%97%E7%9C%8B%E5%A5%BD%E6%A8%99%E6%99%AE500%E6%8C%87%E6%95%B82027%E5%B9%B4%E8%B5%B0%E5%8B%A2-%E7%9B%AE%E6%A8%99%E5%83%B9%E5%88%86%E6%AD%A7%E9%AB%98%E9%81%949-000%E9%BB%9E-152333851.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T23:23:33+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導儘管面臨潛在的升息預期，華爾街主要金融機構仍普遍看好美股於 2027 年維持強勁表現。外媒報導指出，各家機構對於標普500指數在 2027 年底的目標價區間落在 7,700",
+          "additional_sources": []
+        },
+        {
+          "title": "Claude爆隱私爭議！Anthropic技術長急道歉",
+          "link": "https://tw.news.yahoo.com/claude%E7%88%86%E9%9A%B1%E7%A7%81%E7%88%AD%E8%AD%B0-anthropic%E6%8A%80%E8%A1%93%E9%95%B7%E6%80%A5%E9%81%93%E6%AD%89-151833435.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T23:18:33+08:00",
+          "summary": "[NOWNEWS今日新聞]人工智慧（AI）巨頭Anthropic近期陷入重大公關與信任危機，過去一週內接連被外部研究人員踢爆兩起與「反詐欺機制」相關的嚴重隱私爭議，包含暗中在桌面版程式測試裝置指紋追蹤",
+          "additional_sources": []
+        },
+        {
+          "title": "天冷火鍋店生意強強滾 吃鍋變貴了! 知名火鍋店元旦開漲",
+          "link": "https://tw.stock.yahoo.com/news/%E5%A4%A9%E5%86%B7%E7%81%AB%E9%8D%8B%E5%BA%97%E7%94%9F%E6%84%8F%E5%BC%B7%E5%BC%B7%E6%BB%BE-%E5%90%83%E9%8D%8B%E8%AE%8A%E8%B2%B4%E4%BA%86-%E7%9F%A5%E5%90%8D%E7%81%AB%E9%8D%8B%E5%BA%97%E5%85%83%E6%97%A6%E9%96%8B%E6%BC%B2-145802211.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:58:02+08:00",
+          "summary": "財經中心／陳妍霖 曾宸洛 台北報導大陸冷氣團持續發威，台北低溫下探10度，天氣越冷，火鍋店生意越強強滾，不過愛吃鍋的民眾，荷包要縮水了，因食材及人事成本居高不下，台北老字號麻辣火鍋吃到飽\"天外天\"宣布",
+          "additional_sources": []
+        },
+        {
+          "title": "歐盟停止進口俄羅斯液化天然氣　禁令正式生效",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E7%9B%9F%E5%81%9C%E6%AD%A2%E9%80%B2%E5%8F%A3%E4%BF%84%E7%BE%85%E6%96%AF%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%A3-%E7%A6%81%E4%BB%A4%E6%AD%A3%E5%BC%8F%E7%94%9F%E6%95%88-145526137.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:55:26+08:00",
+          "summary": "（中央社布魯塞爾2027年01月1日綜合外電報導）俄羅斯全面侵略烏克蘭後，歐盟逐步擺脫對於俄方能源的依賴，並在今天終止進口俄國液化天然氣。法新社報導，歐盟負責能源事務執委約根森（DanJorgense",
+          "additional_sources": []
+        },
+        {
+          "title": "開源資料訓練機器人模型 WeaveWAM雙臂實體測試成功率破九成",
+          "link": "https://tw.stock.yahoo.com/news/%E9%96%8B%E6%BA%90%E8%B3%87%E6%96%99%E8%A8%93%E7%B7%B4%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%A8%A1%E5%9E%8B-weavewam%E9%9B%99%E8%87%82%E5%AF%A6%E9%AB%94%E6%B8%AC%E8%A9%A6%E6%88%90%E5%8A%9F%E7%8E%87%E7%A0%B4%E4%B9%9D%E6%88%90-143728463.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:37:28+08:00",
+          "summary": "圖／本報資料庫商傳媒｜葉安庭／綜合外電報導研究人員發表了一款約 310 億參數的通用機器人學習模型 WeaveWAM，主打不依賴專有遙控操作車隊收集的私有數據，而是完全整合公開的人類活動與機器人數據集",
+          "additional_sources": []
+        },
+        {
+          "title": "全球醫療保健IPO回暖 美生技募資創2021年後新高",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83%E9%86%AB%E7%99%82%E4%BF%9D%E5%81%A5ipo%E5%9B%9E%E6%9A%96-%E7%BE%8E%E7%94%9F%E6%8A%80%E5%8B%9F%E8%B3%87%E5%89%B52021%E5%B9%B4%E5%BE%8C%E6%96%B0%E9%AB%98-142423605.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:24:23+08:00",
+          "summary": "圖／本報資料庫商傳媒｜康語柔／綜合外電報導全球醫療保健產業首次公開發行（IPO，即公司初次上市募資）市場在經歷數年低潮後，於 2026 年迎來顯著復甦。據外媒報導，截至 2026 年 12 月中旬，美",
+          "additional_sources": []
+        },
+        {
+          "title": "美國2026年GDP估增2.4% AI基建助攻企業投資創高",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B2026%E5%B9%B4gdp%E4%BC%B0%E5%A2%9E2-4-ai%E5%9F%BA%E5%BB%BA%E5%8A%A9%E6%94%BB%E4%BC%81%E6%A5%AD%E6%8A%95%E8%B3%87%E5%89%B5%E9%AB%98-141829712.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:18:29+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導面對地緣政治衝突、貿易不確定性、通膨壓力重燃與高利率環境，美國經濟在2026年仍展現韌性。根據外媒《Advisor Perspectives》分析，美國2026全年實質實",
+          "additional_sources": []
+        },
+        {
+          "title": "川普海湖莊園跨年派對！台灣這位董座也現身",
+          "link": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92%E8%B7%A8%E5%B9%B4%E6%B4%BE%E5%B0%8D-%E5%8F%B0%E7%81%A3%E9%80%99%E4%BD%8D%E8%91%A3%E5%BA%A7%E4%B9%9F%E7%8F%BE%E8%BA%AB-141210659.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:12:10+08:00",
+          "summary": "[NOWNEWS今日新聞]美國總統川普（DonaldTrump）照慣例在佛羅里達海湖莊園（Mar-a-Lago）舉辦跨年晚會，現場冠蓋雲集，包括全球首富馬斯克（ElonMusk）、美國國務卿盧比歐（M",
+          "additional_sources": []
+        },
+        {
+          "title": "馬斯克宣示打造月球文明 SpaceX申請建構605顆衛星通訊網",
+          "link": "https://tw.stock.yahoo.com/news/%E9%A6%AC%E6%96%AF%E5%85%8B%E5%AE%A3%E7%A4%BA%E6%89%93%E9%80%A0%E6%9C%88%E7%90%83%E6%96%87%E6%98%8E-spacex%E7%94%B3%E8%AB%8B%E5%BB%BA%E6%A7%8B605%E9%A1%86%E8%A1%9B%E6%98%9F%E9%80%9A%E8%A8%8A%E7%B6%B2-140337739.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:03:37+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導SpaceX 執行長馬斯克在社群平台 X 上公開宣示，SpaceX 將在月球建立人類文明。這項發言源於外界對其能否協助美國在太空競賽中領先中國的質疑，馬斯克隨後透",
+          "additional_sources": []
+        },
+        {
+          "title": "個人 AI 代理接管個資與金流 華爾街多家大行封殺未審核工具",
+          "link": "https://tw.stock.yahoo.com/news/%E5%80%8B%E4%BA%BA-ai-%E4%BB%A3%E7%90%86%E6%8E%A5%E7%AE%A1%E5%80%8B%E8%B3%87%E8%88%87%E9%87%91%E6%B5%81-%E8%8F%AF%E7%88%BE%E8%A1%97%E5%A4%9A%E5%AE%B6%E5%A4%A7%E8%A1%8C%E5%B0%81%E6%AE%BA%E6%9C%AA%E5%AF%A9%E6%A0%B8%E5%B7%A5%E5%85%B7-140027963.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:00:27+08:00",
+          "summary": "圖／本報資料庫商傳媒｜何映辰／台北報導能夠自主執行任務的個人 AI 代理（Agent）逐漸普及，但資安專家與金融機構相繼對其潛在風險提出嚴正警告。這類工具一旦取得使用者的敏感資料或財務權限，可能引發嚴",
+          "additional_sources": []
+        },
+        {
+          "title": "富裔 公告本公司擬處分不動產予子公司富永營造(股)公司，並以不動產作價抵繳增資股款案。",
+          "link": "https://tw.stock.yahoo.com/news/%E5%AF%8C%E8%A3%94-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%93%AC%E8%99%95%E5%88%86%E4%B8%8D%E5%8B%95%E7%94%A2%E4%BA%88%E5%AD%90%E5%85%AC%E5%8F%B8%E5%AF%8C%E6%B0%B8%E7%87%9F%E9%80%A0-%E8%82%A1-%E5%85%AC%E5%8F%B8-%E4%B8%A6%E4%BB%A5%E4%B8%8D%E5%8B%95%E7%94%A2%E4%BD%9C%E5%83%B9%E6%8A%B5%E7%B9%B3%E5%A2%9E%E8%B3%87%E8%82%A1%E6%AC%BE%E6%A1%88-135400971.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:54:00+08:00",
+          "summary": "公開資訊觀測站重大訊息公告(6264)富裔-公告本公司擬處分不動產予子公司富永營造(股)公司，並以不動產作價抵繳增資股款案。1.標的物之名稱及性質（如坐落台中市北區ＸＸ段ＸＸ小段土地）:臺北市北投區新",
+          "additional_sources": []
+        },
+        {
+          "title": "回顧2026年AI大浪潮 自主代理走入生活引爆資安與能源雙重考驗",
+          "link": "https://tw.stock.yahoo.com/news/%E5%9B%9E%E9%A1%A72026%E5%B9%B4ai%E5%A4%A7%E6%B5%AA%E6%BD%AE-%E8%87%AA%E4%B8%BB%E4%BB%A3%E7%90%86%E8%B5%B0%E5%85%A5%E7%94%9F%E6%B4%BB%E5%BC%95%E7%88%86%E8%B3%87%E5%AE%89%E8%88%87%E8%83%BD%E6%BA%90%E9%9B%99%E9%87%8D%E8%80%83%E9%A9%97-134234325.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:42:34+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導剛結束的 2026 年，人工智慧正式告別單純的問答聊天室，邁入能夠自主執行現實任務的「AI Agent（自主代理）」時代。這項技術從實驗室全面走向大眾市場，不僅",
+          "additional_sources": []
+        },
+        {
+          "title": "聯準會緊縮政策料將轉向 基金經理人看好金價2027年重返歷史高點",
+          "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%B7%8A%E7%B8%AE%E6%94%BF%E7%AD%96%E6%96%99%E5%B0%87%E8%BD%89%E5%90%91-%E5%9F%BA%E9%87%91%E7%B6%93%E7%90%86%E4%BA%BA%E7%9C%8B%E5%A5%BD%E9%87%91%E5%83%B92027%E5%B9%B4%E9%87%8D%E8%BF%94%E6%AD%B7%E5%8F%B2%E9%AB%98%E9%BB%9E-134148654.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:41:48+08:00",
+          "summary": "圖／本報資料庫商傳媒｜吳承岳／台北報導近期黃金市場面臨回檔整理，但貴金屬投資機構 AuAg Funds 投資組合經理人 Eric Strand 預估，一旦美國聯準會（Fed）結束緊縮週期，金價有望在",
+          "additional_sources": []
+        },
+        {
+          "title": "鐵路巨頭CSX看似穩健 五年波動報酬比卻大幅落後大盤",
+          "link": "https://tw.stock.yahoo.com/news/%E9%90%B5%E8%B7%AF%E5%B7%A8%E9%A0%ADcsx%E7%9C%8B%E4%BC%BC%E7%A9%A9%E5%81%A5-%E4%BA%94%E5%B9%B4%E6%B3%A2%E5%8B%95%E5%A0%B1%E9%85%AC%E6%AF%94%E5%8D%BB%E5%A4%A7%E5%B9%85%E8%90%BD%E5%BE%8C%E5%A4%A7%E7%9B%A4-134141768.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:41:41+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導傳統鐵路運輸等基礎建設類股常被視為防禦型投資首選，但實際數據卻顯示其波動風險可能高於市場預期。金融分析平台 Trefis 指出，美國鐵路巨頭CSX 公司在過去",
+          "additional_sources": []
+        },
+        {
+          "title": "科羅拉多州新版AI法案正式上路 嚴管演算法重大決策",
+          "link": "https://tw.stock.yahoo.com/news/%E7%A7%91%E7%BE%85%E6%8B%89%E5%A4%9A%E5%B7%9E%E6%96%B0%E7%89%88ai%E6%B3%95%E6%A1%88%E6%AD%A3%E5%BC%8F%E4%B8%8A%E8%B7%AF-%E5%9A%B4%E7%AE%A1%E6%BC%94%E7%AE%97%E6%B3%95%E9%87%8D%E5%A4%A7%E6%B1%BA%E7%AD%96-132848716.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:28:48+08:00",
+          "summary": "商傳媒｜林昭衡／綜合外電報導美國科羅拉多州針對人工智慧監管的重大法案（SB26-189）於今日（2027年1月1日）正式生效，開發者的合規文件記錄責任即刻啟動。這項法案廢除並重新制定了該州2024年通",
+          "additional_sources": []
+        },
+        {
+          "title": "黎巴嫩跨年夜抗議活動 造成24名士兵、維安人員受傷",
+          "link": "https://tw.news.yahoo.com/%E9%BB%8E%E5%B7%B4%E5%AB%A9%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%8A%97%E8%AD%B0%E6%B4%BB%E5%8B%95-%E9%80%A0%E6%88%9024%E5%90%8D%E5%A3%AB%E5%85%B5-%E7%B6%AD%E5%AE%89%E4%BA%BA%E5%93%A1%E5%8F%97%E5%82%B7-132556236.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:25:56+08:00",
+          "summary": "在黎巴嫩政府與伊朗支持的真主黨（Hezbollah）關係日益緊張之際，黎巴嫩軍方今天（1日）表示，12月31日晚間，首都貝魯特（Beirut）及周邊地區的抗議活動中發生襲擊事件，造成24名黎巴嫩士兵與",
+          "additional_sources": []
+        },
+        {
+          "title": "PlayStation 更新隱私條款 納入 AI 模型訓練且未設退出選項",
+          "link": "https://tw.stock.yahoo.com/news/playstation-%E6%9B%B4%E6%96%B0%E9%9A%B1%E7%A7%81%E6%A2%9D%E6%AC%BE-%E7%B4%8D%E5%85%A5-ai-%E6%A8%A1%E5%9E%8B%E8%A8%93%E7%B7%B4%E4%B8%94%E6%9C%AA%E8%A8%AD%E9%80%80%E5%87%BA%E9%81%B8%E9%A0%85-132252840.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:22:52+08:00",
+          "summary": "商傳媒｜何映辰／台北報導索尼互動娛樂近期更新 PlayStation 隱私條款，正式將用戶個資的運用範圍擴及「開發與訓練人工智慧及機器學習模型」。外媒追查發現，這項條款早於 2026 年 9 月底生效",
+          "additional_sources": []
+        },
+        {
+          "title": "普吉島跨年驚傳死亡悲劇！煙火爆炸釀1死1傷",
+          "link": "https://tw.news.yahoo.com/%E6%99%AE%E5%90%89%E5%B3%B6%E8%B7%A8%E5%B9%B4%E9%A9%9A%E5%82%B3%E6%AD%BB%E4%BA%A1%E6%82%B2%E5%8A%87-%E7%85%99%E7%81%AB%E7%88%86%E7%82%B8%E9%87%801%E6%AD%BB1%E5%82%B7-132129225.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:21:29+08:00",
+          "summary": "[NOWNEWS今日新聞]泰國觀光勝地普吉島卡倫海灘（KaronBeach）在跨年期間發生嚴重煙火爆炸意外，造成一名35歲男子當場喪命、另一名同齡友人重傷送醫。兩名男子當時正在燃放煙火慶祝新年，疑似因",
+          "additional_sources": []
+        },
+        {
+          "title": "Hudbay Minerals 股價回檔三分之一 押注美銅礦開發力拚產能翻倍",
+          "link": "https://tw.stock.yahoo.com/news/hudbay-minerals-%E8%82%A1%E5%83%B9%E5%9B%9E%E6%AA%94%E4%B8%89%E5%88%86%E4%B9%8B-%E6%8A%BC%E6%B3%A8%E7%BE%8E%E9%8A%85%E7%A4%A6%E9%96%8B%E7%99%BC%E5%8A%9B%E6%8B%9A%E7%94%A2%E8%83%BD%E7%BF%BB%E5%80%8D-132111170.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:21:11+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導加拿大礦業公司 Hudbay Minerals Inc. 自 2026 年 9 月底以來，股價已回檔約三分之一。根據外媒《Trefis》報導，該公司目前股價約為過去一年獲利的",
+          "additional_sources": []
+        },
+        {
+          "title": "SpaceX申建605枚衛星「Lunarlink」網路 搶攻月球通訊與導航市場",
+          "link": "https://tw.stock.yahoo.com/news/spacex%E7%94%B3%E5%BB%BA605%E6%9E%9A%E8%A1%9B%E6%98%9F-lunarlink-%E7%B6%B2%E8%B7%AF-%E6%90%B6%E6%94%BB%E6%9C%88%E7%90%83%E9%80%9A%E8%A8%8A%E8%88%87%E5%B0%8E%E8%88%AA%E5%B8%82%E5%A0%B4-130504504.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:05:04+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導馬斯克創辦的太空探索公司 SpaceX 傳出已向美國聯邦通訊委員會（FCC）遞交申請，計畫建置名為「Lunarlink」的衛星通訊與導航網路。這套系統預計部署多達",
+          "additional_sources": []
+        },
+        {
+          "title": "SpaceX傳挪用Claude訓練Grok AI數據版權戰延燒同業",
+          "link": "https://tw.stock.yahoo.com/news/spacex%E5%82%B3%E6%8C%AA%E7%94%A8claude%E8%A8%93%E7%B7%B4grok-ai%E6%95%B8%E6%93%9A%E7%89%88%E6%AC%8A%E6%88%B0%E5%BB%B6%E7%87%92%E5%90%8C%E6%A5%AD-130308608.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:03:08+08:00",
+          "summary": "商傳媒｜葉安庭／綜合外電報導人工智慧領域的訓練資料版權爭議，正從傳統出版業延燒至模型開發商同業之間。《紐約時報》披露，SpaceX 旗下的工程團隊曾利用競爭對手 Anthropic 的 AI 模型 C",
+          "additional_sources": []
+        },
+        {
+          "title": "川普海湖俱樂部跨年冠蓋雲集　韓媒：台灣金寶董事長出席",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%B5%B7%E6%B9%96%E4%BF%B1%E6%A8%82%E9%83%A8%E8%B7%A8%E5%B9%B4%E5%86%A0%E8%93%8B%E9%9B%B2%E9%9B%86-%E9%9F%93%E5%AA%92-%E5%8F%B0%E7%81%A3%E9%87%91%E5%AF%B6%E8%91%A3%E4%BA%8B%E9%95%B7%E5%87%BA%E5%B8%AD-125714350.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:57:14+08:00",
+          "summary": "（中央社邁阿密2027年01月1日綜合外電報導）美國總統川普（Donald Trump）私人宅邸海湖俱樂部（Mar-a-Lago）跨年慶祝活動連續舉辦多年，昨晚的派對冠蓋雲集，韓國媒體指出，台灣金寶電",
+          "additional_sources": []
+        },
+        {
+          "title": "澳門博彩收入　2026年增幅創疫情後最低",
+          "link": "https://tw.stock.yahoo.com/news/%E6%BE%B3%E9%96%80%E5%8D%9A%E5%BD%A9%E6%94%B6%E5%85%A5-2026%E5%B9%B4%E5%A2%9E%E5%B9%85%E5%89%B5%E7%96%AB%E6%83%85%E5%BE%8C%E6%9C%80%E4%BD%8E-125612721.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:56:12+08:00",
+          "summary": "（中央社台北2027年01月1日電）澳門經濟重要支柱博彩業成長動能明顯趨緩，2026年博彩收入年增僅0.1%，增幅為COVID-19（2019冠狀病毒疾病）疫情結束以來最低。綜合香港星島頭條、新加坡聯",
+          "additional_sources": []
+        },
+        {
+          "title": "殭屍網路逾六成淪為家用代理節點 資安機構揭露隱匿攻擊手法",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AE%AD%E5%B1%8D%E7%B6%B2%E8%B7%AF%E9%80%BE%E5%85%AD%E6%88%90%E6%B7%AA%E7%82%BA%E5%AE%B6%E7%94%A8%E4%BB%A3%E7%90%86%E7%AF%80%E9%BB%9E-%E8%B3%87%E5%AE%89%E6%A9%9F%E6%A7%8B%E6%8F%AD%E9%9C%B2%E9%9A%B1%E5%8C%BF%E6%94%BB%E6%93%8A%E6%89%8B%E6%B3%95-124944417.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:49:44+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導標榜合法來源的家用代理伺服器（Residential Proxy，一種借用一般家庭網路 IP 來轉發流量的服務），實務上與惡意流量存在高度重疊。根據外媒《Cyb",
+          "additional_sources": []
+        },
+        {
+          "title": "Windows 11筆電睡眠異常耗電？輸入一行指令快速抓出元凶",
+          "link": "https://tw.stock.yahoo.com/news/windows-11%E7%AD%86%E9%9B%BB%E7%9D%A1%E7%9C%A0%E7%95%B0%E5%B8%B8%E8%80%97%E9%9B%BB-%E8%BC%B8%E5%85%A5-%E8%A1%8C%E6%8C%87%E4%BB%A4%E5%BF%AB%E9%80%9F%E6%8A%93%E5%87%BA%E5%85%83%E5%87%B6-124850355.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:48:50+08:00",
+          "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導不少 Windows 11 筆電使用者常發現，明明闔上螢幕進入睡眠模式，放進背包後機身依然發燙、電池電量甚至悄悄耗盡。科技媒體《How-To Geek》指出，這與",
+          "additional_sources": []
+        },
+        {
+          "title": "南韓兩枚地球觀測衛星成功互拍 驗證現有軌道設備具備太空監視能力",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8D%97%E9%9F%93%E5%85%A9%E6%9E%9A%E5%9C%B0%E7%90%83%E8%A7%80%E6%B8%AC%E8%A1%9B%E6%98%9F%E6%88%90%E5%8A%9F%E4%BA%92%E6%8B%8D-%E9%A9%97%E8%AD%89%E7%8F%BE%E6%9C%89%E8%BB%8C%E9%81%93%E8%A8%AD%E5%82%99%E5%85%B7%E5%82%99%E5%A4%AA%E7%A9%BA%E7%9B%A3%E8%A6%96%E8%83%BD%E5%8A%9B-122915739.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:29:15+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導原本設計用來監控地球的衛星，如今也能轉身拍攝太空中其他運作中的飛行器。南韓政府機構韓國航空宇宙研究院（KARI）於週一宣布，南韓兩枚地球同步軌道衛星 GEO-KO",
+          "additional_sources": []
+        },
+        {
+          "title": "不懂手語也全看懂了！美國手語翻譯員爆紅",
+          "link": "https://tw.news.yahoo.com/%E4%B8%8D%E6%87%82%E6%89%8B%E8%AA%9E%E4%B9%9F%E5%85%A8%E7%9C%8B%E6%87%82%E4%BA%86-%E7%BE%8E%E5%9C%8B%E6%89%8B%E8%AA%9E%E7%BF%BB%E8%AD%AF%E5%93%A1%E7%88%86%E7%B4%85-122018724.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:20:18+08:00",
+          "summary": "[NOWNEWS今日新聞]美國加州洛杉磯郡於本週四（12月31日）上午召開緊急暴雨簡報，警告致命的暴風雨即將來襲。然而，台上負責即時翻譯的美國手語（ASL）翻譯員惠勒（SusanWheeler）卻意外",
+          "additional_sources": []
+        },
+        {
+          "title": "賣掉老家入住養老院 才半年兒子「臨時變卦」！ 82歲父除夕淚崩：早知不搬",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B3%A3%E6%8E%89%E8%80%81%E5%AE%B6%E5%85%A5%E4%BD%8F%E9%A4%8A%E8%80%81%E9%99%A2-%E6%89%8D%E5%8D%8A%E5%B9%B4%E5%85%92%E5%AD%90-%E8%87%A8%E6%99%82%E8%AE%8A%E5%8D%A6-82%E6%AD%B2%E7%88%B6%E9%99%A4%E5%A4%95%E6%B7%9A%E5%B4%A9-%E6%97%A9%E7%9F%A5%E4%B8%8D%E6%90%AC-120530161.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:05:30+08:00",
+          "summary": "日本一名82歲老翁原本希望入住養老院，讓晚年生活更安全，也減輕兒子的照顧負擔，甚至狠心賣掉住了多年的房子，方便日後遺產繼承。沒想到入住僅半年，兒子竟因安排家庭出國旅行，臨時取消接他回家過年的約定，讓他",
+          "additional_sources": []
+        },
+        {
+          "title": "卡達AI招募新創獲注資50萬美元 目標7天內完成人才媒合",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8D%A1%E9%81%94ai%E6%8B%9B%E5%8B%9F%E6%96%B0%E5%89%B5%E7%8D%B2%E6%B3%A8%E8%B3%8750%E8%90%AC%E7%BE%8E%E5%85%83-%E7%9B%AE%E6%A8%997%E5%A4%A9%E5%85%A7%E5%AE%8C%E6%88%90%E4%BA%BA%E6%89%8D%E5%AA%92%E5%90%88-120506610.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T20:05:06+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導總部位於卡達的人力科技新創 Hired Valley 宣布，將旗下人工智慧招募平台的業務版圖擴展至海灣阿拉伯國家合作委員會成員國及整體中東地區，主打透過 AI 技術大幅壓",
+          "additional_sources": []
+        },
+        {
+          "title": "美官方示警舊式加密遭AI破解 下令2027年底前全面汰換",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%AE%98%E6%96%B9%E7%A4%BA%E8%AD%A6%E8%88%8A%E5%BC%8F%E5%8A%A0%E5%AF%86%E9%81%ADai%E7%A0%B4%E8%A7%A3-%E4%B8%8B%E4%BB%A42027%E5%B9%B4%E5%BA%95%E5%89%8D%E5%85%A8%E9%9D%A2%E6%B1%B0%E6%8F%9B-115141147.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:51:41+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導美國多個聯邦情報與資安機構發布聯合警訊，指出人工智慧（AI）模型已具備以低運算資源破解部分舊式加密演算法的能力。主管機關要求聯邦機構與承包商加速升級資安防護，在",
+          "additional_sources": []
+        },
+        {
+          "title": "歐洲新世代氣象衛星完成整備 亞利安5號火箭移往發射台",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E6%B4%B2%E6%96%B0%E4%B8%96%E4%BB%A3%E6%B0%A3%E8%B1%A1%E8%A1%9B%E6%98%9F%E5%AE%8C%E6%88%90%E6%95%B4%E5%82%99-%E4%BA%9E%E5%88%A9%E5%AE%895%E8%99%9F%E7%81%AB%E7%AE%AD%E7%A7%BB%E5%BE%80%E7%99%BC%E5%B0%84%E5%8F%B0-114836506.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:48:36+08:00",
+          "summary": "商傳媒｜林昭衡／綜合外電報導歐洲太空總署（ESA）氣象衛星計畫經理 Paul Blythe 宣布，歐洲新世代氣象衛星 MTG-I1 已通過發射前審查，載運該衛星的亞利安 5 號運載火箭已移防至發射台，",
+          "additional_sources": []
+        },
+        {
+          "title": "賴總統新年談話 官員：凸顯國家主體屬於全體國民",
+          "link": "https://tw.news.yahoo.com/%E8%B3%B4%E7%B8%BD%E7%B5%B1%E6%96%B0%E5%B9%B4%E8%AB%87%E8%A9%B1-%E5%AE%98%E5%93%A1-%E5%87%B8%E9%A1%AF%E5%9C%8B%E5%AE%B6%E4%B8%BB%E9%AB%94%E5%B1%AC%E6%96%BC%E5%85%A8%E9%AB%94%E5%9C%8B%E6%B0%91-114609072.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:46:09+08:00",
+          "summary": "賴清德總統今天(1日)發表2027年新年談話，熟悉兩岸事務與國際關係的官員指出，相較於中國國家主席習近平的新年賀詞，賴總統無論在講稿內容或影像呈現上，都以國民為主體，展現「一介公僕」的態度，反映台灣民",
+          "additional_sources": []
+        },
+        {
+          "title": "英國世代禁菸令元旦上路 2009年後出生者終身禁買菸",
+          "link": "https://tw.news.yahoo.com/%E8%8B%B1%E5%9C%8B%E4%B8%96%E4%BB%A3%E7%A6%81%E8%8F%B8%E4%BB%A4%E5%85%83%E6%97%A6%E4%B8%8A%E8%B7%AF-2009%E5%B9%B4%E5%BE%8C%E5%87%BA%E7%94%9F%E8%80%85%E7%B5%82%E8%BA%AB%E7%A6%81%E8%B2%B7%E8%8F%B8-113356072.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:33:56+08:00",
+          "summary": "英國先前通過的世代禁菸令於今天（1日）生效，禁止2009年1月1日及以後出生者購買菸草，此限制是為了防止後代合法買菸，使英國成為歐洲首個實施這類限制的國家。 英國國會於去年4月通過「菸草與電子煙法案」",
+          "additional_sources": []
+        },
+        {
+          "title": "兒少成長津貼1/4起申請 父母須共同登記\"6情形\"例外",
+          "link": "https://tw.stock.yahoo.com/news/%E5%85%92%E5%B0%91%E6%88%90%E9%95%B7%E6%B4%A5%E8%B2%BC1-4%E8%B5%B7%E7%94%B3%E8%AB%8B-%E7%88%B6%E6%AF%8D%E9%A0%88%E5%85%B1%E5%90%8C%E7%99%BB%E8%A8%98-6%E6%83%85%E5%BD%A2-%E4%BE%8B%E5%A4%96-112711835.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T19:27:11+08:00",
+          "summary": "財經中心／陳妍霖 曾宸洛 台北報導元旦新制上路，其中，被許多父母視為一大福音的\"兒少成長津貼\"，0到18歲，每人每月5000元，最快下周一（4日）開放分流登記，但，不是自行上網登記就好，必須由\"父母共",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US MSFT 微軟",
+      "keywords": [
+        "ai",
+        "投資",
+        "風險",
+        "金融",
+        "報導"
+      ],
+      "article_count": 4,
+      "articles": [
+        {
+          "title": "美紐約州AI管控新法生效　重大安全事件須在72小時內通報",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E7%B4%90%E7%B4%84%E5%B7%9Eai%E7%AE%A1%E6%8E%A7%E6%96%B0%E6%B3%95%E7%94%9F%E6%95%88-%E9%87%8D%E5%A4%A7%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%E9%A0%88%E5%9C%A872%E5%B0%8F%E6%99%82%E5%85%A7%E9%80%9A%E5%A0%B1-145728889.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:57:28+08:00",
+          "summary": "（中央社奧爾巴尼2027年01月1日綜合外電報導）美國紐約州「負責任人工智慧安全與教育法」今天生效，州長侯可說，前沿AI開發商如今須在重大安全事件發生後72小時內通報，並在發布全新或大改後模型時公布透",
+          "additional_sources": []
+        },
+        {
+          "title": "微軟高層警告2027年恐爆發AI失控事件 呼籲加強監管",
+          "link": "https://tw.stock.yahoo.com/news/%E5%BE%AE%E8%BB%9F%E9%AB%98%E5%B1%A4%E8%AD%A6%E5%91%8A2027%E5%B9%B4%E6%81%90%E7%88%86%E7%99%BCai%E5%A4%B1%E6%8E%A7%E4%BA%8B%E4%BB%B6-%E5%91%BC%E7%B1%B2%E5%8A%A0%E5%BC%B7%E7%9B%A3%E7%AE%A1-143640304.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:36:40+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導微軟（Microsoft AI）執行長穆斯塔法·蘇萊曼（Mustafa Suleyman）近日在社群平台 X 上發表對 2027 年的 15 項預測，警告全球可能",
+          "additional_sources": []
+        },
+        {
+          "title": "開發者開源 ps2nt 韌體 讓老舊 PS2 成功開機執行 Windows NT 4.0",
+          "link": "https://tw.stock.yahoo.com/news/%E9%96%8B%E7%99%BC%E8%80%85%E9%96%8B%E6%BA%90-ps2nt-%E9%9F%8C%E9%AB%94-%E8%AE%93%E8%80%81%E8%88%8A-ps2-133418665.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T21:34:18+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導經典遊戲主機 PlayStation 2 迎來全新技術突破。一名獨立開發者近期釋出名為 ps2nt 的開源韌體專案，成功讓微軟經典作業系統 Windows NT",
+          "additional_sources": []
+        },
+        {
+          "title": "[新聞] LTN經濟通》華爾街神秘工具 可預測投資風",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798804078.A.0B5.html",
+          "source": "ptt",
+          "pubdate": "2027-01-01T19:47:56+08:00",
+          "summary": "原文標題：\nLTN經濟通》華爾街神秘工具 可預測投資風險？\n原文連結：\nhttps://ec.ltn.com.tw/article/breakingnews/5663054\n發布時間：\n2026/12/31 07:00\n記者署名：\n原文內容：\n阿拉丁成貝萊德核心武器\n全球最大資產管理公司貝萊德（Bl…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "5",
+        "1",
+        "台股",
+        "報導",
+        "ai"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "開源渲染引擎導入遊戲級光追 動畫生成時間從數小時縮至數分鐘",
+          "link": "https://tw.stock.yahoo.com/news/%E9%96%8B%E6%BA%90%E6%B8%B2%E6%9F%93%E5%BC%95%E6%93%8E%E5%B0%8E%E5%85%A5%E9%81%8A%E6%88%B2%E7%B4%9A%E5%85%89%E8%BF%BD-%E5%8B%95%E7%95%AB%E7%94%9F%E6%88%90%E6%99%82%E9%96%93%E5%BE%9E%E6%95%B8%E5%B0%8F%E6%99%82%E7%B8%AE%E8%87%B3%E6%95%B8%E5%88%86%E9%90%98-145218078.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-01T22:52:18+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導3D 動畫製作長期面臨算圖耗時的瓶頸，如今開源社群出現新的加速解方。一名獨立開發者釋出專為開源 3D 創作軟體 Blender 設計的免費渲染引擎「Tamb",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US TSLA 特斯拉",
+      "keywords": [
+        "5",
+        "模型",
+        "grok",
+        "訓練",
+        "spacexsi"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "馬斯克推出Grok 5跑分屠榜！22萬張輝達GPU僅花11天訓練、3.6兆參數下一代模型已開跑",
+          "link": "https://news.cnyes.com/news/id/6711261",
+          "source": "cnyes",
+          "pubdate": "2027-01-01T18:10:03+08:00",
+          "summary": "鉅亨網新聞中心2027-01-01 18:10\n馬斯克旗下SpaceX(SPCX-US) 超級智慧團隊（SpaceXSI）於2027年元旦推出新一代人工智慧（AI）模型Grok 5 Beta，主打程式開發、工程及知識工作。新模型採用1.8兆參數循環式Transformer架構，動用22萬張輝達(NV…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US INTC 英特爾",
+      "keywords": [
+        "台積",
+        "積電",
+        "晶圓",
+        "代工",
+        "圓代"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電",
+          "link": "https://news.cnyes.com/news/id/6711153",
+          "source": "cnyes",
+          "pubdate": "2027-01-01T16:50:14+08:00",
+          "summary": "鉅亨網編譯莊閔棻2027-01-01 16:50\n人工智慧（AI）需求持續推升先進製程與封裝技術需求，台積電(2330-TW) 憑藉先進製程產能、技術布局及滿足不同客戶需求的能力，進一步拉開與其他晶圓代工業者的差距。最新預估顯示，2026年第四季全球晶圓代工市場營收增量中，近90%將由台積電貢獻，意…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "US"
+}
