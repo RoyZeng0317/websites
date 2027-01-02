@@ -1,0 +1,490 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T22:18:10.133220",
+  "group_count": 5,
+  "total_articles": 49,
+  "groups": [
+    {
+      "group": "US GOOGL Alphabet",
+      "keywords": [
+        "伊朗",
+        "1",
+        "美元",
+        "美國",
+        "ai"
+      ],
+      "article_count": 44,
+      "articles": [
+        {
+          "title": "美國發動打擊卻私下叫伊朗表示不要報復！川普公佈159個打擊地點示意圖、伊朗傷亡情況曝",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E7%99%BC%E5%8B%95%E6%89%93%E6%93%8A%E5%8D%BB%E7%A7%81%E4%B8%8B%E5%8F%AB%E4%BC%8A%E6%9C%97%E8%A1%A8%E7%A4%BA%E4%B8%8D%E8%A6%81%E5%A0%B1%E5%BE%A9-%E5%B7%9D%E6%99%AE%E5%85%AC%E4%BD%88159%E5%80%8B%E6%89%93%E6%93%8A%E5%9C%B0%E9%BB%9E%E7%A4%BA%E6%84%8F%E5%9C%96-%E4%BC%8A%E6%9C%97%E5%82%B7%E4%BA%A1%E6%83%85%E6%B3%81%E6%9B%9D-131003986.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:10:03+08:00",
+          "summary": "美以重啟對伊朗軍事行動，白宮私下促德黑蘭勿報復；川普稱已打擊31省中27省、159處，並警告若伊朗反擊，美軍將延長行動。 美軍出動B-1、B-2待命及航空母艦群，使用GBU-43與戰斧飛彈；伊朗革命衛",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6711881",
+              "title": "美國發動打擊卻私下叫伊朗表示不要報復！川普公佈159個打擊地點示意圖、伊朗傷亡情況曝"
+            }
+          ]
+        },
+        {
+          "title": "伊朗最高領袖穆吉塔巴社群帳號突更新！美以空襲後生死未明",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A0%98%E8%A2%96%E7%A9%86%E5%90%89%E5%A1%94%E5%B7%B4%E7%A4%BE%E7%BE%A4%E5%B8%B3%E8%99%9F%E7%AA%81%E6%9B%B4%E6%96%B0-%E7%BE%8E%E4%BB%A5%E7%A9%BA%E8%A5%B2%E5%BE%8C%E7%94%9F%E6%AD%BB%E6%9C%AA%E6%98%8E-121003416.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:10:03+08:00",
+          "summary": "穆吉塔巴官方帳號周六更新宗教貼文，未提美以再度空襲伊朗及其安危；其生死仍未獲證實。 以軍稱動員逾200架戰機、鎖定伊朗高層與核計畫人員，並警告真主黨若介入將付出沉重代價。",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6711880",
+              "title": "伊朗最高領袖穆吉塔巴社群帳號突更新！美以空襲後生死未明"
+            }
+          ]
+        },
+        {
+          "title": "美以斬首行動失敗？伊朗外交部長：穆吉塔巴仍活著",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%BB%A5%E6%96%AC%E9%A6%96%E8%A1%8C%E5%8B%95%E5%A4%B1%E6%95%97-%E4%BC%8A%E6%9C%97%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%B7-%E7%A9%86%E5%90%89%E5%A1%94%E5%B7%B4%E4%BB%8D%E6%B4%BB%E8%91%97-105930671.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:59:30+08:00",
+          "summary": "英國《衛報》引述消息稱，伊朗已告知地區領導人，最高領袖穆吉塔巴仍活著，未在空襲中喪生。 川普稱其與伊朗革命衛隊最高指揮官死於襲擊機率達5至7成，結果料24至48小時內確認。",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6711862",
+              "title": "美以斬首行動失敗？伊朗外交部長：穆吉塔巴仍活著"
+            }
+          ]
+        },
+        {
+          "title": "美以再襲伊朗內幕曝！川普密謀「最後一擊」盼結束戰事、暫避能源設施防海灣遭報復",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%BB%A5%E5%86%8D%E8%A5%B2%E4%BC%8A%E6%9C%97%E5%85%A7%E5%B9%95%E6%9B%9D-%E5%B7%9D%E6%99%AE%E5%AF%86%E8%AC%80-%E6%9C%80%E5%BE%8C-%E6%93%8A-%E7%9B%BC%E7%B5%90%E6%9D%9F%E6%88%B0%E4%BA%8B-104846621.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:48:46+08:00",
+          "summary": "美以2日凌晨再度聯手空襲伊朗，鎖定穆吉塔巴地堡與鎬山核設施；伊朗稱全國27省受波及、至少14死25傷。 川普與艾森科特早已秘密敲定聯合打擊，美方暫避能源設施；伊朗已以飛彈、無人機反擊美軍基地。",
+          "additional_sources": [
+            {
+              "source": "cnyes",
+              "link": "https://news.cnyes.com/news/id/6711853",
+              "title": "美以再襲伊朗內幕曝！川普密謀「最後一擊」盼結束戰事、暫避能源設施防海灣遭報復"
+            }
+          ]
+        },
+        {
+          "title": "標普500連跌四個月收官 創1941年以來首見紀錄",
+          "link": "https://tw.stock.yahoo.com/news/%E6%A8%99%E6%99%AE500%E9%80%A3%E8%B7%8C%E5%9B%9B%E5%80%8B%E6%9C%88%E6%94%B6%E5%AE%98-%E5%89%B51941%E5%B9%B4%E4%BB%A5%E4%BE%86%E9%A6%96%E8%A6%8B%E7%B4%80%E9%8C%84-140401935.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T22:04:01+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導美股標普500指數（S&P 500，追蹤美國500大上市公司表現的關鍵指標）在2026年劃下罕見句點。該指數在9月、10月、11月與12月連續四個月收黑，創下自1941年以來、",
+          "additional_sources": []
+        },
+        {
+          "title": "中國生成式AI用戶突破7億 普及率過半緊追美歐",
+          "link": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E7%94%9F%E6%88%90%E5%BC%8Fai%E7%94%A8%E6%88%B6%E7%AA%81%E7%A0%B47%E5%84%84-%E6%99%AE%E5%8F%8A%E7%8E%87%E9%81%8E%E5%8D%8A%E7%B7%8A%E8%BF%BD%E7%BE%8E%E6%AD%90-135944745.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:59:44+08:00",
+          "summary": "圖／本報資料庫商傳媒｜葉安庭／綜合外電報導全球生成式人工智慧（AI）普及速度正在加快。根據外媒引述最新官方統計，中國生成式 AI 用戶規模已突破 7 億人大關，顯示美、中、歐三大經濟體在 AI 應用端",
+          "additional_sources": []
+        },
+        {
+          "title": "油價恐升至130美元！美以再襲伊朗引爆危機",
+          "link": "https://tw.news.yahoo.com/%E6%B2%B9%E5%83%B9%E6%81%90%E5%8D%87%E8%87%B3130%E7%BE%8E%E5%85%83-%E7%BE%8E%E4%BB%A5%E5%86%8D%E8%A5%B2%E4%BC%8A%E6%9C%97%E5%BC%95%E7%88%86%E5%8D%B1%E6%A9%9F-135204364.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:52:04+08:00",
+          "summary": "[NOWNEWS今日新聞]美國與以色列對伊朗發動新一輪空襲，引發德黑蘭在中東多地展開報復行動，全球能源市場再度面臨巨大不確定性。多名分析師警告，國際油價下週恐將跳漲，如果區域能源基礎設施受損，布蘭特原",
+          "additional_sources": []
+        },
+        {
+          "title": "新機價格飆漲推升買氣 2026年二手電子市場迎來爆發潮",
+          "link": "https://tw.stock.yahoo.com/news/%E6%96%B0%E6%A9%9F%E5%83%B9%E6%A0%BC%E9%A3%86%E6%BC%B2%E6%8E%A8%E5%8D%87%E8%B2%B7%E6%B0%A3-2026%E5%B9%B4%E4%BA%8C%E6%89%8B%E9%9B%BB%E5%AD%90%E5%B8%82%E5%A0%B4%E8%BF%8E%E4%BE%86%E7%88%86%E7%99%BC%E6%BD%AE-134337986.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:43:37+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導在通膨、關稅與關鍵零組件成本上漲的多重壓力下，全新消費性電子產品價格居高不下，促使全球消費者在 2026 年加速轉向二手與翻新裝置市場。產業分析師與交易平台業者指出，",
+          "additional_sources": []
+        },
+        {
+          "title": "史丹佛校友創投擴大布局 二期基金更名轉向AI基礎建設",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B2%E4%B8%B9%E4%BD%9B%E6%A0%A1%E5%8F%8B%E5%89%B5%E6%8A%95%E6%93%B4%E5%A4%A7%E5%B8%83%E5%B1%80-%E4%BA%8C%E6%9C%9F%E5%9F%BA%E9%87%91%E6%9B%B4%E5%90%8D%E8%BD%89%E5%90%91ai%E5%9F%BA%E7%A4%8E%E5%BB%BA%E8%A8%AD-134306101.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:43:06+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導源自史丹佛大學校友社群的區塊鏈早期創投基金 Blockchain Builders, LLC 已完成更名，創辦人 Gil Rosen 宣布其第二期基金改以「x",
+          "additional_sources": []
+        },
+        {
+          "title": "白銀價格2026年重挫逾36% 工業需求縮減牽動後市走向",
+          "link": "https://tw.stock.yahoo.com/news/%E7%99%BD%E9%8A%80%E5%83%B9%E6%A0%BC2026%E5%B9%B4%E9%87%8D%E6%8C%AB%E9%80%BE36-%E5%B7%A5%E6%A5%AD%E9%9C%80%E6%B1%82%E7%B8%AE%E6%B8%9B%E7%89%BD%E5%8B%95%E5%BE%8C%E5%B8%82%E8%B5%B0%E5%90%91-133731920.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:37:31+08:00",
+          "summary": "圖／示意圖商傳媒｜吳承岳／台北報導根據印度黃金珠寶協會（IBJA）統計，純度 999 的白銀現貨收盤價在 2026 年底報每公斤 14 萬 6,462 盧比，相較於 2025 年底的 23 萬 420",
+          "additional_sources": []
+        },
+        {
+          "title": "道瓊指數2027年漲點估翻倍 華爾街示警槓桿融資泡沫危機",
+          "link": "https://tw.stock.yahoo.com/news/%E9%81%93%E7%93%8A%E6%8C%87%E6%95%B82027%E5%B9%B4%E6%BC%B2%E9%BB%9E%E4%BC%B0%E7%BF%BB%E5%80%8D-%E8%8F%AF%E7%88%BE%E8%A1%97%E7%A4%BA%E8%AD%A6%E6%A7%93%E6%A1%BF%E8%9E%8D%E8%B3%87%E6%B3%A1%E6%B2%AB%E5%8D%B1%E6%A9%9F-132610549.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:26:10+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導道瓊工業平均指數在剛結束的 2026 年全年小漲 1,457 點，終場收在 49,520.78 點，漲幅約 3%。外媒分析指出，歷史數據顯示美股在經歷溫和上漲後常有加速表現，2",
+          "additional_sources": []
+        },
+        {
+          "title": "歐元全年重挫逾一成 歐洲經濟成長疲軟恐跌回平價",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E5%85%83%E5%85%A8%E5%B9%B4%E9%87%8D%E6%8C%AB%E9%80%BE-%E6%88%90-%E6%AD%90%E6%B4%B2%E7%B6%93%E6%BF%9F%E6%88%90%E9%95%B7%E7%96%B2%E8%BB%9F%E6%81%90%E8%B7%8C%E5%9B%9E%E5%B9%B3%E5%83%B9-131906821.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:19:06+08:00",
+          "summary": "商傳媒｜葉安庭／綜合外電報導歐元在 2026 年全年下跌 10.3%，封關報 1.05396 美元，不僅回吐了自 2025 年 1 月低點以來的 81% 漲幅，也反映出歐洲經濟深層的疲軟態勢。 根據外",
+          "additional_sources": []
+        },
+        {
+          "title": "受醜聞拖累！黃仁勳一年蒸發400億美元",
+          "link": "https://tw.news.yahoo.com/%E5%8F%97%E9%86%9C%E8%81%9E%E6%8B%96%E7%B4%AF-%E9%BB%83%E4%BB%81%E5%8B%B3-%E5%B9%B4%E8%92%B8%E7%99%BC400%E5%84%84%E7%BE%8E%E5%85%83-131815355.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:18:15+08:00",
+          "summary": "[NOWNEWS今日新聞]彭博億萬富豪指數最新統計顯示，全球500大富豪2026年的財富合計增加6170億美元（約新台幣19.5兆元），連續第四年成長，但增幅明顯放緩，遠低於2025年創紀錄的2兆美元",
+          "additional_sources": []
+        },
+        {
+          "title": "以色列總理參戰惹議 阿拉伯政黨領袖批「把所有人至於險境」",
+          "link": "https://tw.news.yahoo.com/%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86%E5%8F%83%E6%88%B0%E6%83%B9%E8%AD%B0-%E9%98%BF%E6%8B%89%E4%BC%AF%E6%94%BF%E9%BB%A8%E9%A0%98%E8%A2%96%E6%89%B9-%E6%8A%8A%E6%89%80%E6%9C%89%E4%BA%BA%E8%87%B3%E6%96%BC%E9%9A%AA%E5%A2%83-131754315.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:17:54+08:00",
+          "summary": "以色列聯合名單領袖賈巴林（Youssef Jabareen）今天（2日）譴責新總理艾森科特（Gadi Eisenkot），指責他加入美國對伊朗的最新一波打擊。聯合名單（Joint List）為該國最大",
+          "additional_sources": []
+        },
+        {
+          "title": "獨家》高所得省更大？財政部委外報告揪綜所稅「富人得利」真相",
+          "link": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E6%89%80%E5%BE%97%E7%9C%81%E6%9B%B4%E5%A4%A7-%E8%B2%A1%E6%94%BF%E9%83%A8%E5%A7%94%E5%A4%96%E5%A0%B1%E5%91%8A%E6%8F%AA%E7%B6%9C%E6%89%80%E7%A8%85-%E5%AF%8C%E4%BA%BA%E5%BE%97%E5%88%A9-%E7%9C%9F%E7%9B%B8-130137087.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:01:37+08:00",
+          "summary": "5月報稅季，還在研究「怎麼扣最划算」？但是財政部的一份委外報告顯示，近年綜合所得稅的扣除額越加越多，不僅讓報稅計算變得越來越複雜，還可能產生「高所得者省更大」的反效果。'",
+          "additional_sources": []
+        },
+        {
+          "title": "AI推升美企業產出逾兩成 勞工薪資差距卻未見縮減",
+          "link": "https://tw.stock.yahoo.com/news/ai%E6%8E%A8%E5%8D%87%E7%BE%8E%E4%BC%81%E6%A5%AD%E7%94%A2%E5%87%BA%E9%80%BE%E5%85%A9%E6%88%90-%E5%8B%9E%E5%B7%A5%E8%96%AA%E8%B3%87%E5%B7%AE%E8%B7%9D%E5%8D%BB%E6%9C%AA%E8%A6%8B%E7%B8%AE%E6%B8%9B-124734000.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:47:34+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導人工智慧技術普及帶動企業生產效率顯著提升，但相關紅利似乎尚未具體反映在一般勞工薪資上。美國人工智慧公司 Anthropic 於 2026 年 12 月 15",
+          "additional_sources": []
+        },
+        {
+          "title": "鍵盤電腦新機型開賣 外媒評現代版Commodore 64定價偏高",
+          "link": "https://tw.stock.yahoo.com/news/%E9%8D%B5%E7%9B%A4%E9%9B%BB%E8%85%A6%E6%96%B0%E6%A9%9F%E5%9E%8B%E9%96%8B%E8%B3%A3-%E5%A4%96%E5%AA%92%E8%A9%95%E7%8F%BE%E4%BB%A3%E7%89%88commodore-64%E5%AE%9A%E5%83%B9%E5%81%8F%E9%AB%98-124535604.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:45:35+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導外媒《How-To Geek》指出，近期推出的 Raspberry Pi 500+ 憑藉鍵盤一體機設計，成為現今最接近經典個人電腦 Commodore 64（1",
+          "additional_sources": []
+        },
+        {
+          "title": "歐股2026年大漲近12% 強勢美元吃掉獲利美投資人近乎白忙",
+          "link": "https://tw.stock.yahoo.com/news/%E6%AD%90%E8%82%A12026%E5%B9%B4%E5%A4%A7%E6%BC%B2%E8%BF%9112-%E5%BC%B7%E5%8B%A2%E7%BE%8E%E5%85%83%E5%90%83%E6%8E%89%E7%8D%B2%E5%88%A9%E7%BE%8E%E6%8A%95%E8%B3%87%E4%BA%BA%E8%BF%91%E4%B9%8E%E7%99%BD%E5%BF%99-124509422.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:45:09+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導2026年歐洲股市繳出亮眼成績單，全年上漲11.9%，漲幅幾乎是美國標普500指數的兩倍。然而，跨國資產配置的匯率波動卻逆轉了投資成果。根據《Yahoo Finance》報",
+          "additional_sources": []
+        },
+        {
+          "title": "員工貼交易文件餵AI 紐約房產投資機構爆資安漏洞",
+          "link": "https://tw.stock.yahoo.com/news/%E5%93%A1%E5%B7%A5%E8%B2%BC%E4%BA%A4%E6%98%93%E6%96%87%E4%BB%B6%E9%A4%B5ai-%E7%B4%90%E7%B4%84%E6%88%BF%E7%94%A2%E6%8A%95%E8%B3%87%E6%A9%9F%E6%A7%8B%E7%88%86%E8%B3%87%E5%AE%89%E6%BC%8F%E6%B4%9E-122213871.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:22:13+08:00",
+          "summary": "商傳媒｜簡明心／綜合外電報導房地產投資機構日常處理龐大的交易資料，但員工為求工作效率使用公開人工智慧（AI）工具，已成為企業當前增長最快的資安缺口。 根據外媒報導，自1980年起在紐約提供IT與資安託",
+          "additional_sources": []
+        },
+        {
+          "title": "伊朗證實國安高層美以打擊中身亡 曾任代理外長、核談派代表",
+          "link": "https://tw.news.yahoo.com/%E4%BC%8A%E6%9C%97%E9%AB%98%E5%B1%A4%E7%BE%8E%E4%BB%A5%E6%89%93%E6%93%8A%E4%B8%AD%E8%BA%AB%E4%BA%A1-%E6%9B%BE%E4%BB%BB%E4%BB%A3%E7%90%86%E5%A4%96%E9%95%B7-%E6%A0%B8%E8%AB%87%E6%B4%BE%E4%BB%A3%E8%A1%A8-122037667.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:20:37+08:00",
+          "summary": "伊朗今天（2日）證實，高層官員巴蓋里（Ali Bagheri）在新一輪美以打擊中喪生，他是前核談判代表，也曾擔任代理外交部長。 據伊朗政府網站消息，巴蓋里現年59歲，自2025年8月起，擔任最高國家安",
+          "additional_sources": []
+        },
+        {
+          "title": "穆吉塔巴沒死？伊朗外長稱最高領袖安然無恙",
+          "link": "https://tw.news.yahoo.com/%E7%A9%86%E5%90%89%E5%A1%94%E5%B7%B4%E6%B2%92%E6%AD%BB-%E4%BC%8A%E6%9C%97%E5%A4%96%E9%95%B7%E7%A8%B1%E6%9C%80%E9%AB%98%E9%A0%98%E8%A2%96%E5%AE%89%E7%84%B6%E7%84%A1%E6%81%99-121440358.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:14:40+08:00",
+          "summary": "[NOWNEWS今日新聞]在美國與以色列對伊朗重啟軍事打擊後，伊朗外交部長阿拉格齊（AbbasAraghchi）向區域各國領袖表示，最高領袖穆吉塔巴（MojtabaKhamenei）目前仍在世，並未在",
+          "additional_sources": []
+        },
+        {
+          "title": "Fed研究：美股上漲未引發消費狂潮 民眾傾向充當財務安全墊",
+          "link": "https://tw.stock.yahoo.com/news/fed%E7%A0%94%E7%A9%B6-%E7%BE%8E%E8%82%A1%E4%B8%8A%E6%BC%B2%E6%9C%AA%E5%BC%95%E7%99%BC%E6%B6%88%E8%B2%BB%E7%8B%82%E6%BD%AE-%E6%B0%91%E7%9C%BE%E5%82%BE%E5%90%91%E5%85%85%E7%95%B6%E8%B2%A1%E5%8B%99%E5%AE%89%E5%85%A8%E5%A2%8A-120421967.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:04:21+08:00",
+          "summary": "圖／本報資料庫商傳媒｜方承業／綜合外電報導股票大漲並未如外界預期轉化為大肆揮霍的資金，反而成為多數家庭的財務緩衝墊。美國聯準會經濟學家 Sinem Hacıoğlu Hoke 發布最新研究指出，美股近",
+          "additional_sources": []
+        },
+        {
+          "title": "獨立廣告代理商導入AI代理 每月替採購人員省下50小時工時",
+          "link": "https://tw.stock.yahoo.com/news/%E7%8D%A8%E7%AB%8B%E5%BB%A3%E5%91%8A%E4%BB%A3%E7%90%86%E5%95%86%E5%B0%8E%E5%85%A5ai%E4%BB%A3%E7%90%86-%E6%AF%8F%E6%9C%88%E6%9B%BF%E6%8E%A1%E8%B3%BC%E4%BA%BA%E5%93%A1%E7%9C%81%E4%B8%8B50%E5%B0%8F%E6%99%82%E5%B7%A5%E6%99%82-115625326.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:56:25+08:00",
+          "summary": "圖／示意圖商傳媒｜林昭衡／綜合外電報導面對大型傳播集團的資源優勢，小型獨立廣告代理商正嘗試透過 AI 代理（AI Agents）重組服務流程。根據產業媒體《數碼日報》（Digiday）報導，越來越多獨",
+          "additional_sources": []
+        },
+        {
+          "title": "《俠盜獵車手 VI》上市掀換機潮 35萬名PS4玩家升級PS5",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BF%A0%E7%9B%9C%E7%8D%B5%E8%BB%8A%E6%89%8B-vi-%E4%B8%8A%E5%B8%82%E6%8E%80%E6%8F%9B%E6%A9%9F%E6%BD%AE-35%E8%90%AC%E5%90%8Dps4%E7%8E%A9%E5%AE%B6%E5%8D%87%E7%B4%9Aps5-115103829.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:51:03+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導備受矚目的遊戲大作《俠盜獵車手 VI》推出後，迅速帶動家用遊戲主機升級熱潮。根據產業研究公司 Ampere Analysis 發布的最新報告，在《俠盜獵車手",
+          "additional_sources": []
+        },
+        {
+          "title": "房貸保證人掌握八大重點！禁止徵提連帶保證人、足額擔保、15年期限及求償責任一次看",
+          "link": "https://tw.stock.yahoo.com/news/%E6%88%BF%E8%B2%B8%E4%BF%9D%E8%AD%89%E4%BA%BA%E6%8E%8C%E6%8F%A1%E5%85%AB%E5%A4%A7%E9%87%8D%E9%BB%9E%EF%BC%81%E7%A6%81%E6%AD%A2%E5%BE%B5%E6%8F%90%E9%80%A3%E5%B8%B6%E4%BF%9D%E8%AD%89%E4%BA%BA%E3%80%81%E8%B6%B3%E9%A1%8D%E6%93%94%E4%BF%9D%E3%80%8115%E5%B9%B4%E6%9C%9F%E9%99%90%E5%8F%8A%E6%B1%82%E5%84%9F%E8%B2%AC%E4%BB%BB%E4%B8%80%E6%AC%A1%E7%9C%8B-115100647.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:51:00+08:00",
+          "summary": "依《銀行法》第12條之1，銀行辦理自用住宅放款及消費性放款，不得要求借款人提供連帶保證人。如果已取得法定足額擔保，也不得要求提供一般保證人。",
+          "additional_sources": []
+        },
+        {
+          "title": "專家示警企業AI佈局切忌綁死單一廠商 模組化架構降風險",
+          "link": "https://tw.stock.yahoo.com/news/%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6%E4%BC%81%E6%A5%ADai%E4%BD%88%E5%B1%80%E5%88%87%E5%BF%8C%E7%B6%81%E6%AD%BB%E5%96%AE-%E5%BB%A0%E5%95%86-%E6%A8%A1%E7%B5%84%E5%8C%96%E6%9E%B6%E6%A7%8B%E9%99%8D%E9%A2%A8%E9%9A%AA-114509115.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:45:09+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導面對生成式人工智慧技術推陳出新，法國科技顧問公司 Valtech 技術長 John Cunningham 提出建言，呼籲企業資訊長在規劃 AI 採購策略時，切忌",
+          "additional_sources": []
+        },
+        {
+          "title": "找不到人+設備老舊無力更新 迪化街70年\"佳興粿行\"1/2熄燈",
+          "link": "https://tw.stock.yahoo.com/news/%E6%89%BE%E4%B8%8D%E5%88%B0%E4%BA%BA-%E8%A8%AD%E5%82%99%E8%80%81%E8%88%8A%E7%84%A1%E5%8A%9B%E6%9B%B4%E6%96%B0-%E8%BF%AA%E5%8C%96%E8%A1%9770%E5%B9%B4-%E4%BD%B3%E8%88%88%E7%B2%BF%E8%A1%8C-1-113828765.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:38:28+08:00",
+          "summary": "財經中心／陳妍霖 曾宸洛 台北報導台北迪化街70年老字號「佳興粿行」以古早味南部粽、北部粽、油粿出名，過去總是吸引民眾大排長龍，但因長期缺工，加上設備老舊等，今天正式熄燈，讓許多老顧客相當不捨。早期迪",
+          "additional_sources": []
+        },
+        {
+          "title": "發售近十年人氣不墜 《星露谷物語》奪2026年Steam Deck熱門榜亞軍",
+          "link": "https://tw.stock.yahoo.com/news/%E7%99%BC%E5%94%AE%E8%BF%91%E5%8D%81%E5%B9%B4%E4%BA%BA%E6%B0%A3%E4%B8%8D%E5%A2%9C-%E6%98%9F%E9%9C%B2%E8%B0%B7%E7%89%A9%E8%AA%9E-%E5%A5%AA2026%E5%B9%B4steam-deck%E7%86%B1%E9%96%80%E6%A6%9C%E4%BA%9E%E8%BB%8D-113652264.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:36:52+08:00",
+          "summary": "圖／示意圖商傳媒｜方承業／綜合外電報導經典農場模擬遊戲《星露谷物語》（Stardew Valley）在推出近十年後，依然在掌機平台展現驚人的玩家黏著度。根據遊戲發行平台 Valve 公布的「2026",
+          "additional_sources": []
+        },
+        {
+          "title": "台灣人好愛ETF！調查61%持有率奪冠　Z世代逾6成抱現金擬進場",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%A5%BD%E6%84%9Betf-%E8%AA%BF%E6%9F%A561-%E6%8C%81%E6%9C%89%E7%8E%87%E5%A5%AA%E5%86%A0-z%E4%B8%96%E4%BB%A3%E9%80%BE6%E6%88%90%E6%8A%B1%E7%8F%BE%E9%87%91%E6%93%AC%E9%80%B2%E5%A0%B4-003000470.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:32:00+08:00",
+          "summary": "【記者羅元駿／台北報導】台灣人有多愛ETF？東方匯理最新《全球投資人調查》指出，全球ETF持有率已升至 31%，而台灣以61%居受調查26國之首；更值得注意的是，目前抱現金的Z世代中，更有高達62%打",
+          "additional_sources": []
+        },
+        {
+          "title": "美以再攻伊朗 歐盟批威脅全球和平、籲各方克制",
+          "link": "https://tw.news.yahoo.com/%E7%BE%8E%E4%BB%A5%E5%86%8D%E6%94%BB%E4%BC%8A%E6%9C%97-%E6%AD%90%E7%9B%9F%E6%89%B9%E5%A8%81%E8%84%85%E5%85%A8%E7%90%83%E5%92%8C%E5%B9%B3-%E7%B1%B2%E5%90%84%E6%96%B9%E5%85%8B%E5%88%B6-113144224.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:31:44+08:00",
+          "summary": "美以再度聯手對伊朗發動攻擊。對此，歐盟執委會主席范德賴恩（Ursula von der Leyen）與歐盟理事會主席柯斯塔（Antonio Costa）在社群平台X上發表聯合聲明。 針對急遽升溫的中東",
+          "additional_sources": []
+        },
+        {
+          "title": "博楓資產管理發布展望 估AI至2035年需7兆美元資本",
+          "link": "https://tw.stock.yahoo.com/news/%E5%8D%9A%E6%A5%93%E8%B3%87%E7%94%A2%E7%AE%A1%E7%90%86%E7%99%BC%E5%B8%83%E5%B1%95%E6%9C%9B-%E4%BC%B0ai%E8%87%B32035%E5%B9%B4%E9%9C%807%E5%85%86%E7%BE%8E%E5%85%83%E8%B3%87%E6%9C%AC-113038295.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:30:38+08:00",
+          "summary": "圖／示意圖商傳媒｜簡明心／綜合外電報導全球另類資產管理巨頭博楓資產管理（Brookfield Asset Management）發布2027年投資展望。執行長康納·特斯基（Connor Teskey）",
+          "additional_sources": []
+        },
+        {
+          "title": "AI代理設定檔越長越好？實測顯示規則再多不增準確率反增五成成本",
+          "link": "https://tw.stock.yahoo.com/news/ai%E4%BB%A3%E7%90%86%E8%A8%AD%E5%AE%9A%E6%AA%94%E8%B6%8A%E9%95%B7%E8%B6%8A%E5%A5%BD-%E5%AF%A6%E6%B8%AC%E9%A1%AF%E7%A4%BA%E8%A6%8F%E5%89%87%E5%86%8D%E5%A4%9A%E4%B8%8D%E5%A2%9E%E6%BA%96%E7%A2%BA%E7%8E%87%E5%8F%8D%E5%A2%9E%E4%BA%94%E6%88%90%E6%88%90%E6%9C%AC-111356703.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:13:56+08:00",
+          "summary": "圖／本報資料庫商傳媒｜葉安庭／綜合外電報導在 AI 輔助程式開發的流程中，開發者通常會建立名為「AGENTS.md」的規則設定檔，用來規範 AI 代理（Agent）寫程式時必須遵守的規範與限制。科技媒",
+          "additional_sources": []
+        },
+        {
+          "title": "在中國日本人跌破10萬  14年銳減4成",
+          "link": "https://tw.stock.yahoo.com/news/%E5%9C%A8%E4%B8%AD%E5%9C%8B%E6%97%A5%E6%9C%AC%E4%BA%BA%E8%B7%8C%E7%A0%B410%E8%90%AC-14%E5%B9%B4%E9%8A%B3%E6%B8%9B4%E6%88%90-110957817.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:09:57+08:00",
+          "summary": "（中央社記者戴雅真東京2027年1月2日專電）居住在中國的日本人越來越少。根據日本外務省調查，截至2026年10月1日，在中日本人為9萬777人，較2012年高峰時期的15萬399人減少約4成。日本專",
+          "additional_sources": []
+        },
+        {
+          "title": "2026年上海中古屋成交量　創5年新高",
+          "link": "https://tw.stock.yahoo.com/news/2026%E5%B9%B4%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%8F%A4%E5%B1%8B%E6%88%90%E4%BA%A4%E9%87%8F-%E5%89%B55%E5%B9%B4%E6%96%B0%E9%AB%98-110955060.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:09:55+08:00",
+          "summary": "（中央社記者李雅雯上海2027年1月2日電）中國房地產訊息平台「安居客」上海監測數據顯示，2026年上海中古屋（含商業類）累計網簽量約29.24萬間，創下2022年以來5年新高。安居客上海監測數據顯示",
+          "additional_sources": []
+        },
+        {
+          "title": "油價飆升帶動法國電動車銷量　特斯拉與中國品牌搶市",
+          "link": "https://tw.stock.yahoo.com/news/%E6%B2%B9%E5%83%B9%E9%A3%86%E5%8D%87%E5%B8%B6%E5%8B%95%E6%B3%95%E5%9C%8B%E9%9B%BB%E5%8B%95%E8%BB%8A%E9%8A%B7%E9%87%8F-%E7%89%B9%E6%96%AF%E6%8B%89%E8%88%87%E4%B8%AD%E5%9C%8B%E5%93%81%E7%89%8C%E6%90%B6%E5%B8%82-110953849.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:09:53+08:00",
+          "summary": "（中央社記者曾依璇巴(黎)2027年1月2日專電）法國2026年汽車市場銷量中，電動車占35%。在電動車暢銷的助力下，法國車市在連續3年相對停滯後顯著回溫，原因包括消費者選擇更豐富，以及中東戰爭導致汽",
+          "additional_sources": []
+        },
+        {
+          "title": "福建推低價買肺癌藥　醫提醒赴陸購藥無救濟",
+          "link": "https://tw.stock.yahoo.com/news/%E7%A6%8F%E5%BB%BA%E6%8E%A8%E4%BD%8E%E5%83%B9%E8%B2%B7%E8%82%BA%E7%99%8C%E8%97%A5-%E9%86%AB%E6%8F%90%E9%86%92%E8%B5%B4%E9%99%B8%E8%B3%BC%E8%97%A5%E7%84%A1%E6%95%91%E6%BF%9F-110851687.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:08:51+08:00",
+          "summary": "（中央社記者沈佩瑤台北2027年1月2日電）中國大陸福建省推台灣人醫保價買肺癌藥「泰格莎」等對台政策。醫師提醒，國內逾9成病患獲健保給付，赴陸買藥無藥害救濟，真偽難辨恐危安全；另籲政府動態調價等，讓患",
+          "additional_sources": []
+        },
+        {
+          "title": "Anthropic 更新 Claude 憲法規範內部揭弊機制",
+          "link": "https://tw.stock.yahoo.com/news/anthropic-%E6%9B%B4%E6%96%B0-claude-%E6%86%B2%E6%B3%95%E8%A6%8F%E7%AF%84%E5%85%A7%E9%83%A8%E6%8F%AD%E5%BC%8A%E6%A9%9F%E5%88%B6-110808537.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:08:08+08:00",
+          "summary": "圖／示意圖商傳媒｜責任編輯／綜合外電報導美國人工智慧公司 Anthropic 於 12 月 21 日更新旗下大型語言模型 Claude 的「憲法」，加入處理潛在內部揭弊與不道德行為的具體指引。這項更新",
+          "additional_sources": []
+        },
+        {
+          "title": "企業AI面臨獲利考驗 業界預測2027年轉向代理治理與毫秒級資安",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BC%81%E6%A5%ADai%E9%9D%A2%E8%87%A8%E7%8D%B2%E5%88%A9%E8%80%83%E9%A9%97-%E6%A5%AD%E7%95%8C%E9%A0%90%E6%B8%AC2027%E5%B9%B4%E8%BD%89%E5%90%91%E4%BB%A3%E7%90%86%E6%B2%BB%E7%90%86%E8%88%87%E6%AF%AB%E7%A7%92%E7%B4%9A%E8%B3%87%E5%AE%89-110252716.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T19:02:52+08:00",
+          "summary": "圖／示意圖商傳媒｜葉安庭／綜合外電報導在歷經前幾年全面普及但成效參差不齊的摸索期後，企業人工智慧導入正式邁入嚴格檢驗期。外媒《OODAloop》整理多位業界高層與分析師的看法指出，2027年企業對AI",
+          "additional_sources": []
+        },
+        {
+          "title": "羅技電競滑鼠觸覺感應微動技術惹議 外媒實測瞄準表現未見提升",
+          "link": "https://tw.stock.yahoo.com/news/%E7%BE%85%E6%8A%80%E9%9B%BB%E7%AB%B6%E6%BB%91%E9%BC%A0%E8%A7%B8%E8%A6%BA%E6%84%9F%E6%87%89%E5%BE%AE%E5%8B%95%E6%8A%80%E8%A1%93%E6%83%B9%E8%AD%B0-%E5%A4%96%E5%AA%92%E5%AF%A6%E6%B8%AC%E7%9E%84%E6%BA%96%E8%A1%A8%E7%8F%BE%E6%9C%AA%E8%A6%8B%E6%8F%90%E5%8D%87-105105700.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:51:05+08:00",
+          "summary": "圖／本報資料庫商傳媒｜責任編輯／綜合外電報導電競周邊大廠羅技（Logitech）為旗下高階滑鼠 G PRO X2 SUPERSTRIKE 導入創新的「觸覺感應觸發系統」（Haptic Inductiv",
+          "additional_sources": []
+        },
+        {
+          "title": "生成式AI普及降門檻 小團隊跨國營運面臨除錯與版權新瓶頸",
+          "link": "https://tw.stock.yahoo.com/news/%E7%94%9F%E6%88%90%E5%BC%8Fai%E6%99%AE%E5%8F%8A%E9%99%8D%E9%96%80%E6%AA%BB-%E5%B0%8F%E5%9C%98%E9%9A%8A%E8%B7%A8%E5%9C%8B%E7%87%9F%E9%81%8B%E9%9D%A2%E8%87%A8%E9%99%A4%E9%8C%AF%E8%88%87%E7%89%88%E6%AC%8A%E6%96%B0%E7%93%B6%E9%A0%B8-104402412.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:44:02+08:00",
+          "summary": "圖／示意圖商傳媒｜何映辰／台北報導隨著多模態理解與 AI Agent（人工智慧代理）技術普及，個人與小型團隊產出原型、翻譯與草稿的成本大幅降低，讓「會用 AI」從競爭優勢轉變為基本技能。 科技媒體《M",
+          "additional_sources": []
+        },
+        {
+          "title": "荷姆茲海峽拉警報！美軍暫停護航船隻通行",
+          "link": "https://tw.news.yahoo.com/%E8%8D%B7%E5%A7%86%E8%8C%B2%E6%B5%B7%E5%B3%BD%E6%8B%89%E8%AD%A6%E5%A0%B1-%E7%BE%8E%E8%BB%8D%E6%9A%AB%E5%81%9C%E8%AD%B7%E8%88%AA%E8%88%B9%E9%9A%BB%E9%80%9A%E8%A1%8C-103824588.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:38:24+08:00",
+          "summary": "[NOWNEWS今日新聞]美國與以色列襲擊伊朗後，全球重要石油運輸通道荷姆茲海峽（StraitofHormuz）安全局勢急轉直下。據《彭博》報導，美軍已通知航運業者暫停對通過該海峽船隻的安全支援，並直",
+          "additional_sources": []
+        },
+        {
+          "title": "蕭美琴談台日合作 將共享海域情資、維護海纜安全",
+          "link": "https://tw.news.yahoo.com/%E8%95%AD%E7%BE%8E%E7%90%B4%E8%AB%87%E5%8F%B0%E6%97%A5%E5%90%88%E4%BD%9C-%E5%B0%87%E5%85%B1%E4%BA%AB%E6%B5%B7%E5%9F%9F%E6%83%85%E8%B3%87-%E7%B6%AD%E8%AD%B7%E6%B5%B7%E7%BA%9C%E5%AE%89%E5%85%A8-103703411.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:37:03+08:00",
+          "summary": "副總統蕭美琴今天(2日)下午出席媒體新春茶敘活動，分享出訪奧地利的文化外交成果，並接受媒體提問。面對中國的海上灰帶行動，蕭副總統表示，台灣跟日本可在海底電纜的安全維護、共享海域情資等方面加強合作，共同",
+          "additional_sources": []
+        },
+        {
+          "title": "黃金期貨創2013年來最大年跌幅 歷史走勢顯示恐面臨低潮期",
+          "link": "https://tw.stock.yahoo.com/news/%E9%BB%83%E9%87%91%E6%9C%9F%E8%B2%A8%E5%89%B52013%E5%B9%B4%E4%BE%86%E6%9C%80%E5%A4%A7%E5%B9%B4%E8%B7%8C%E5%B9%85-%E6%AD%B7%E5%8F%B2%E8%B5%B0%E5%8B%A2%E9%A1%AF%E7%A4%BA%E6%81%90%E9%9D%A2%E8%87%A8%E4%BD%8E%E6%BD%AE%E6%9C%9F-103416612.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:34:16+08:00",
+          "summary": "圖／示意圖商傳媒｜吳承岳／台北報導黃金期貨在剛結束的 2026 年遭遇沉重賣壓，全年重挫 17%，以每盎司 3,596.70 美元作收，不僅創下 2013 年以來最差年度表現，較 2026 年 1 月",
+          "additional_sources": []
+        },
+        {
+          "title": "亞馬遜與軟體大廠相繼精簡人力 美科技職缺年增近15%",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BA%9E%E9%A6%AC%E9%81%9C%E8%88%87%E8%BB%9F%E9%AB%94%E5%A4%A7%E5%BB%A0%E7%9B%B8%E7%B9%BC%E7%B2%BE%E7%B0%A1%E4%BA%BA%E5%8A%9B-%E7%BE%8E%E7%A7%91%E6%8A%80%E8%81%B7%E7%BC%BA%E5%B9%B4%E5%A2%9E%E8%BF%9115-103323432.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T18:33:23+08:00",
+          "summary": "商傳媒｜責任編輯／綜合外電報導亞馬遜與多家科技企業接連傳出組織重組與裁員消息，但跨產業對科技人才的需求卻未同步萎縮。根據外媒《TechRepublic》報導，亞馬遜先前宣布的人員精簡估計波及約 1.6",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US AMZN 亞馬遜",
+      "keywords": [
+        "ai",
+        "2026",
+        "公司",
+        "4",
+        "1"
+      ],
+      "article_count": 2,
+      "articles": [
+        {
+          "title": "高德納調查僅4%客服達AI投資報酬 人力重組取代裁員潮",
+          "link": "https://tw.stock.yahoo.com/news/%E9%AB%98%E5%BE%B7%E7%B4%8D%E8%AA%BF%E6%9F%A5%E5%83%854-%E5%AE%A2%E6%9C%8D%E9%81%94ai%E6%8A%95%E8%B3%87%E5%A0%B1%E9%85%AC-%E4%BA%BA%E5%8A%9B%E9%87%8D%E7%B5%84%E5%8F%96%E4%BB%A3%E8%A3%81%E5%93%A1%E6%BD%AE-140953003.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T22:09:53+08:00",
+          "summary": "圖／本報資料庫商傳媒｜何映辰／台北報導企業大舉投資人工智慧，但實際效益卻尚未顯現。根據外媒《CX Today》報導，高德納諮詢公司（Gartner）在 2026 年 11 月針對 275 名客服主管進",
+          "additional_sources": []
+        },
+        {
+          "title": "亞馬遜電商擁抱外部AI 開放Instinct搜尋商品助攻零售",
+          "link": "https://tw.stock.yahoo.com/news/%E4%BA%9E%E9%A6%AC%E9%81%9C%E9%9B%BB%E5%95%86%E6%93%81%E6%8A%B1%E5%A4%96%E9%83%A8ai-%E9%96%8B%E6%94%BEinstinct%E6%90%9C%E5%B0%8B%E5%95%86%E5%93%81%E5%8A%A9%E6%94%BB%E9%9B%B6%E5%94%AE-134923969.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T21:49:23+08:00",
+          "summary": "商傳媒｜方承業／綜合外電報導電商巨擘亞馬遜（Amazon）在封鎖競爭對手多年後，於2026年12月21日首度開放外部AI助理進入其商店生態系，開始在AI助理Instinct內部展示亞馬遜的商品。此舉顯",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "US NVDA 輝達",
+      "keywords": [
+        "1",
+        "美元",
+        "4",
+        "伊朗",
+        "輝達"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "資料中心營收占比逼近九成 輝達單季營收突破千億美元",
+          "link": "https://tw.stock.yahoo.com/news/%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E7%87%9F%E6%94%B6%E5%8D%A0%E6%AF%94%E9%80%BC%E8%BF%91%E4%B9%9D%E6%88%90-%E8%BC%9D%E9%81%94%E5%96%AE%E5%AD%A3%E7%87%9F%E6%94%B6%E7%AA%81%E7%A0%B4%E5%8D%83%E5%84%84%E7%BE%8E%E5%85%83-123611663.html",
+          "source": "yahoo",
+          "pubdate": "2027-01-02T20:36:11+08:00",
+          "summary": "商傳媒｜吳承岳／台北報導從早期專注於電腦遊戲繪圖晶片的小型設計公司，到如今主導全球人工智慧運算架構，輝達（NVIDIA）近年在科技產業掀起的算力革命持續反映在財務數據上。根據南韓媒體《江陵新聞》報導，",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "2317 鴻海",
+      "keywords": [
+        "技術",
+        "創新",
+        "鴻海",
+        "ai",
+        "合作"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "鴻海推動智慧製造開放創新聯盟 聚焦六大技術領域",
+          "link": "https://news.cnyes.com/news/id/6711800",
+          "source": "cnyes",
+          "pubdate": "2027-01-02T16:15:19+08:00",
+          "summary": "鉅亨網記者彭昱文 台北2027-01-02 16:15\n鴻海持續推動智慧製造，透過開放創新聯盟（OIA）串聯設備、技術、工藝及材料等產業夥伴，結合製造現場需求與AI技術，加速關鍵技術開發及應用落地。鴻海近日舉辦SMT智造技術交流大會，串聯全球30多個廠區、集結36家合作夥伴代表，共同交流智慧製造技術…",
+          "additional_sources": []
+        }
+      ]
+    },
+    {
+      "group": "6743 安普新",
+      "keywords": [
+        "直接",
+        "11",
+        "品牌",
+        "營收",
+        "財報"
+      ],
+      "article_count": 1,
+      "articles": [
+        {
+          "title": "[心得] 安普新花兩個月跟AI吵架找真相破案的記錄",
+          "link": "https://www.ptt.cc/bbs/Stock/M.1798897568.A.CF4.html",
+          "source": "ptt",
+          "pubdate": "2027-01-02T21:46:06+08:00",
+          "summary": "發這篇不是要報什麼明牌，純粹想幫自己過去花了快兩個月的努力、熬夜到半夜做功課、\n像個偵探一樣查出真相，留個紀念跟紀錄。既然是寫給自己留念的，我也不管文章字數有\n多長了，想看的人就慢慢看。\n從去年 11 月中看到安普新（6743）到現在，每天幾乎都在做同一件事。有時候半夜兩三\n點睡醒，第一件事不是看手…",
+          "additional_sources": []
+        }
+      ]
+    }
+  ],
+  "market": "ALL"
+}
